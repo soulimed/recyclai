@@ -1,0 +1,34 @@
+{
+  "schema_version": "recyclai-phase8c-training-readiness-v1",
+  "phase": "8c",
+  "generated_at": "2026-12-19T09:38:43.924837+00:00",
+  "overall_status": "ready",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "python": "3.13.2",
+  "ultralytics_installed": true,
+  "ultralytics_version": "8.3.253",
+  "gpu": {
+    "cuda_available": false,
+    "device_name": null,
+    "torch": "2.16.0+cpu"
+  },
+  "architectures": [
+    {
+      "name": "Ultralytics YOLO (v8+)",
+      "weight_format": ".pt or architecture .yaml",
+      "entry": "backend/scripts/vision_train.py",
+      "config": "data/vision/dataset.yaml",
+      "note": "Use yolov8n.yaml (from-scratch) or an existing local .pt. No silent hub .pt downloads."
+    }
+  ],
+  "dataset_gates": "passed",
+  "dataset_failed_checks": [],
+  "weights_configured": true,
+  "training_command_when_ready": "python backend/scripts/vision_train.py --data ../data/vision/dataset.yaml --model <LOCAL_OR_ARCH> --device cpu",
+  "blockers": [],
+  "policy": {
+    "no_silent_download": true,
+    "no_train_if_gates_blocked": true,
+    "training_not_started_by_this_script": true
+  }
+}

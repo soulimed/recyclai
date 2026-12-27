@@ -1,0 +1,13 @@
+{
+  "updated_at": "2026-12-19T09:34:44.723645+00:00",
+  "active": "C:\\Users\\MohamedSouli\\OneDrive - Regnology Germany GmbH\\Desktop\\PDS project\\data\\vision\\weights\\active.pt",
+  "baseline_best": "C:\\Users\\MohamedSouli\\OneDrive - Regnology Germany GmbH\\Desktop\\PDS project\\data\\vision\\weights\\pcb_baseline_8c_best.pt",
+  "run_dir": "C:\\Users\\MohamedSouli\\OneDrive - Regnology Germany GmbH\\Desktop\\PDS project\\runs\\vision\\pcb_baseline_8c",
+  "initialization": "yolov8n.yaml from_scratch",
+  "dataset": "kaggle-pcb-component-detection-consolidated-v1-remapped",
+  "limitations": [
+    "Baseline only (fraction=0.25, 3 epochs, CPU, imgsz=256)",
+    "Not a general real-world PCB detector claim",
+    "Upstream dataset licenses not fully cleared"
+  ]
+}
