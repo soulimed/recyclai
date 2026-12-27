@@ -1,0 +1,146 @@
+{
+  "schema_version": "recyclai-qa-report-v1",
+  "phase": "7c",
+  "generated_at": "2026-12-18T19:52:39.128808+00:00",
+  "overall_status": "passed",
+  "steps": {
+    "backend_pytest": {
+      "command": [
+        "C:\\Users\\MohamedSouli\\OneDrive - Regnology Germany GmbH\\Desktop\\PDS project\\backend\\.venv\\Scripts\\python.exe",
+        "-m",
+        "pytest",
+        "-q",
+        "--tb=line"
+      ],
+      "cwd": "C:\\Users\\MohamedSouli\\OneDrive - Regnology Germany GmbH\\Desktop\\PDS project\\backend",
+      "exit_code": 0,
+      "elapsed_seconds": 37.401,
+      "stdout_tail": "........................................................................ [ 40%]\n........................................................................ [ 81%]\n....s...........................                                         [100%]\n============================== warnings summary ===============================\n.venv\\Lib\\site-packages\\starlette\\testclient.py:40\n  C:\\Users\\MohamedSouli\\OneDrive - Regnology Germany GmbH\\Desktop\\PDS project\\backend\\.venv\\Lib\\site-packages\\starlette\\testclient.py:40: DeprecationWarning: The anyio.abc.BlockingPortal alias is deprecated, use anyio.from_thread.BlockingPortal instead.\n    _PortalFactoryType = typing.Callable[[], typing.ContextManager[anyio.abc.BlockingPortal]]\n\n<frozen importlib._bootstrap>:488\n<frozen importlib._bootstrap>:488\n  <frozen importlib._bootstrap>:488: DeprecationWarning: builtin type SwigPyPacked has no __module__ attribute\n\n<frozen importlib._bootstrap>:488\n<frozen importlib._bootstrap>:488\n  <frozen importlib._bootstrap>:488: DeprecationWarning: builtin type SwigPyObject has no __module__ attribute\n\n<frozen importlib._bootstrap>:488\n  <frozen importlib._bootstrap>:488: DeprecationWarning: builtin type swigvarlink has no __module__ attribute\n\n.venv\\Lib\\site-packages\\reportlab\\lib\\rl_safe_eval.py:12\n  C:\\Users\\MohamedSouli\\OneDrive - Regnology Germany GmbH\\Desktop\\PDS project\\backend\\.venv\\Lib\\site-packages\\reportlab\\lib\\rl_safe_eval.py:12: DeprecationWarning: ast.NameConstant is deprecated and will be removed in Python 3.14; use ast.Constant instead\n    haveNameConstant = hasattr(ast,'NameConstant')\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n175 passed, 1 skipped, 7 warnings in 29.60s\n",
+      "stderr_tail": "<sys>:0: DeprecationWarning: builtin type swigvarlink has no __module__ attribute\n",
+      "status": "passed",
+      "counts": {
+        "passed": 175,
+        "failed": 0,
+        "skipped": 1
+      }
+    },
+    "alembic_chain": {
+      "status": "passed",
+      "revision_count": 11,
+      "head": "0011_phase7b",
+      "roots": [
+        "0001_phase0"
+      ]
+    },
+    "frontend_build": {
+      "command": [
+        "npm.cmd",
+        "run",
+        "build"
+      ],
+      "cwd": "C:\\Users\\MohamedSouli\\OneDrive - Regnology Germany GmbH\\Desktop\\PDS project\\frontend",
+      "exit_code": 0,
+      "elapsed_seconds": 5.168,
+      "stdout_tail": "\n> recyclai-frontend@0.1.0 build\n> tsc -b && vite build\n\nvite v8.4.4 building client environment for production...\ntransforming...\n\u00e2\u0153\u201c 46 modules transformed.\nrendering chunks...\ncomputing gzip size...\ndist/index.html                   0.45 kB \u00e2\u201d\u201a gzip:  0.30 kB\ndist/assets/index-D8wYqcqt.css   21.57 kB \u00e2\u201d\u201a gzip:  5.16 kB\ndist/assets/index-Bap2ebxS.js   343.29 kB \u00e2\u201d\u201a gzip: 99.75 kB\n\n\u00e2\u0153\u201c built in 361ms\n",
+      "stderr_tail": "npm warn Unknown env config \"devdir\". This will stop working in the next major version of npm.\n",
+      "status": "passed"
+    },
+    "frontend_lint": {
+      "command": [
+        "npm.cmd",
+        "run",
+        "lint"
+      ],
+      "cwd": "C:\\Users\\MohamedSouli\\OneDrive - Regnology Germany GmbH\\Desktop\\PDS project\\frontend",
+      "exit_code": 0,
+      "elapsed_seconds": 2.525,
+      "stdout_tail": "\n> recyclai-frontend@0.1.0 lint\n> oxlint\n\nsrc/pages/ComponentDetailPage.tsx:57:10: warning react(set-state-in-effect): Calling setState synchronously within an effect can trigger cascading renders help: Effects should synchronize React with external systems. Calling setState synchronously inside an effect starts another render and is usually unnecessary. Derive the value during render, initialize state directly, or update it from the event that caused the change. Use an effect only when synchronizing with an external system.\nsrc/pages/ComponentDetailPage.tsx:57:10: warning react-hooks(exhaustive-deps): React Hook useEffect has a missing dependency: 'load' help: Either include it or remove the dependency array.\nsrc/auth/AuthContext.tsx:163:17: warning react(only-export-components): Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components.\nsrc/pages/VisualBomPage.tsx:55:10: warning react(set-state-in-effect): Calling setState synchronously within an effect can trigger cascading renders help: Effects should synchronize React with external systems. Calling setState synchronously inside an effect starts another render and is usually unnecessary. Derive the value during render, initialize state directly, or update it from the event that caused the change. Use an effect only when synchronizing with an external system.\nsrc/pages/KnowledgePage.tsx:54:5: warning react(set-state-in-effect): Calling setState synchronously within an effect can trigger cascading renders help: Effects should synchronize React with external systems. Calling setState synchronously inside an effect starts another render and is usually unnecessary. Derive the value during render, initialize state directly, or update it from the event that caused the change. Use an effect only when synchronizing with an external system.\nsrc/pages/ReportsPage.tsx:66:10: warning react(set-state-in-effect): Calling setState synchronously within an effect can trigger cascading renders help: Effects should synchronize React with external systems. Calling setState synchronously inside an effect starts another render and is usually unnecessary. Derive the value during render, initialize state directly, or update it from the event that caused the change. Use an effect only when synchronizing with an external system.\nsrc/components/UploadPanel.tsx:40:10: warning react(set-state-in-effect): Calling setState synchronously within an effect can trigger cascading renders help: Effects should synchronize React with external systems. Calling setState synchronously inside an effect starts another render and is usually unnecessary. Derive the value during render, initialize state directly, or update it from the event that caused the change. Use an effect only when synchronizing with an external system.\nsrc/pages/MaterialAnalysisPage.tsx:97:10: warning react(set-state-in-effect): Calling setState synchronously within an effect can trigger cascading renders help: Effects should synchronize React with external systems. Calling setState synchronously inside an effect starts another render and is usually unnecessary. Derive the value during render, initialize state directly, or update it from the event that caused the change. Use an effect only when synchronizing with an external system.\nsrc/pages/BomAnalysisPage.tsx:108:10: warning react(set-state-in-effect): Calling setState synchronously within an effect can trigger cascading renders help: Effects should synchronize React with external systems. Calling setState synchronously inside an effect starts another render and is usually unnecessary. Derive the value during render, initialize state directly, or update it from the event that caused the change. Use an effect only when synchronizing with an external system.\nsrc/pages/PcbVisionPage.tsx:87:7: warning react(set-state-in-effect): Calling setState synchronously within an effect can trigger cascading renders help: Effects should synchronize React with external systems. Calling setState synchronously inside an effect starts another render and is usually unnecessary. Derive the value during render, initialize state directly, or update it from the event that caused the change. Use an effect only when synchronizing with an external system.\nsrc/pages/PcbVisionPage.tsx:137:7: warning react(set-state-in-effect): Calling setState synchronously within an effect can trigger cascading renders help: Effects should synchronize React with external systems. Calling setState synchronously inside an effect starts another render and is usually unnecessary. Derive the value during render, initialize state directly, or update it from the event that caused the change. Use an effect only when synchronizing with an external system.\nsrc/pages/PcbVisionPage.tsx:132:5: warning react-hooks(exhaustive-deps): React Hook useEffect has a missing dependency: 'drawOverlay' help: Either include it or remove the dependency array.\n",
+      "stderr_tail": "npm warn Unknown env config \"devdir\". This will stop working in the next major version of npm.\n",
+      "status": "passed"
+    },
+    "vision_evaluation": {
+      "command": [
+        "C:\\Users\\MohamedSouli\\OneDrive - Regnology Germany GmbH\\Desktop\\PDS project\\backend\\.venv\\Scripts\\python.exe",
+        "C:\\Users\\MohamedSouli\\OneDrive - Regnology Germany GmbH\\Desktop\\PDS project\\backend\\scripts\\run_vision_evaluation.py"
+      ],
+      "cwd": "C:\\Users\\MohamedSouli\\OneDrive - Regnology Germany GmbH\\Desktop\\PDS project\\backend",
+      "exit_code": 0,
+      "elapsed_seconds": 3.128,
+      "stdout_tail": "# Vision Evaluation Report \u00e2\u20ac\u201d Phase 7C\n\n**Generated:** 2026-12-18T19:52:18.525840+00:00\n**Dataset version:** `vision-dataset-v0`\n**Weights available:** `False`\n**Paired labelled samples in dataset tree:** 0\n\n## Detection (labelled synthetic fixture)\n- precision=0.75\n- recall=1.0\n- f1=0.8571428571428571\n- mAP50=1.0\n- mAP50_95=0.7333333333333333\n- tp/fp/fn=3/1/0\n\n## OCR\n- CER=0.05555555555555555\n- WER=0.3333333333333333\n- exact=0.6666666666666666\n\n## Component matching\n- top1_accuracy=0.6666666666666666\n\n## Limitations\n- Synthetic fixtures are labelled explicitly \u00e2\u20ac\u201d not real PCB photographs.\n- Without VISION_YOLO_WEIGHTS, real inference accuracy is not evaluated.\n- Detection, OCR, identification, and material verification remain separate stages.\n- mAP/F1 on fixtures do not certify field performance.\n\nWrote C:\\Users\\MohamedSouli\\OneDrive - Regnology Germany GmbH\\Desktop\\PDS project\\qa-reports\\vision\\vision-eval-20261218T195218Z.json\n",
+      "stderr_tail": "",
+      "status": "passed"
+    },
+    "estimation_validation": {
+      "command": [
+        "C:\\Users\\MohamedSouli\\OneDrive - Regnology Germany GmbH\\Desktop\\PDS project\\backend\\.venv\\Scripts\\python.exe",
+        "C:\\Users\\MohamedSouli\\OneDrive - Regnology Germany GmbH\\Desktop\\PDS project\\scripts\\run_estimation_validation.py"
+      ],
+      "cwd": "C:\\Users\\MohamedSouli\\OneDrive - Regnology Germany GmbH\\Desktop\\PDS project",
+      "exit_code": 0,
+      "elapsed_seconds": 7.72,
+      "stdout_tail": "# Material Estimation Validation \u00e2\u20ac\u201d Phase 7C\n\n**Generated:** 2026-12-18T19:52:26.486253+00:00\n**Result:** passed=20 failed=0 exit=0\n\n## Coverage\n- mass unit conversion\n- fraction / percentage normalization\n- qty \u00c3\u2014 mass \u00c3\u2014 fraction\n- range low/high propagation\n- unknown versus zero\n- verified versus estimated separation\n- CRM/SRM/precious aggregation (via Au fixture)\n- absolute mg declarations\n- partial composition remainder\n- estimation run reproducibility\n- conflict fractions not silently averaged (documented)\n\n## Limitations\n\n- Fixtures are synthetic and hand-checked \u00e2\u20ac\u201d not laboratory assays.\n- Does not certify manufacturer datasheet truth.\n- PCB images are never used to invent compositions.\n- Methodology was not altered to make tests pass.\n\n",
+      "stderr_tail": "",
+      "status": "passed"
+    },
+    "deployment_validation": {
+      "command": [
+        "C:\\Users\\MohamedSouli\\OneDrive - Regnology Germany GmbH\\Desktop\\PDS project\\backend\\.venv\\Scripts\\python.exe",
+        "C:\\Users\\MohamedSouli\\OneDrive - Regnology Germany GmbH\\Desktop\\PDS project\\scripts\\validate_deployment.py"
+      ],
+      "cwd": "C:\\Users\\MohamedSouli\\OneDrive - Regnology Germany GmbH\\Desktop\\PDS project",
+      "exit_code": 0,
+      "elapsed_seconds": 1.776,
+      "stdout_tail": "# Deployment Validation \u00e2\u20ac\u201d Phase 7C\n\n**Generated:** 2026-12-18T19:52:28.248444+00:00\n**Overall:** `blocked`\n\n## Blocked / notes\n- Docker Desktop engine not running \u00e2\u20ac\u201d live Compose validation not executed.\n\n## Checks\n\n- **docker_engine**: `unavailable`\n- **compose_up**: `blocked`\n- **postgres**: `blocked`\n- **api_health**: `blocked`\n- **api_ready**: `blocked`\n- **frontend**: `blocked`\n- **persistence_restart**: `blocked`\n- **backup_restore_isolated**: `blocked`\n- **backup_verify_helper**: `passed`\n\n## Reproducible commands\n\n- `cp .env.example .env  # set POSTGRES_PASSWORD and JWT_SECRET`\n- `docker compose up --build`\n- `curl http://localhost:8000/health`\n- `curl http://localhost:8000/ready`\n- `set RECYCLAI_COMPOSE_VALIDATE=1 && python scripts/validate_deployment.py`\n- `python scripts/backup_files.ps1   # or backup_files.sh`\n- `python scripts/verify_backup.py path/to/backup`\n\n",
+      "stderr_tail": "",
+      "status": "passed"
+    },
+    "performance_baseline": {
+      "command": [
+        "C:\\Users\\MohamedSouli\\OneDrive - Regnology Germany GmbH\\Desktop\\PDS project\\backend\\.venv\\Scripts\\python.exe",
+        "C:\\Users\\MohamedSouli\\OneDrive - Regnology Germany GmbH\\Desktop\\PDS project\\scripts\\run_performance_baseline.py"
+      ],
+      "cwd": "C:\\Users\\MohamedSouli\\OneDrive - Regnology Germany GmbH\\Desktop\\PDS project",
+      "exit_code": 0,
+      "elapsed_seconds": 10.848,
+      "stdout_tail": "# Performance Baseline \u00e2\u20ac\u201d Phase 7C\n\n**Generated:** 2026-12-18T19:52:39.092105+00:00\n\n| Operation | Seconds |\n|---|---|\n| (no PERF lines captured) | \u00e2\u20ac\u201d |\n\nSoft budgets in tests were set from these smoke measurements with headroom. Not a load-test certification.\n\n",
+      "stderr_tail": "",
+      "status": "passed"
+    }
+  },
+  "findings": [
+    {
+      "id": "AUTH-001",
+      "severity": "info",
+      "status": "resolved",
+      "summary": "JWT + RBAC enforced; public routes limited to health/auth bootstrap/login."
+    },
+    {
+      "id": "VISION-001",
+      "severity": "info",
+      "status": "documented",
+      "summary": "Without YOLO weights, vision eval uses labelled synthetic fixtures only \u2014 not PCB field accuracy."
+    },
+    {
+      "id": "FE-001",
+      "severity": "low",
+      "status": "documented",
+      "summary": "Some frontend routes remain placeholders (Results, PCB Viewer, Settings)."
+    },
+    {
+      "id": "E2E-001",
+      "severity": "info",
+      "status": "gated",
+      "summary": "Playwright specs present; live browser run is opt-in via RECYCLAI_E2E=1."
+    }
+  ],
+  "blocked_by_external_resources": [
+    "Live Docker Compose validation blocked or incomplete \u2014 see deployment report.",
+    "Browser Playwright E2E not executed (set RECYCLAI_E2E=1 with servers up)."
+  ],
+  "not_yet_validated": [
+    "Real labelled PCB dataset field accuracy with trained weights",
+    "Live Docker Compose E2E when engine unavailable",
+    "Playwright full journey suite without RECYCLAI_E2E",
+    "LLM polish path with live provider"
+  ]
+}
