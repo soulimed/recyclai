@@ -1,0 +1,1225 @@
+{
+  "schema_version": "recyclai-phase8g-coverage-v1",
+  "generated_at": "2026-12-19T12:18:31.715047+00:00",
+  "split": "test",
+  "baseline_v1": {
+    "gt_total": 2542,
+    "usable_detection_pct": 5.114083398898505,
+    "uncertain_detection_pct": 1.8489378442171518,
+    "no_detection_pct": 93.03697875688434,
+    "counts": {
+      "usable": 130,
+      "uncertain": 47,
+      "missed": 2365
+    },
+    "by_class": {
+      "integrated_circuit": {
+        "gt": 404,
+        "usable": 82,
+        "uncertain": 12,
+        "missed": 310
+      },
+      "resistor": {
+        "gt": 748,
+        "usable": 30,
+        "uncertain": 21,
+        "missed": 697
+      },
+      "capacitor": {
+        "gt": 732,
+        "usable": 7,
+        "uncertain": 7,
+        "missed": 718
+      },
+      "inductor": {
+        "gt": 51,
+        "usable": 0,
+        "uncertain": 0,
+        "missed": 51
+      },
+      "connector": {
+        "gt": 198,
+        "usable": 0,
+        "uncertain": 0,
+        "missed": 198
+      },
+      "diode": {
+        "gt": 67,
+        "usable": 0,
+        "uncertain": 0,
+        "missed": 67
+      },
+      "transistor": {
+        "gt": 76,
+        "usable": 2,
+        "uncertain": 1,
+        "missed": 73
+      },
+      "other": {
+        "gt": 266,
+        "usable": 9,
+        "uncertain": 6,
+        "missed": 251
+      }
+    },
+    "by_board": {
+      "kaggle-button12": {
+        "gt": 1,
+        "usable": 0,
+        "uncertain": 0,
+        "missed": 1
+      },
+      "kaggle-clock15": {
+        "gt": 1,
+        "usable": 0,
+        "uncertain": 0,
+        "missed": 1
+      },
+      "kaggle-HackRF": {
+        "gt": 242,
+        "usable": 5,
+        "uncertain": 0,
+        "missed": 237
+      },
+      "kaggle-inductor10": {
+        "gt": 1,
+        "usable": 0,
+        "uncertain": 0,
+        "missed": 1
+      },
+      "kaggle-inductor12": {
+        "gt": 1,
+        "usable": 0,
+        "uncertain": 0,
+        "missed": 1
+      },
+      "kaggle-inductor13": {
+        "gt": 1,
+        "usable": 0,
+        "uncertain": 0,
+        "missed": 1
+      },
+      "kaggle-inductor44": {
+        "gt": 1,
+        "usable": 0,
+        "uncertain": 0,
+        "missed": 1
+      },
+      "kaggle-inductor58": {
+        "gt": 1,
+        "usable": 0,
+        "uncertain": 0,
+        "missed": 1
+      },
+      "kaggle-inductor64": {
+        "gt": 1,
+        "usable": 0,
+        "uncertain": 0,
+        "missed": 1
+      },
+      "kaggle-pcb-vision-28": {
+        "gt": 26,
+        "usable": 1,
+        "uncertain": 0,
+        "missed": 25
+      },
+      "kaggle-pcb-vision-3": {
+        "gt": 26,
+        "usable": 3,
+        "uncertain": 0,
+        "missed": 23
+      },
+      "kaggle-pcb-vision-35": {
+        "gt": 10,
+        "usable": 2,
+        "uncertain": 0,
+        "missed": 8
+      },
+      "kaggle-pcb-vision-38": {
+        "gt": 39,
+        "usable": 2,
+        "uncertain": 1,
+        "missed": 36
+      },
+      "kaggle-pcb-vision-44": {
+        "gt": 10,
+        "usable": 8,
+        "uncertain": 0,
+        "missed": 2
+      },
+      "kaggle-pcb-vision-51": {
+        "gt": 12,
+        "usable": 5,
+        "uncertain": 0,
+        "missed": 7
+      },
+      "kaggle-pcb-vision-6": {
+        "gt": 111,
+        "usable": 1,
+        "uncertain": 0,
+        "missed": 110
+      },
+      "kaggle-pcb-vision-7": {
+        "gt": 8,
+        "usable": 0,
+        "uncertain": 0,
+        "missed": 8
+      },
+      "kaggle-PCBA_1": {
+        "gt": 11,
+        "usable": 5,
+        "uncertain": 0,
+        "missed": 6
+      },
+      "kaggle-PCBA_101": {
+        "gt": 34,
+        "usable": 1,
+        "uncertain": 3,
+        "missed": 30
+      },
+      "kaggle-PCBA_103": {
+        "gt": 13,
+        "usable": 3,
+        "uncertain": 1,
+        "missed": 9
+      },
+      "kaggle-PCBA_109": {
+        "gt": 53,
+        "usable": 4,
+        "uncertain": 3,
+        "missed": 46
+      },
+      "kaggle-PCBA_116": {
+        "gt": 30,
+        "usable": 5,
+        "uncertain": 1,
+        "missed": 24
+      },
+      "kaggle-PCBA_117": {
+        "gt": 11,
+        "usable": 0,
+        "uncertain": 2,
+        "missed": 9
+      },
+      "kaggle-PCBA_126": {
+        "gt": 62,
+        "usable": 14,
+        "uncertain": 8,
+        "missed": 40
+      },
+      "kaggle-PCBA_148": {
+        "gt": 1,
+        "usable": 0,
+        "uncertain": 0,
+        "missed": 1
+      },
+      "kaggle-PCBA_154": {
+        "gt": 121,
+        "usable": 3,
+        "uncertain": 3,
+        "missed": 115
+      },
+      "kaggle-PCBA_160": {
+        "gt": 12,
+        "usable": 0,
+        "uncertain": 0,
+        "missed": 12
+      },
+      "kaggle-PCBA_163": {
+        "gt": 10,
+        "usable": 0,
+        "uncertain": 0,
+        "missed": 10
+      },
+      "kaggle-PCBA_164": {
+        "gt": 40,
+        "usable": 0,
+        "uncertain": 0,
+        "missed": 40
+      },
+      "kaggle-PCBA_175": {
+        "gt": 4,
+        "usable": 2,
+        "uncertain": 0,
+        "missed": 2
+      },
+      "kaggle-PCBA_18": {
+        "gt": 12,
+        "usable": 0,
+        "uncertain": 0,
+        "missed": 12
+      },
+      "kaggle-PCBA_182": {
+        "gt": 5,
+        "usable": 1,
+        "uncertain": 0,
+        "missed": 4
+      },
+      "kaggle-PCBA_184": {
+        "gt": 46,
+        "usable": 0,
+        "uncertain": 0,
+        "missed": 46
+      },
+      "kaggle-PCBA_191": {
+        "gt": 3,
+        "usable": 0,
+        "uncertain": 0,
+        "missed": 3
+      },
+      "kaggle-PCBA_225": {
+        "gt": 24,
+        "usable": 0,
+        "uncertain": 0,
+        "missed": 24
+      },
+      "kaggle-PCBA_230": {
+        "gt": 6,
+        "usable": 1,
+        "uncertain": 0,
+        "missed": 5
+      },
+      "kaggle-PCBA_234": {
+        "gt": 2,
+        "usable": 0,
+        "uncertain": 0,
+        "missed": 2
+      },
+      "kaggle-PCBA_243": {
+        "gt": 1,
+        "usable": 0,
+        "uncertain": 0,
+        "missed": 1
+      },
+      "kaggle-PCBA_251": {
+        "gt": 1,
+        "usable": 0,
+        "uncertain": 0,
+        "missed": 1
+      },
+      "kaggle-PCBA_255": {
+        "gt": 2,
+        "usable": 2,
+        "uncertain": 0,
+        "missed": 0
+      },
+      "kaggle-PCBA_257": {
+        "gt": 19,
+        "usable": 0,
+        "uncertain": 0,
+        "missed": 19
+      },
+      "kaggle-PCBA_263": {
+        "gt": 21,
+        "usable": 0,
+        "uncertain": 1,
+        "missed": 20
+      },
+      "kaggle-PCBA_265": {
+        "gt": 4,
+        "usable": 0,
+        "uncertain": 0,
+        "missed": 4
+      },
+      "kaggle-PCBA_276": {
+        "gt": 4,
+        "usable": 1,
+        "uncertain": 0,
+        "missed": 3
+      },
+      "kaggle-PCBA_279": {
+        "gt": 13,
+        "usable": 0,
+        "uncertain": 0,
+        "missed": 13
+      },
+      "kaggle-PCBA_281": {
+        "gt": 11,
+        "usable": 0,
+        "uncertain": 0,
+        "missed": 11
+      },
+      "kaggle-PCBA_301": {
+        "gt": 1,
+        "usable": 0,
+        "uncertain": 0,
+        "missed": 1
+      },
+      "kaggle-PCBA_306": {
+        "gt": 9,
+        "usable": 1,
+        "uncertain": 0,
+        "missed": 8
+      },
+      "kaggle-PCBA_330": {
+        "gt": 1,
+        "usable": 0,
+        "uncertain": 0,
+        "missed": 1
+      },
+      "kaggle-PCBA_336": {
+        "gt": 15,
+        "usable": 0,
+        "uncertain": 0,
+        "missed": 15
+      },
+      "kaggle-PCBA_340": {
+        "gt": 14,
+        "usable": 2,
+        "uncertain": 2,
+        "missed": 10
+      },
+      "kaggle-PCBA_346": {
+        "gt": 15,
+        "usable": 0,
+        "uncertain": 1,
+        "missed": 14
+      },
+      "kaggle-PCBA_353": {
+        "gt": 1,
+        "usable": 0,
+        "uncertain": 0,
+        "missed": 1
+      },
+      "kaggle-PCBA_356": {
+        "gt": 1,
+        "usable": 0,
+        "uncertain": 0,
+        "missed": 1
+      },
+      "kaggle-PCBA_365": {
+        "gt": 1,
+        "usable": 0,
+        "uncertain": 0,
+        "missed": 1
+      },
+      "kaggle-PCBA_46": {
+        "gt": 21,
+        "usable": 3,
+        "uncertain": 2,
+        "missed": 16
+      },
+      "kaggle-PCBA_507": {
+        "gt": 1,
+        "usable": 0,
+        "uncertain": 0,
+        "missed": 1
+      },
+      "kaggle-PCBA_515": {
+        "gt": 7,
+        "usable": 0,
+        "uncertain": 0,
+        "missed": 7
+      },
+      "kaggle-PCBA_518": {
+        "gt": 7,
+        "usable": 1,
+        "uncertain": 2,
+        "missed": 4
+      },
+      "kaggle-PCBA_523": {
+        "gt": 30,
+        "usable": 5,
+        "uncertain": 1,
+        "missed": 24
+      },
+      "kaggle-PCBA_536": {
+        "gt": 2,
+        "usable": 0,
+        "uncertain": 0,
+        "missed": 2
+      },
+      "kaggle-PCBA_537": {
+        "gt": 1,
+        "usable": 0,
+        "uncertain": 0,
+        "missed": 1
+      },
+      "kaggle-PCBA_544": {
+        "gt": 1,
+        "usable": 0,
+        "uncertain": 0,
+        "missed": 1
+      },
+      "kaggle-PCBA_553": {
+        "gt": 15,
+        "usable": 1,
+        "uncertain": 0,
+        "missed": 14
+      },
+      "kaggle-PCBA_569": {
+        "gt": 1,
+        "usable": 0,
+        "uncertain": 0,
+        "missed": 1
+      },
+      "kaggle-PCBA_570": {
+        "gt": 14,
+        "usable": 0,
+        "uncertain": 0,
+        "missed": 14
+      },
+      "kaggle-PCBA_571": {
+        "gt": 14,
+        "usable": 0,
+        "uncertain": 2,
+        "missed": 12
+      },
+      "kaggle-PCBA_572": {
+        "gt": 17,
+        "usable": 1,
+        "uncertain": 0,
+        "missed": 16
+      },
+      "kaggle-PCBA_585": {
+        "gt": 5,
+        "usable": 0,
+        "uncertain": 0,
+        "missed": 5
+      },
+      "kaggle-PCBA_587": {
+        "gt": 20,
+        "usable": 3,
+        "uncertain": 0,
+        "missed": 17
+      },
+      "kaggle-PCBA_603": {
+        "gt": 2,
+        "usable": 0,
+        "uncertain": 0,
+        "missed": 2
+      },
+      "kaggle-PCBA_608": {
+        "gt": 10,
+        "usable": 1,
+        "uncertain": 1,
+        "missed": 8
+      },
+      "kaggle-PCBA_614": {
+        "gt": 3,
+        "usable": 0,
+        "uncertain": 0,
+        "missed": 3
+      },
+      "kaggle-PCBA_623": {
+        "gt": 10,
+        "usable": 1,
+        "uncertain": 1,
+        "missed": 8
+      },
+      "kaggle-PCBA_73": {
+        "gt": 18,
+        "usable": 4,
+        "uncertain": 3,
+        "missed": 11
+      },
+      "kaggle-PCBA_8": {
+        "gt": 23,
+        "usable": 0,
+        "uncertain": 0,
+        "missed": 23
+      },
+      "kaggle-PCBA_85": {
+        "gt": 28,
+        "usable": 7,
+        "uncertain": 4,
+        "missed": 17
+      },
+      "kaggle-PCBA_91": {
+        "gt": 22,
+        "usable": 2,
+        "uncertain": 0,
+        "missed": 20
+      },
+      "kaggle-PCBA_92": {
+        "gt": 1,
+        "usable": 0,
+        "uncertain": 0,
+        "missed": 1
+      },
+      "kaggle-potentiometer12": {
+        "gt": 1,
+        "usable": 0,
+        "uncertain": 0,
+        "missed": 1
+      },
+      "kaggle-s10_front": {
+        "gt": 154,
+        "usable": 1,
+        "uncertain": 0,
+        "missed": 153
+      },
+      "kaggle-s12_front": {
+        "gt": 244,
+        "usable": 4,
+        "uncertain": 1,
+        "missed": 239
+      },
+      "kaggle-s14_front1": {
+        "gt": 103,
+        "usable": 10,
+        "uncertain": 1,
+        "missed": 92
+      },
+      "kaggle-s22_front": {
+        "gt": 220,
+        "usable": 4,
+        "uncertain": 0,
+        "missed": 216
+      },
+      "kaggle-s27_front": {
+        "gt": 22,
+        "usable": 0,
+        "uncertain": 1,
+        "missed": 21
+      },
+      "kaggle-transistor44": {
+        "gt": 1,
+        "usable": 0,
+        "uncertain": 0,
+        "missed": 1
+      },
+      "kaggle-transistor51": {
+        "gt": 1,
+        "usable": 0,
+        "uncertain": 0,
+        "missed": 1
+      },
+      "kaggle-transistor58": {
+        "gt": 1,
+        "usable": 0,
+        "uncertain": 0,
+        "missed": 1
+      },
+      "kaggle-UTL-016": {
+        "gt": 69,
+        "usable": 3,
+        "uncertain": 2,
+        "missed": 64
+      },
+      "kaggle-Virtex6": {
+        "gt": 289,
+        "usable": 2,
+        "uncertain": 0,
+        "missed": 287
+      },
+      "kaggle-Ztex": {
+        "gt": 38,
+        "usable": 5,
+        "uncertain": 0,
+        "missed": 33
+      }
+    },
+    "definition": "usable = GT matched by accepted profile prediction (same class, IoU\u22650.5); uncertain = matched only by review-band prediction; missed = no match. Coverage \u2260 precision."
+  },
+  "precision_v1": {
+    "gt_total": 2542,
+    "usable_detection_pct": 3.225806451612903,
+    "uncertain_detection_pct": 3.3438237608182533,
+    "no_detection_pct": 93.43036978756885,
+    "counts": {
+      "usable": 82,
+      "uncertain": 85,
+      "missed": 2375
+    },
+    "by_class": {
+      "integrated_circuit": {
+        "gt": 404,
+        "usable": 62,
+        "uncertain": 25,
+        "missed": 317
+      },
+      "resistor": {
+        "gt": 748,
+        "usable": 12,
+        "uncertain": 39,
+        "missed": 697
+      },
+      "capacitor": {
+        "gt": 732,
+        "usable": 3,
+        "uncertain": 11,
+        "missed": 718
+      },
+      "inductor": {
+        "gt": 51,
+        "usable": 0,
+        "uncertain": 0,
+        "missed": 51
+      },
+      "connector": {
+        "gt": 198,
+        "usable": 0,
+        "uncertain": 0,
+        "missed": 198
+      },
+      "diode": {
+        "gt": 67,
+        "usable": 0,
+        "uncertain": 0,
+        "missed": 67
+      },
+      "transistor": {
+        "gt": 76,
+        "usable": 0,
+        "uncertain": 3,
+        "missed": 73
+      },
+      "other": {
+        "gt": 266,
+        "usable": 5,
+        "uncertain": 7,
+        "missed": 254
+      }
+    },
+    "by_board": {
+      "kaggle-button12": {
+        "gt": 1,
+        "usable": 0,
+        "uncertain": 0,
+        "missed": 1
+      },
+      "kaggle-clock15": {
+        "gt": 1,
+        "usable": 0,
+        "uncertain": 0,
+        "missed": 1
+      },
+      "kaggle-HackRF": {
+        "gt": 242,
+        "usable": 5,
+        "uncertain": 0,
+        "missed": 237
+      },
+      "kaggle-inductor10": {
+        "gt": 1,
+        "usable": 0,
+        "uncertain": 0,
+        "missed": 1
+      },
+      "kaggle-inductor12": {
+        "gt": 1,
+        "usable": 0,
+        "uncertain": 0,
+        "missed": 1
+      },
+      "kaggle-inductor13": {
+        "gt": 1,
+        "usable": 0,
+        "uncertain": 0,
+        "missed": 1
+      },
+      "kaggle-inductor44": {
+        "gt": 1,
+        "usable": 0,
+        "uncertain": 0,
+        "missed": 1
+      },
+      "kaggle-inductor58": {
+        "gt": 1,
+        "usable": 0,
+        "uncertain": 0,
+        "missed": 1
+      },
+      "kaggle-inductor64": {
+        "gt": 1,
+        "usable": 0,
+        "uncertain": 0,
+        "missed": 1
+      },
+      "kaggle-pcb-vision-28": {
+        "gt": 26,
+        "usable": 1,
+        "uncertain": 0,
+        "missed": 25
+      },
+      "kaggle-pcb-vision-3": {
+        "gt": 26,
+        "usable": 3,
+        "uncertain": 0,
+        "missed": 23
+      },
+      "kaggle-pcb-vision-35": {
+        "gt": 10,
+        "usable": 1,
+        "uncertain": 1,
+        "missed": 8
+      },
+      "kaggle-pcb-vision-38": {
+        "gt": 39,
+        "usable": 1,
+        "uncertain": 2,
+        "missed": 36
+      },
+      "kaggle-pcb-vision-44": {
+        "gt": 10,
+        "usable": 8,
+        "uncertain": 0,
+        "missed": 2
+      },
+      "kaggle-pcb-vision-51": {
+        "gt": 12,
+        "usable": 4,
+        "uncertain": 1,
+        "missed": 7
+      },
+      "kaggle-pcb-vision-6": {
+        "gt": 111,
+        "usable": 1,
+        "uncertain": 0,
+        "missed": 110
+      },
+      "kaggle-pcb-vision-7": {
+        "gt": 8,
+        "usable": 0,
+        "uncertain": 0,
+        "missed": 8
+      },
+      "kaggle-PCBA_1": {
+        "gt": 11,
+        "usable": 5,
+        "uncertain": 0,
+        "missed": 6
+      },
+      "kaggle-PCBA_101": {
+        "gt": 34,
+        "usable": 0,
+        "uncertain": 4,
+        "missed": 30
+      },
+      "kaggle-PCBA_103": {
+        "gt": 13,
+        "usable": 2,
+        "uncertain": 2,
+        "missed": 9
+      },
+      "kaggle-PCBA_109": {
+        "gt": 53,
+        "usable": 1,
+        "uncertain": 6,
+        "missed": 46
+      },
+      "kaggle-PCBA_116": {
+        "gt": 30,
+        "usable": 1,
+        "uncertain": 5,
+        "missed": 24
+      },
+      "kaggle-PCBA_117": {
+        "gt": 11,
+        "usable": 0,
+        "uncertain": 2,
+        "missed": 9
+      },
+      "kaggle-PCBA_126": {
+        "gt": 62,
+        "usable": 4,
+        "uncertain": 15,
+        "missed": 43
+      },
+      "kaggle-PCBA_148": {
+        "gt": 1,
+        "usable": 0,
+        "uncertain": 0,
+        "missed": 1
+      },
+      "kaggle-PCBA_154": {
+        "gt": 121,
+        "usable": 3,
+        "uncertain": 3,
+        "missed": 115
+      },
+      "kaggle-PCBA_160": {
+        "gt": 12,
+        "usable": 0,
+        "uncertain": 0,
+        "missed": 12
+      },
+      "kaggle-PCBA_163": {
+        "gt": 10,
+        "usable": 0,
+        "uncertain": 0,
+        "missed": 10
+      },
+      "kaggle-PCBA_164": {
+        "gt": 40,
+        "usable": 0,
+        "uncertain": 0,
+        "missed": 40
+      },
+      "kaggle-PCBA_175": {
+        "gt": 4,
+        "usable": 2,
+        "uncertain": 0,
+        "missed": 2
+      },
+      "kaggle-PCBA_18": {
+        "gt": 12,
+        "usable": 0,
+        "uncertain": 0,
+        "missed": 12
+      },
+      "kaggle-PCBA_182": {
+        "gt": 5,
+        "usable": 0,
+        "uncertain": 0,
+        "missed": 5
+      },
+      "kaggle-PCBA_184": {
+        "gt": 46,
+        "usable": 0,
+        "uncertain": 0,
+        "missed": 46
+      },
+      "kaggle-PCBA_191": {
+        "gt": 3,
+        "usable": 0,
+        "uncertain": 0,
+        "missed": 3
+      },
+      "kaggle-PCBA_225": {
+        "gt": 24,
+        "usable": 0,
+        "uncertain": 0,
+        "missed": 24
+      },
+      "kaggle-PCBA_230": {
+        "gt": 6,
+        "usable": 0,
+        "uncertain": 0,
+        "missed": 6
+      },
+      "kaggle-PCBA_234": {
+        "gt": 2,
+        "usable": 0,
+        "uncertain": 0,
+        "missed": 2
+      },
+      "kaggle-PCBA_243": {
+        "gt": 1,
+        "usable": 0,
+        "uncertain": 0,
+        "missed": 1
+      },
+      "kaggle-PCBA_251": {
+        "gt": 1,
+        "usable": 0,
+        "uncertain": 0,
+        "missed": 1
+      },
+      "kaggle-PCBA_255": {
+        "gt": 2,
+        "usable": 2,
+        "uncertain": 0,
+        "missed": 0
+      },
+      "kaggle-PCBA_257": {
+        "gt": 19,
+        "usable": 0,
+        "uncertain": 0,
+        "missed": 19
+      },
+      "kaggle-PCBA_263": {
+        "gt": 21,
+        "usable": 0,
+        "uncertain": 1,
+        "missed": 20
+      },
+      "kaggle-PCBA_265": {
+        "gt": 4,
+        "usable": 1,
+        "uncertain": 0,
+        "missed": 3
+      },
+      "kaggle-PCBA_276": {
+        "gt": 4,
+        "usable": 1,
+        "uncertain": 0,
+        "missed": 3
+      },
+      "kaggle-PCBA_279": {
+        "gt": 13,
+        "usable": 0,
+        "uncertain": 0,
+        "missed": 13
+      },
+      "kaggle-PCBA_281": {
+        "gt": 11,
+        "usable": 0,
+        "uncertain": 0,
+        "missed": 11
+      },
+      "kaggle-PCBA_301": {
+        "gt": 1,
+        "usable": 0,
+        "uncertain": 0,
+        "missed": 1
+      },
+      "kaggle-PCBA_306": {
+        "gt": 9,
+        "usable": 0,
+        "uncertain": 0,
+        "missed": 9
+      },
+      "kaggle-PCBA_330": {
+        "gt": 1,
+        "usable": 0,
+        "uncertain": 0,
+        "missed": 1
+      },
+      "kaggle-PCBA_336": {
+        "gt": 15,
+        "usable": 0,
+        "uncertain": 0,
+        "missed": 15
+      },
+      "kaggle-PCBA_340": {
+        "gt": 14,
+        "usable": 0,
+        "uncertain": 3,
+        "missed": 11
+      },
+      "kaggle-PCBA_346": {
+        "gt": 15,
+        "usable": 0,
+        "uncertain": 0,
+        "missed": 15
+      },
+      "kaggle-PCBA_353": {
+        "gt": 1,
+        "usable": 0,
+        "uncertain": 0,
+        "missed": 1
+      },
+      "kaggle-PCBA_356": {
+        "gt": 1,
+        "usable": 0,
+        "uncertain": 0,
+        "missed": 1
+      },
+      "kaggle-PCBA_365": {
+        "gt": 1,
+        "usable": 0,
+        "uncertain": 0,
+        "missed": 1
+      },
+      "kaggle-PCBA_46": {
+        "gt": 21,
+        "usable": 1,
+        "uncertain": 4,
+        "missed": 16
+      },
+      "kaggle-PCBA_507": {
+        "gt": 1,
+        "usable": 0,
+        "uncertain": 0,
+        "missed": 1
+      },
+      "kaggle-PCBA_515": {
+        "gt": 7,
+        "usable": 0,
+        "uncertain": 0,
+        "missed": 7
+      },
+      "kaggle-PCBA_518": {
+        "gt": 7,
+        "usable": 1,
+        "uncertain": 2,
+        "missed": 4
+      },
+      "kaggle-PCBA_523": {
+        "gt": 30,
+        "usable": 1,
+        "uncertain": 5,
+        "missed": 24
+      },
+      "kaggle-PCBA_536": {
+        "gt": 2,
+        "usable": 0,
+        "uncertain": 0,
+        "missed": 2
+      },
+      "kaggle-PCBA_537": {
+        "gt": 1,
+        "usable": 0,
+        "uncertain": 0,
+        "missed": 1
+      },
+      "kaggle-PCBA_544": {
+        "gt": 1,
+        "usable": 0,
+        "uncertain": 0,
+        "missed": 1
+      },
+      "kaggle-PCBA_553": {
+        "gt": 15,
+        "usable": 0,
+        "uncertain": 0,
+        "missed": 15
+      },
+      "kaggle-PCBA_569": {
+        "gt": 1,
+        "usable": 0,
+        "uncertain": 0,
+        "missed": 1
+      },
+      "kaggle-PCBA_570": {
+        "gt": 14,
+        "usable": 0,
+        "uncertain": 0,
+        "missed": 14
+      },
+      "kaggle-PCBA_571": {
+        "gt": 14,
+        "usable": 0,
+        "uncertain": 1,
+        "missed": 13
+      },
+      "kaggle-PCBA_572": {
+        "gt": 17,
+        "usable": 0,
+        "uncertain": 1,
+        "missed": 16
+      },
+      "kaggle-PCBA_585": {
+        "gt": 5,
+        "usable": 0,
+        "uncertain": 0,
+        "missed": 5
+      },
+      "kaggle-PCBA_587": {
+        "gt": 20,
+        "usable": 2,
+        "uncertain": 1,
+        "missed": 17
+      },
+      "kaggle-PCBA_603": {
+        "gt": 2,
+        "usable": 0,
+        "uncertain": 0,
+        "missed": 2
+      },
+      "kaggle-PCBA_608": {
+        "gt": 10,
+        "usable": 0,
+        "uncertain": 2,
+        "missed": 8
+      },
+      "kaggle-PCBA_614": {
+        "gt": 3,
+        "usable": 0,
+        "uncertain": 0,
+        "missed": 3
+      },
+      "kaggle-PCBA_623": {
+        "gt": 10,
+        "usable": 0,
+        "uncertain": 2,
+        "missed": 8
+      },
+      "kaggle-PCBA_73": {
+        "gt": 18,
+        "usable": 1,
+        "uncertain": 6,
+        "missed": 11
+      },
+      "kaggle-PCBA_8": {
+        "gt": 23,
+        "usable": 0,
+        "uncertain": 0,
+        "missed": 23
+      },
+      "kaggle-PCBA_85": {
+        "gt": 28,
+        "usable": 3,
+        "uncertain": 8,
+        "missed": 17
+      },
+      "kaggle-PCBA_91": {
+        "gt": 22,
+        "usable": 2,
+        "uncertain": 0,
+        "missed": 20
+      },
+      "kaggle-PCBA_92": {
+        "gt": 1,
+        "usable": 0,
+        "uncertain": 0,
+        "missed": 1
+      },
+      "kaggle-potentiometer12": {
+        "gt": 1,
+        "usable": 0,
+        "uncertain": 0,
+        "missed": 1
+      },
+      "kaggle-s10_front": {
+        "gt": 154,
+        "usable": 1,
+        "uncertain": 0,
+        "missed": 153
+      },
+      "kaggle-s12_front": {
+        "gt": 244,
+        "usable": 4,
+        "uncertain": 1,
+        "missed": 239
+      },
+      "kaggle-s14_front1": {
+        "gt": 103,
+        "usable": 9,
+        "uncertain": 2,
+        "missed": 92
+      },
+      "kaggle-s22_front": {
+        "gt": 220,
+        "usable": 4,
+        "uncertain": 0,
+        "missed": 216
+      },
+      "kaggle-s27_front": {
+        "gt": 22,
+        "usable": 0,
+        "uncertain": 0,
+        "missed": 22
+      },
+      "kaggle-transistor44": {
+        "gt": 1,
+        "usable": 0,
+        "uncertain": 0,
+        "missed": 1
+      },
+      "kaggle-transistor51": {
+        "gt": 1,
+        "usable": 0,
+        "uncertain": 0,
+        "missed": 1
+      },
+      "kaggle-transistor58": {
+        "gt": 1,
+        "usable": 0,
+        "uncertain": 0,
+        "missed": 1
+      },
+      "kaggle-UTL-016": {
+        "gt": 69,
+        "usable": 2,
+        "uncertain": 3,
+        "missed": 64
+      },
+      "kaggle-Virtex6": {
+        "gt": 289,
+        "usable": 2,
+        "uncertain": 0,
+        "missed": 287
+      },
+      "kaggle-Ztex": {
+        "gt": 38,
+        "usable": 3,
+        "uncertain": 2,
+        "missed": 33
+      }
+    },
+    "definition": "usable = GT matched by accepted profile prediction (same class, IoU\u22650.5); uncertain = matched only by review-band prediction; missed = no match. Coverage \u2260 precision."
+  }
+}

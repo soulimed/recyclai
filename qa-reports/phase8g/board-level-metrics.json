@@ -1,0 +1,2210 @@
+{
+  "schema_version": "recyclai-phase8g-board-metrics-v1",
+  "generated_at": "2026-12-19T12:18:31.715044+00:00",
+  "split": "test",
+  "precision_v1": {
+    "boards": [
+      {
+        "board_id": "kaggle-PCBA_255",
+        "style": "pcba",
+        "images": 1,
+        "image_names": [
+          "PCBA_255.jpg"
+        ],
+        "gt_boxes": 2,
+        "accepted_predictions": 2,
+        "uncertain_predictions": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "gt_area_median": 0.2864005005933758,
+        "gt_area_mean": 0.2864005005933758,
+        "usable_coverage_pct": 100.0,
+        "uncertain_coverage_pct": 0.0,
+        "missed_coverage_pct": 0.0
+      },
+      {
+        "board_id": "kaggle-pcb-vision-44",
+        "style": "pcb_vision",
+        "images": 1,
+        "image_names": [
+          "pcb-vision-44.png"
+        ],
+        "gt_boxes": 10,
+        "accepted_predictions": 8,
+        "uncertain_predictions": 0,
+        "precision": 1.0,
+        "recall": 0.8,
+        "f1": 0.888888888888889,
+        "tp": 8,
+        "fp": 0,
+        "fn": 2,
+        "gt_area_median": 0.009638280594056681,
+        "gt_area_mean": 0.011613938860060836,
+        "usable_coverage_pct": 80.0,
+        "uncertain_coverage_pct": 0.0,
+        "missed_coverage_pct": 20.0
+      },
+      {
+        "board_id": "kaggle-PCBA_175",
+        "style": "pcba",
+        "images": 1,
+        "image_names": [
+          "PCBA_175.jpg"
+        ],
+        "gt_boxes": 4,
+        "accepted_predictions": 2,
+        "uncertain_predictions": 1,
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1": 0.6666666666666666,
+        "tp": 2,
+        "fp": 0,
+        "fn": 2,
+        "gt_area_median": 0.06135694444444446,
+        "gt_area_mean": 0.08822569444444446,
+        "usable_coverage_pct": 50.0,
+        "uncertain_coverage_pct": 0.0,
+        "missed_coverage_pct": 50.0
+      },
+      {
+        "board_id": "kaggle-PCBA_1",
+        "style": "pcba",
+        "images": 1,
+        "image_names": [
+          "PCBA_1.jpg"
+        ],
+        "gt_boxes": 11,
+        "accepted_predictions": 9,
+        "uncertain_predictions": 4,
+        "precision": 0.5555555555555556,
+        "recall": 0.45454545454545453,
+        "f1": 0.5,
+        "tp": 5,
+        "fp": 4,
+        "fn": 6,
+        "gt_area_median": 0.006647801886792454,
+        "gt_area_mean": 0.016965513636363637,
+        "usable_coverage_pct": 45.45454545454545,
+        "uncertain_coverage_pct": 0.0,
+        "missed_coverage_pct": 54.54545454545455
+      },
+      {
+        "board_id": "kaggle-pcb-vision-51",
+        "style": "pcb_vision",
+        "images": 1,
+        "image_names": [
+          "pcb-vision-51.png"
+        ],
+        "gt_boxes": 12,
+        "accepted_predictions": 4,
+        "uncertain_predictions": 2,
+        "precision": 1.0,
+        "recall": 0.3333333333333333,
+        "f1": 0.5,
+        "tp": 4,
+        "fp": 0,
+        "fn": 8,
+        "gt_area_median": 0.012919513779559862,
+        "gt_area_mean": 0.010194023564554776,
+        "usable_coverage_pct": 33.333333333333336,
+        "uncertain_coverage_pct": 8.333333333333334,
+        "missed_coverage_pct": 58.333333333333336
+      },
+      {
+        "board_id": "kaggle-PCBA_265",
+        "style": "pcba",
+        "images": 1,
+        "image_names": [
+          "PCBA_265.jpg"
+        ],
+        "gt_boxes": 4,
+        "accepted_predictions": 1,
+        "uncertain_predictions": 1,
+        "precision": 1.0,
+        "recall": 0.25,
+        "f1": 0.4,
+        "tp": 1,
+        "fp": 0,
+        "fn": 3,
+        "gt_area_median": 0.030718641439205958,
+        "gt_area_mean": 0.05056140609425039,
+        "usable_coverage_pct": 25.0,
+        "uncertain_coverage_pct": 0.0,
+        "missed_coverage_pct": 75.0
+      },
+      {
+        "board_id": "kaggle-PCBA_276",
+        "style": "pcba",
+        "images": 1,
+        "image_names": [
+          "PCBA_276.jpeg"
+        ],
+        "gt_boxes": 4,
+        "accepted_predictions": 3,
+        "uncertain_predictions": 10,
+        "precision": 0.3333333333333333,
+        "recall": 0.25,
+        "f1": 0.28571428571428575,
+        "tp": 1,
+        "fp": 2,
+        "fn": 3,
+        "gt_area_median": 0.013744465401391015,
+        "gt_area_mean": 0.013931522007600634,
+        "usable_coverage_pct": 25.0,
+        "uncertain_coverage_pct": 0.0,
+        "missed_coverage_pct": 75.0
+      },
+      {
+        "board_id": "kaggle-PCBA_103",
+        "style": "pcba",
+        "images": 1,
+        "image_names": [
+          "PCBA_103.jpg"
+        ],
+        "gt_boxes": 13,
+        "accepted_predictions": 2,
+        "uncertain_predictions": 6,
+        "precision": 1.0,
+        "recall": 0.15384615384615385,
+        "f1": 0.2666666666666667,
+        "tp": 2,
+        "fp": 0,
+        "fn": 11,
+        "gt_area_median": 0.0024544553773642648,
+        "gt_area_mean": 0.011587878918076475,
+        "usable_coverage_pct": 15.384615384615385,
+        "uncertain_coverage_pct": 15.384615384615385,
+        "missed_coverage_pct": 69.23076923076923
+      },
+      {
+        "board_id": "kaggle-PCBA_518",
+        "style": "pcba",
+        "images": 1,
+        "image_names": [
+          "PCBA_518.jpg"
+        ],
+        "gt_boxes": 7,
+        "accepted_predictions": 2,
+        "uncertain_predictions": 3,
+        "precision": 0.5,
+        "recall": 0.14285714285714285,
+        "f1": 0.22222222222222224,
+        "tp": 1,
+        "fp": 1,
+        "fn": 6,
+        "gt_area_median": 0.02646458165603518,
+        "gt_area_mean": 0.07239180309920462,
+        "usable_coverage_pct": 14.285714285714286,
+        "uncertain_coverage_pct": 28.571428571428573,
+        "missed_coverage_pct": 57.142857142857146
+      },
+      {
+        "board_id": "kaggle-pcb-vision-3",
+        "style": "pcb_vision",
+        "images": 1,
+        "image_names": [
+          "pcb-vision-3.png"
+        ],
+        "gt_boxes": 26,
+        "accepted_predictions": 3,
+        "uncertain_predictions": 3,
+        "precision": 1.0,
+        "recall": 0.11538461538461539,
+        "f1": 0.20689655172413793,
+        "tp": 3,
+        "fp": 0,
+        "fn": 23,
+        "gt_area_median": 0.0008839814032121725,
+        "gt_area_mean": 0.001879023343520385,
+        "usable_coverage_pct": 11.538461538461538,
+        "uncertain_coverage_pct": 0.0,
+        "missed_coverage_pct": 88.46153846153847
+      },
+      {
+        "board_id": "kaggle-PCBA_587",
+        "style": "pcba",
+        "images": 1,
+        "image_names": [
+          "PCBA_587.jpg"
+        ],
+        "gt_boxes": 20,
+        "accepted_predictions": 2,
+        "uncertain_predictions": 1,
+        "precision": 1.0,
+        "recall": 0.1,
+        "f1": 0.18181818181818182,
+        "tp": 2,
+        "fp": 0,
+        "fn": 18,
+        "gt_area_median": 0.008390046,
+        "gt_area_mean": 0.015630905804999998,
+        "usable_coverage_pct": 10.0,
+        "uncertain_coverage_pct": 5.0,
+        "missed_coverage_pct": 85.0
+      },
+      {
+        "board_id": "kaggle-PCBA_85",
+        "style": "pcba",
+        "images": 1,
+        "image_names": [
+          "PCBA_85.jpg"
+        ],
+        "gt_boxes": 28,
+        "accepted_predictions": 7,
+        "uncertain_predictions": 15,
+        "precision": 0.42857142857142855,
+        "recall": 0.10714285714285714,
+        "f1": 0.17142857142857143,
+        "tp": 3,
+        "fp": 4,
+        "fn": 25,
+        "gt_area_median": 0.0031978213080369735,
+        "gt_area_mean": 0.011279920293839922,
+        "usable_coverage_pct": 10.714285714285714,
+        "uncertain_coverage_pct": 28.571428571428573,
+        "missed_coverage_pct": 60.714285714285715
+      },
+      {
+        "board_id": "kaggle-PCBA_91",
+        "style": "pcba",
+        "images": 1,
+        "image_names": [
+          "PCBA_91.jpg"
+        ],
+        "gt_boxes": 22,
+        "accepted_predictions": 2,
+        "uncertain_predictions": 7,
+        "precision": 1.0,
+        "recall": 0.09090909090909091,
+        "f1": 0.16666666666666669,
+        "tp": 2,
+        "fp": 0,
+        "fn": 20,
+        "gt_area_median": 0.002476085856247487,
+        "gt_area_mean": 0.004428603865586085,
+        "usable_coverage_pct": 9.090909090909092,
+        "uncertain_coverage_pct": 0.0,
+        "missed_coverage_pct": 90.9090909090909
+      },
+      {
+        "board_id": "kaggle-pcb-vision-35",
+        "style": "pcb_vision",
+        "images": 1,
+        "image_names": [
+          "pcb-vision-35.png"
+        ],
+        "gt_boxes": 10,
+        "accepted_predictions": 2,
+        "uncertain_predictions": 2,
+        "precision": 0.5,
+        "recall": 0.1,
+        "f1": 0.16666666666666669,
+        "tp": 1,
+        "fp": 1,
+        "fn": 9,
+        "gt_area_median": 0.002691562998692512,
+        "gt_area_mean": 0.003833011967619151,
+        "usable_coverage_pct": 10.0,
+        "uncertain_coverage_pct": 10.0,
+        "missed_coverage_pct": 80.0
+      },
+      {
+        "board_id": "kaggle-s14_front1",
+        "style": "other",
+        "images": 1,
+        "image_names": [
+          "s14_front1.png"
+        ],
+        "gt_boxes": 103,
+        "accepted_predictions": 12,
+        "uncertain_predictions": 8,
+        "precision": 0.75,
+        "recall": 0.08737864077669903,
+        "f1": 0.1565217391304348,
+        "tp": 9,
+        "fp": 3,
+        "fn": 94,
+        "gt_area_median": 0.00015776493064945015,
+        "gt_area_mean": 0.003001454266079167,
+        "usable_coverage_pct": 8.737864077669903,
+        "uncertain_coverage_pct": 1.941747572815534,
+        "missed_coverage_pct": 89.32038834951456
+      },
+      {
+        "board_id": "kaggle-Ztex",
+        "style": "other",
+        "images": 1,
+        "image_names": [
+          "Ztex.jpg"
+        ],
+        "gt_boxes": 38,
+        "accepted_predictions": 4,
+        "uncertain_predictions": 6,
+        "precision": 0.75,
+        "recall": 0.07894736842105263,
+        "f1": 0.14285714285714285,
+        "tp": 3,
+        "fp": 1,
+        "fn": 35,
+        "gt_area_median": 0.0023195684523809523,
+        "gt_area_mean": 0.01734972196115288,
+        "usable_coverage_pct": 7.894736842105263,
+        "uncertain_coverage_pct": 5.2631578947368425,
+        "missed_coverage_pct": 86.84210526315789
+      },
+      {
+        "board_id": "kaggle-PCBA_126",
+        "style": "pcba",
+        "images": 1,
+        "image_names": [
+          "PCBA_126.jpg"
+        ],
+        "gt_boxes": 62,
+        "accepted_predictions": 4,
+        "uncertain_predictions": 28,
+        "precision": 1.0,
+        "recall": 0.06451612903225806,
+        "f1": 0.12121212121212122,
+        "tp": 4,
+        "fp": 0,
+        "fn": 58,
+        "gt_area_median": 0.0023666841341259946,
+        "gt_area_mean": 0.006220808193501367,
+        "usable_coverage_pct": 6.451612903225806,
+        "uncertain_coverage_pct": 24.193548387096776,
+        "missed_coverage_pct": 69.35483870967742
+      },
+      {
+        "board_id": "kaggle-PCBA_73",
+        "style": "pcba",
+        "images": 1,
+        "image_names": [
+          "PCBA_73.jpg"
+        ],
+        "gt_boxes": 18,
+        "accepted_predictions": 2,
+        "uncertain_predictions": 7,
+        "precision": 0.5,
+        "recall": 0.05555555555555555,
+        "f1": 0.09999999999999999,
+        "tp": 1,
+        "fp": 1,
+        "fn": 17,
+        "gt_area_median": 0.004239646764114112,
+        "gt_area_mean": 0.01112772162927628,
+        "usable_coverage_pct": 5.555555555555555,
+        "uncertain_coverage_pct": 33.333333333333336,
+        "missed_coverage_pct": 61.111111111111114
+      },
+      {
+        "board_id": "kaggle-PCBA_46",
+        "style": "pcba",
+        "images": 1,
+        "image_names": [
+          "PCBA_46.jpg"
+        ],
+        "gt_boxes": 21,
+        "accepted_predictions": 1,
+        "uncertain_predictions": 16,
+        "precision": 1.0,
+        "recall": 0.047619047619047616,
+        "f1": 0.0909090909090909,
+        "tp": 1,
+        "fp": 0,
+        "fn": 20,
+        "gt_area_median": 0.002121114475521178,
+        "gt_area_mean": 0.01774814627991352,
+        "usable_coverage_pct": 4.761904761904762,
+        "uncertain_coverage_pct": 19.047619047619047,
+        "missed_coverage_pct": 76.19047619047619
+      },
+      {
+        "board_id": "kaggle-pcb-vision-28",
+        "style": "pcb_vision",
+        "images": 1,
+        "image_names": [
+          "pcb-vision-28.png"
+        ],
+        "gt_boxes": 26,
+        "accepted_predictions": 1,
+        "uncertain_predictions": 4,
+        "precision": 1.0,
+        "recall": 0.038461538461538464,
+        "f1": 0.07407407407407407,
+        "tp": 1,
+        "fp": 0,
+        "fn": 25,
+        "gt_area_median": 0.003251869633572651,
+        "gt_area_mean": 0.0036389150540343637,
+        "usable_coverage_pct": 3.8461538461538463,
+        "uncertain_coverage_pct": 0.0,
+        "missed_coverage_pct": 96.15384615384616
+      },
+      {
+        "board_id": "kaggle-PCBA_116",
+        "style": "pcba",
+        "images": 1,
+        "image_names": [
+          "PCBA_116.jpg"
+        ],
+        "gt_boxes": 30,
+        "accepted_predictions": 2,
+        "uncertain_predictions": 12,
+        "precision": 0.5,
+        "recall": 0.03333333333333333,
+        "f1": 0.0625,
+        "tp": 1,
+        "fp": 1,
+        "fn": 29,
+        "gt_area_median": 0.002891244848440189,
+        "gt_area_mean": 0.019027377349453395,
+        "usable_coverage_pct": 3.3333333333333335,
+        "uncertain_coverage_pct": 16.666666666666668,
+        "missed_coverage_pct": 80.0
+      },
+      {
+        "board_id": "kaggle-PCBA_523",
+        "style": "pcba",
+        "images": 1,
+        "image_names": [
+          "PCBA_523.jpg"
+        ],
+        "gt_boxes": 30,
+        "accepted_predictions": 3,
+        "uncertain_predictions": 20,
+        "precision": 0.3333333333333333,
+        "recall": 0.03333333333333333,
+        "f1": 0.0606060606060606,
+        "tp": 1,
+        "fp": 2,
+        "fn": 29,
+        "gt_area_median": 0.00285637697453797,
+        "gt_area_mean": 0.009376400728658583,
+        "usable_coverage_pct": 3.3333333333333335,
+        "uncertain_coverage_pct": 16.666666666666668,
+        "missed_coverage_pct": 80.0
+      },
+      {
+        "board_id": "kaggle-UTL-016",
+        "style": "other",
+        "images": 1,
+        "image_names": [
+          "UTL-016.jpg"
+        ],
+        "gt_boxes": 69,
+        "accepted_predictions": 5,
+        "uncertain_predictions": 21,
+        "precision": 0.4,
+        "recall": 0.028985507246376812,
+        "f1": 0.05405405405405405,
+        "tp": 2,
+        "fp": 3,
+        "fn": 67,
+        "gt_area_median": 0.0019201369141103974,
+        "gt_area_mean": 0.005744379353476773,
+        "usable_coverage_pct": 2.898550724637681,
+        "uncertain_coverage_pct": 4.3478260869565215,
+        "missed_coverage_pct": 92.7536231884058
+      },
+      {
+        "board_id": "kaggle-pcb-vision-38",
+        "style": "pcb_vision",
+        "images": 1,
+        "image_names": [
+          "pcb-vision-38.png"
+        ],
+        "gt_boxes": 39,
+        "accepted_predictions": 1,
+        "uncertain_predictions": 5,
+        "precision": 1.0,
+        "recall": 0.02564102564102564,
+        "f1": 0.05,
+        "tp": 1,
+        "fp": 0,
+        "fn": 38,
+        "gt_area_median": 0.0008822246979872894,
+        "gt_area_mean": 0.001608830273423626,
+        "usable_coverage_pct": 2.5641025641025643,
+        "uncertain_coverage_pct": 5.128205128205129,
+        "missed_coverage_pct": 92.3076923076923
+      },
+      {
+        "board_id": "kaggle-PCBA_154",
+        "style": "pcba",
+        "images": 1,
+        "image_names": [
+          "PCBA_154.jpg"
+        ],
+        "gt_boxes": 121,
+        "accepted_predictions": 6,
+        "uncertain_predictions": 12,
+        "precision": 0.5,
+        "recall": 0.024793388429752067,
+        "f1": 0.047244094488188976,
+        "tp": 3,
+        "fp": 3,
+        "fn": 118,
+        "gt_area_median": 0.0005827087560876622,
+        "gt_area_mean": 0.003157372054275786,
+        "usable_coverage_pct": 2.479338842975207,
+        "uncertain_coverage_pct": 2.479338842975207,
+        "missed_coverage_pct": 95.04132231404958
+      },
+      {
+        "board_id": "kaggle-HackRF",
+        "style": "named_devboard",
+        "images": 1,
+        "image_names": [
+          "HackRF.JPG"
+        ],
+        "gt_boxes": 242,
+        "accepted_predictions": 6,
+        "uncertain_predictions": 3,
+        "precision": 0.8333333333333334,
+        "recall": 0.02066115702479339,
+        "f1": 0.04032258064516129,
+        "tp": 5,
+        "fp": 1,
+        "fn": 237,
+        "gt_area_median": 0.0002294125123185504,
+        "gt_area_mean": 0.0014094657017970184,
+        "usable_coverage_pct": 2.0661157024793386,
+        "uncertain_coverage_pct": 0.0,
+        "missed_coverage_pct": 97.93388429752066
+      },
+      {
+        "board_id": "kaggle-PCBA_109",
+        "style": "pcba",
+        "images": 1,
+        "image_names": [
+          "PCBA_109.jpg"
+        ],
+        "gt_boxes": 53,
+        "accepted_predictions": 1,
+        "uncertain_predictions": 8,
+        "precision": 1.0,
+        "recall": 0.018867924528301886,
+        "f1": 0.037037037037037035,
+        "tp": 1,
+        "fp": 0,
+        "fn": 52,
+        "gt_area_median": 0.0008308105206655932,
+        "gt_area_mean": 0.003397807519487403,
+        "usable_coverage_pct": 1.8867924528301887,
+        "uncertain_coverage_pct": 11.320754716981131,
+        "missed_coverage_pct": 86.79245283018868
+      },
+      {
+        "board_id": "kaggle-s22_front",
+        "style": "other",
+        "images": 1,
+        "image_names": [
+          "s22_front.png"
+        ],
+        "gt_boxes": 220,
+        "accepted_predictions": 7,
+        "uncertain_predictions": 8,
+        "precision": 0.5714285714285714,
+        "recall": 0.01818181818181818,
+        "f1": 0.035242290748898675,
+        "tp": 4,
+        "fp": 3,
+        "fn": 216,
+        "gt_area_median": 0.00016222125628154857,
+        "gt_area_mean": 0.0004919940544553669,
+        "usable_coverage_pct": 1.8181818181818181,
+        "uncertain_coverage_pct": 0.0,
+        "missed_coverage_pct": 98.18181818181819
+      },
+      {
+        "board_id": "kaggle-s12_front",
+        "style": "other",
+        "images": 1,
+        "image_names": [
+          "s12_front.png"
+        ],
+        "gt_boxes": 244,
+        "accepted_predictions": 6,
+        "uncertain_predictions": 2,
+        "precision": 0.6666666666666666,
+        "recall": 0.01639344262295082,
+        "f1": 0.032,
+        "tp": 4,
+        "fp": 2,
+        "fn": 240,
+        "gt_area_median": 7.031091552866415e-05,
+        "gt_area_mean": 0.00033704261319924997,
+        "usable_coverage_pct": 1.639344262295082,
+        "uncertain_coverage_pct": 0.4098360655737705,
+        "missed_coverage_pct": 97.95081967213115
+      },
+      {
+        "board_id": "kaggle-pcb-vision-6",
+        "style": "pcb_vision",
+        "images": 1,
+        "image_names": [
+          "pcb-vision-6.png"
+        ],
+        "gt_boxes": 111,
+        "accepted_predictions": 1,
+        "uncertain_predictions": 3,
+        "precision": 1.0,
+        "recall": 0.009009009009009009,
+        "f1": 0.01785714285714286,
+        "tp": 1,
+        "fp": 0,
+        "fn": 110,
+        "gt_area_median": 0.001585648148148148,
+        "gt_area_mean": 0.001890113029696363,
+        "usable_coverage_pct": 0.9009009009009009,
+        "uncertain_coverage_pct": 0.0,
+        "missed_coverage_pct": 99.09909909909909
+      },
+      {
+        "board_id": "kaggle-Virtex6",
+        "style": "named_devboard",
+        "images": 1,
+        "image_names": [
+          "Virtex6.jpg"
+        ],
+        "gt_boxes": 289,
+        "accepted_predictions": 3,
+        "uncertain_predictions": 2,
+        "precision": 0.6666666666666666,
+        "recall": 0.006920415224913495,
+        "f1": 0.013698630136986302,
+        "tp": 2,
+        "fp": 1,
+        "fn": 287,
+        "gt_area_median": 0.00022294093105530626,
+        "gt_area_mean": 0.0012515767568694876,
+        "usable_coverage_pct": 0.6920415224913494,
+        "uncertain_coverage_pct": 0.0,
+        "missed_coverage_pct": 99.30795847750865
+      },
+      {
+        "board_id": "kaggle-s10_front",
+        "style": "other",
+        "images": 1,
+        "image_names": [
+          "s10_front.png"
+        ],
+        "gt_boxes": 154,
+        "accepted_predictions": 2,
+        "uncertain_predictions": 6,
+        "precision": 0.5,
+        "recall": 0.006493506493506494,
+        "f1": 0.012820512820512824,
+        "tp": 1,
+        "fp": 1,
+        "fn": 153,
+        "gt_area_median": 0.00010913046325716603,
+        "gt_area_mean": 0.0004481340216093905,
+        "usable_coverage_pct": 0.6493506493506493,
+        "uncertain_coverage_pct": 0.0,
+        "missed_coverage_pct": 99.35064935064935
+      },
+      {
+        "board_id": "kaggle-PCBA_101",
+        "style": "pcba",
+        "images": 1,
+        "image_names": [
+          "PCBA_101.jpg"
+        ],
+        "gt_boxes": 34,
+        "accepted_predictions": 2,
+        "uncertain_predictions": 11,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": null,
+        "tp": 0,
+        "fp": 2,
+        "fn": 34,
+        "gt_area_median": 0.0026199376947040496,
+        "gt_area_mean": 0.004455683831164865,
+        "usable_coverage_pct": 0.0,
+        "uncertain_coverage_pct": 11.764705882352942,
+        "missed_coverage_pct": 88.23529411764706
+      },
+      {
+        "board_id": "kaggle-PCBA_117",
+        "style": "pcba",
+        "images": 1,
+        "image_names": [
+          "PCBA_117.jpg"
+        ],
+        "gt_boxes": 11,
+        "accepted_predictions": 0,
+        "uncertain_predictions": 3,
+        "precision": null,
+        "recall": 0.0,
+        "f1": null,
+        "tp": 0,
+        "fp": 0,
+        "fn": 11,
+        "gt_area_median": 0.01824707766990291,
+        "gt_area_mean": 0.05350319245856624,
+        "usable_coverage_pct": 0.0,
+        "uncertain_coverage_pct": 18.181818181818183,
+        "missed_coverage_pct": 81.81818181818181
+      },
+      {
+        "board_id": "kaggle-PCBA_148",
+        "style": "pcba",
+        "images": 1,
+        "image_names": [
+          "PCBA_148.jpg"
+        ],
+        "gt_boxes": 1,
+        "accepted_predictions": 0,
+        "uncertain_predictions": 1,
+        "precision": null,
+        "recall": 0.0,
+        "f1": null,
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "gt_area_median": 0.6021258942383583,
+        "gt_area_mean": 0.6021258942383583,
+        "usable_coverage_pct": 0.0,
+        "uncertain_coverage_pct": 0.0,
+        "missed_coverage_pct": 100.0
+      },
+      {
+        "board_id": "kaggle-PCBA_160",
+        "style": "pcba",
+        "images": 1,
+        "image_names": [
+          "PCBA_160.jpg"
+        ],
+        "gt_boxes": 12,
+        "accepted_predictions": 3,
+        "uncertain_predictions": 4,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": null,
+        "tp": 0,
+        "fp": 3,
+        "fn": 12,
+        "gt_area_median": 0.01516449202746913,
+        "gt_area_mean": 0.052350274756763314,
+        "usable_coverage_pct": 0.0,
+        "uncertain_coverage_pct": 0.0,
+        "missed_coverage_pct": 100.0
+      },
+      {
+        "board_id": "kaggle-PCBA_163",
+        "style": "pcba",
+        "images": 1,
+        "image_names": [
+          "PCBA_163.jpg"
+        ],
+        "gt_boxes": 10,
+        "accepted_predictions": 2,
+        "uncertain_predictions": 8,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": null,
+        "tp": 0,
+        "fp": 2,
+        "fn": 10,
+        "gt_area_median": 0.01420733344016666,
+        "gt_area_mean": 0.0485927828078469,
+        "usable_coverage_pct": 0.0,
+        "uncertain_coverage_pct": 0.0,
+        "missed_coverage_pct": 100.0
+      },
+      {
+        "board_id": "kaggle-PCBA_164",
+        "style": "pcba",
+        "images": 1,
+        "image_names": [
+          "PCBA_164.jpg"
+        ],
+        "gt_boxes": 40,
+        "accepted_predictions": 0,
+        "uncertain_predictions": 3,
+        "precision": null,
+        "recall": 0.0,
+        "f1": null,
+        "tp": 0,
+        "fp": 0,
+        "fn": 40,
+        "gt_area_median": 0.001575915986966164,
+        "gt_area_mean": 0.011055434275463823,
+        "usable_coverage_pct": 0.0,
+        "uncertain_coverage_pct": 0.0,
+        "missed_coverage_pct": 100.0
+      },
+      {
+        "board_id": "kaggle-PCBA_18",
+        "style": "pcba",
+        "images": 1,
+        "image_names": [
+          "PCBA_18.jpg"
+        ],
+        "gt_boxes": 12,
+        "accepted_predictions": 0,
+        "uncertain_predictions": 5,
+        "precision": null,
+        "recall": 0.0,
+        "f1": null,
+        "tp": 0,
+        "fp": 0,
+        "fn": 12,
+        "gt_area_median": 0.002339831010023781,
+        "gt_area_mean": 0.03124322170389556,
+        "usable_coverage_pct": 0.0,
+        "uncertain_coverage_pct": 0.0,
+        "missed_coverage_pct": 100.0
+      },
+      {
+        "board_id": "kaggle-PCBA_182",
+        "style": "pcba",
+        "images": 1,
+        "image_names": [
+          "PCBA_182.jpg"
+        ],
+        "gt_boxes": 5,
+        "accepted_predictions": 0,
+        "uncertain_predictions": 0,
+        "precision": null,
+        "recall": 0.0,
+        "f1": null,
+        "tp": 0,
+        "fp": 0,
+        "fn": 5,
+        "gt_area_median": 0.010653390452140452,
+        "gt_area_mean": 0.07143600573192241,
+        "usable_coverage_pct": 0.0,
+        "uncertain_coverage_pct": 0.0,
+        "missed_coverage_pct": 100.0
+      },
+      {
+        "board_id": "kaggle-PCBA_184",
+        "style": "pcba",
+        "images": 1,
+        "image_names": [
+          "PCBA_184.png"
+        ],
+        "gt_boxes": 46,
+        "accepted_predictions": 0,
+        "uncertain_predictions": 0,
+        "precision": null,
+        "recall": 0.0,
+        "f1": null,
+        "tp": 0,
+        "fp": 0,
+        "fn": 46,
+        "gt_area_median": 0.0012961629965457687,
+        "gt_area_mean": 0.002374782542990163,
+        "usable_coverage_pct": 0.0,
+        "uncertain_coverage_pct": 0.0,
+        "missed_coverage_pct": 100.0
+      },
+      {
+        "board_id": "kaggle-PCBA_191",
+        "style": "pcba",
+        "images": 1,
+        "image_names": [
+          "PCBA_191.jpeg"
+        ],
+        "gt_boxes": 3,
+        "accepted_predictions": 0,
+        "uncertain_predictions": 1,
+        "precision": null,
+        "recall": 0.0,
+        "f1": null,
+        "tp": 0,
+        "fp": 0,
+        "fn": 3,
+        "gt_area_median": 0.14621624162708563,
+        "gt_area_mean": 0.3022708448016888,
+        "usable_coverage_pct": 0.0,
+        "uncertain_coverage_pct": 0.0,
+        "missed_coverage_pct": 100.0
+      },
+      {
+        "board_id": "kaggle-PCBA_225",
+        "style": "pcba",
+        "images": 1,
+        "image_names": [
+          "PCBA_225.jpg"
+        ],
+        "gt_boxes": 24,
+        "accepted_predictions": 0,
+        "uncertain_predictions": 2,
+        "precision": null,
+        "recall": 0.0,
+        "f1": null,
+        "tp": 0,
+        "fp": 0,
+        "fn": 24,
+        "gt_area_median": 0.01116447193196529,
+        "gt_area_mean": 0.015360334957705418,
+        "usable_coverage_pct": 0.0,
+        "uncertain_coverage_pct": 0.0,
+        "missed_coverage_pct": 100.0
+      },
+      {
+        "board_id": "kaggle-PCBA_230",
+        "style": "pcba",
+        "images": 1,
+        "image_names": [
+          "PCBA_230.jpg"
+        ],
+        "gt_boxes": 6,
+        "accepted_predictions": 3,
+        "uncertain_predictions": 2,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": null,
+        "tp": 0,
+        "fp": 3,
+        "fn": 6,
+        "gt_area_median": 0.009911230827114943,
+        "gt_area_mean": 0.029877536931932538,
+        "usable_coverage_pct": 0.0,
+        "uncertain_coverage_pct": 0.0,
+        "missed_coverage_pct": 100.0
+      },
+      {
+        "board_id": "kaggle-PCBA_234",
+        "style": "pcba",
+        "images": 1,
+        "image_names": [
+          "PCBA_234.jpg"
+        ],
+        "gt_boxes": 2,
+        "accepted_predictions": 1,
+        "uncertain_predictions": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": null,
+        "tp": 0,
+        "fp": 1,
+        "fn": 2,
+        "gt_area_median": 0.16964926810159,
+        "gt_area_mean": 0.16964926810159,
+        "usable_coverage_pct": 0.0,
+        "uncertain_coverage_pct": 0.0,
+        "missed_coverage_pct": 100.0
+      },
+      {
+        "board_id": "kaggle-PCBA_243",
+        "style": "pcba",
+        "images": 1,
+        "image_names": [
+          "PCBA_243.jpg"
+        ],
+        "gt_boxes": 1,
+        "accepted_predictions": 0,
+        "uncertain_predictions": 0,
+        "precision": null,
+        "recall": 0.0,
+        "f1": null,
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "gt_area_median": 0.3033108277648715,
+        "gt_area_mean": 0.3033108277648715,
+        "usable_coverage_pct": 0.0,
+        "uncertain_coverage_pct": 0.0,
+        "missed_coverage_pct": 100.0
+      },
+      {
+        "board_id": "kaggle-PCBA_251",
+        "style": "pcba",
+        "images": 1,
+        "image_names": [
+          "PCBA_251.jpg"
+        ],
+        "gt_boxes": 1,
+        "accepted_predictions": 1,
+        "uncertain_predictions": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": null,
+        "tp": 0,
+        "fp": 1,
+        "fn": 1,
+        "gt_area_median": 0.09758910328125,
+        "gt_area_mean": 0.09758910328125,
+        "usable_coverage_pct": 0.0,
+        "uncertain_coverage_pct": 0.0,
+        "missed_coverage_pct": 100.0
+      },
+      {
+        "board_id": "kaggle-PCBA_257",
+        "style": "pcba",
+        "images": 1,
+        "image_names": [
+          "PCBA_257.jpg"
+        ],
+        "gt_boxes": 19,
+        "accepted_predictions": 0,
+        "uncertain_predictions": 1,
+        "precision": null,
+        "recall": 0.0,
+        "f1": null,
+        "tp": 0,
+        "fp": 0,
+        "fn": 19,
+        "gt_area_median": 0.0033936504,
+        "gt_area_mean": 0.0034536116000000003,
+        "usable_coverage_pct": 0.0,
+        "uncertain_coverage_pct": 0.0,
+        "missed_coverage_pct": 100.0
+      },
+      {
+        "board_id": "kaggle-PCBA_263",
+        "style": "pcba",
+        "images": 1,
+        "image_names": [
+          "PCBA_263.jpg"
+        ],
+        "gt_boxes": 21,
+        "accepted_predictions": 1,
+        "uncertain_predictions": 4,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": null,
+        "tp": 0,
+        "fp": 1,
+        "fn": 21,
+        "gt_area_median": 0.0042625253125,
+        "gt_area_mean": 0.00824849128720238,
+        "usable_coverage_pct": 0.0,
+        "uncertain_coverage_pct": 4.761904761904762,
+        "missed_coverage_pct": 95.23809523809524
+      },
+      {
+        "board_id": "kaggle-PCBA_279",
+        "style": "pcba",
+        "images": 1,
+        "image_names": [
+          "PCBA_279.jpg"
+        ],
+        "gt_boxes": 13,
+        "accepted_predictions": 2,
+        "uncertain_predictions": 3,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": null,
+        "tp": 0,
+        "fp": 2,
+        "fn": 13,
+        "gt_area_median": 0.0031052036928487688,
+        "gt_area_mean": 0.026438197886981187,
+        "usable_coverage_pct": 0.0,
+        "uncertain_coverage_pct": 0.0,
+        "missed_coverage_pct": 100.0
+      },
+      {
+        "board_id": "kaggle-PCBA_281",
+        "style": "pcba",
+        "images": 1,
+        "image_names": [
+          "PCBA_281.jpg"
+        ],
+        "gt_boxes": 11,
+        "accepted_predictions": 0,
+        "uncertain_predictions": 10,
+        "precision": null,
+        "recall": 0.0,
+        "f1": null,
+        "tp": 0,
+        "fp": 0,
+        "fn": 11,
+        "gt_area_median": 0.0153039803198032,
+        "gt_area_mean": 0.01940830621715308,
+        "usable_coverage_pct": 0.0,
+        "uncertain_coverage_pct": 0.0,
+        "missed_coverage_pct": 100.0
+      },
+      {
+        "board_id": "kaggle-PCBA_301",
+        "style": "pcba",
+        "images": 1,
+        "image_names": [
+          "PCBA_301.jpg"
+        ],
+        "gt_boxes": 1,
+        "accepted_predictions": 0,
+        "uncertain_predictions": 0,
+        "precision": null,
+        "recall": 0.0,
+        "f1": null,
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "gt_area_median": 0.6058021083242459,
+        "gt_area_mean": 0.6058021083242459,
+        "usable_coverage_pct": 0.0,
+        "uncertain_coverage_pct": 0.0,
+        "missed_coverage_pct": 100.0
+      },
+      {
+        "board_id": "kaggle-PCBA_306",
+        "style": "pcba",
+        "images": 1,
+        "image_names": [
+          "PCBA_306.jpg"
+        ],
+        "gt_boxes": 9,
+        "accepted_predictions": 0,
+        "uncertain_predictions": 3,
+        "precision": null,
+        "recall": 0.0,
+        "f1": null,
+        "tp": 0,
+        "fp": 0,
+        "fn": 9,
+        "gt_area_median": 0.07795569937027973,
+        "gt_area_mean": 0.06940942792037408,
+        "usable_coverage_pct": 0.0,
+        "uncertain_coverage_pct": 0.0,
+        "missed_coverage_pct": 100.0
+      },
+      {
+        "board_id": "kaggle-PCBA_330",
+        "style": "pcba",
+        "images": 1,
+        "image_names": [
+          "PCBA_330.jpg"
+        ],
+        "gt_boxes": 1,
+        "accepted_predictions": 0,
+        "uncertain_predictions": 0,
+        "precision": null,
+        "recall": 0.0,
+        "f1": null,
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "gt_area_median": 0.5456127890841812,
+        "gt_area_mean": 0.5456127890841812,
+        "usable_coverage_pct": 0.0,
+        "uncertain_coverage_pct": 0.0,
+        "missed_coverage_pct": 100.0
+      },
+      {
+        "board_id": "kaggle-PCBA_336",
+        "style": "pcba",
+        "images": 1,
+        "image_names": [
+          "PCBA_336.jpg"
+        ],
+        "gt_boxes": 15,
+        "accepted_predictions": 0,
+        "uncertain_predictions": 0,
+        "precision": null,
+        "recall": 0.0,
+        "f1": null,
+        "tp": 0,
+        "fp": 0,
+        "fn": 15,
+        "gt_area_median": 0.0069420523243693966,
+        "gt_area_mean": 0.02470173866106793,
+        "usable_coverage_pct": 0.0,
+        "uncertain_coverage_pct": 0.0,
+        "missed_coverage_pct": 100.0
+      },
+      {
+        "board_id": "kaggle-PCBA_340",
+        "style": "pcba",
+        "images": 1,
+        "image_names": [
+          "PCBA_340.jpg"
+        ],
+        "gt_boxes": 14,
+        "accepted_predictions": 0,
+        "uncertain_predictions": 9,
+        "precision": null,
+        "recall": 0.0,
+        "f1": null,
+        "tp": 0,
+        "fp": 0,
+        "fn": 14,
+        "gt_area_median": 0.0030777771892655367,
+        "gt_area_mean": 0.020031767487220874,
+        "usable_coverage_pct": 0.0,
+        "uncertain_coverage_pct": 21.428571428571427,
+        "missed_coverage_pct": 78.57142857142857
+      },
+      {
+        "board_id": "kaggle-PCBA_346",
+        "style": "pcba",
+        "images": 1,
+        "image_names": [
+          "PCBA_346.jpg"
+        ],
+        "gt_boxes": 15,
+        "accepted_predictions": 0,
+        "uncertain_predictions": 0,
+        "precision": null,
+        "recall": 0.0,
+        "f1": null,
+        "tp": 0,
+        "fp": 0,
+        "fn": 15,
+        "gt_area_median": 0.010046673,
+        "gt_area_mean": 0.013789739240000001,
+        "usable_coverage_pct": 0.0,
+        "uncertain_coverage_pct": 0.0,
+        "missed_coverage_pct": 100.0
+      },
+      {
+        "board_id": "kaggle-PCBA_353",
+        "style": "pcba",
+        "images": 1,
+        "image_names": [
+          "PCBA_353.jpg"
+        ],
+        "gt_boxes": 1,
+        "accepted_predictions": 0,
+        "uncertain_predictions": 0,
+        "precision": null,
+        "recall": 0.0,
+        "f1": null,
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "gt_area_median": 0.5016671569095597,
+        "gt_area_mean": 0.5016671569095597,
+        "usable_coverage_pct": 0.0,
+        "uncertain_coverage_pct": 0.0,
+        "missed_coverage_pct": 100.0
+      },
+      {
+        "board_id": "kaggle-PCBA_356",
+        "style": "pcba",
+        "images": 1,
+        "image_names": [
+          "PCBA_356.jpg"
+        ],
+        "gt_boxes": 1,
+        "accepted_predictions": 0,
+        "uncertain_predictions": 1,
+        "precision": null,
+        "recall": 0.0,
+        "f1": null,
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "gt_area_median": 0.44106524683925347,
+        "gt_area_mean": 0.44106524683925347,
+        "usable_coverage_pct": 0.0,
+        "uncertain_coverage_pct": 0.0,
+        "missed_coverage_pct": 100.0
+      },
+      {
+        "board_id": "kaggle-PCBA_365",
+        "style": "pcba",
+        "images": 1,
+        "image_names": [
+          "PCBA_365.jpg"
+        ],
+        "gt_boxes": 1,
+        "accepted_predictions": 1,
+        "uncertain_predictions": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": null,
+        "tp": 0,
+        "fp": 1,
+        "fn": 1,
+        "gt_area_median": 0.7381782059756743,
+        "gt_area_mean": 0.7381782059756743,
+        "usable_coverage_pct": 0.0,
+        "uncertain_coverage_pct": 0.0,
+        "missed_coverage_pct": 100.0
+      },
+      {
+        "board_id": "kaggle-PCBA_507",
+        "style": "pcba",
+        "images": 1,
+        "image_names": [
+          "PCBA_507.jpg"
+        ],
+        "gt_boxes": 1,
+        "accepted_predictions": 0,
+        "uncertain_predictions": 0,
+        "precision": null,
+        "recall": 0.0,
+        "f1": null,
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "gt_area_median": 0.8530790636705868,
+        "gt_area_mean": 0.8530790636705868,
+        "usable_coverage_pct": 0.0,
+        "uncertain_coverage_pct": 0.0,
+        "missed_coverage_pct": 100.0
+      },
+      {
+        "board_id": "kaggle-PCBA_515",
+        "style": "pcba",
+        "images": 1,
+        "image_names": [
+          "PCBA_515.jpg"
+        ],
+        "gt_boxes": 7,
+        "accepted_predictions": 1,
+        "uncertain_predictions": 4,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": null,
+        "tp": 0,
+        "fp": 1,
+        "fn": 7,
+        "gt_area_median": 0.025819745691278536,
+        "gt_area_mean": 0.04737932883352591,
+        "usable_coverage_pct": 0.0,
+        "uncertain_coverage_pct": 0.0,
+        "missed_coverage_pct": 100.0
+      },
+      {
+        "board_id": "kaggle-PCBA_536",
+        "style": "pcba",
+        "images": 1,
+        "image_names": [
+          "PCBA_536.jpg"
+        ],
+        "gt_boxes": 2,
+        "accepted_predictions": 0,
+        "uncertain_predictions": 0,
+        "precision": null,
+        "recall": 0.0,
+        "f1": null,
+        "tp": 0,
+        "fp": 0,
+        "fn": 2,
+        "gt_area_median": 0.19628024005769631,
+        "gt_area_mean": 0.19628024005769631,
+        "usable_coverage_pct": 0.0,
+        "uncertain_coverage_pct": 0.0,
+        "missed_coverage_pct": 100.0
+      },
+      {
+        "board_id": "kaggle-PCBA_537",
+        "style": "pcba",
+        "images": 1,
+        "image_names": [
+          "PCBA_537.jpg"
+        ],
+        "gt_boxes": 1,
+        "accepted_predictions": 0,
+        "uncertain_predictions": 0,
+        "precision": null,
+        "recall": 0.0,
+        "f1": null,
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "gt_area_median": 0.137649099609375,
+        "gt_area_mean": 0.137649099609375,
+        "usable_coverage_pct": 0.0,
+        "uncertain_coverage_pct": 0.0,
+        "missed_coverage_pct": 100.0
+      },
+      {
+        "board_id": "kaggle-PCBA_544",
+        "style": "pcba",
+        "images": 1,
+        "image_names": [
+          "PCBA_544.jpg"
+        ],
+        "gt_boxes": 1,
+        "accepted_predictions": 0,
+        "uncertain_predictions": 0,
+        "precision": null,
+        "recall": 0.0,
+        "f1": null,
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "gt_area_median": 0.5312735475466782,
+        "gt_area_mean": 0.5312735475466782,
+        "usable_coverage_pct": 0.0,
+        "uncertain_coverage_pct": 0.0,
+        "missed_coverage_pct": 100.0
+      },
+      {
+        "board_id": "kaggle-PCBA_553",
+        "style": "pcba",
+        "images": 1,
+        "image_names": [
+          "PCBA_553.jpg"
+        ],
+        "gt_boxes": 15,
+        "accepted_predictions": 0,
+        "uncertain_predictions": 0,
+        "precision": null,
+        "recall": 0.0,
+        "f1": null,
+        "tp": 0,
+        "fp": 0,
+        "fn": 15,
+        "gt_area_median": 0.0023427684000000004,
+        "gt_area_mean": 0.03554589059352001,
+        "usable_coverage_pct": 0.0,
+        "uncertain_coverage_pct": 0.0,
+        "missed_coverage_pct": 100.0
+      },
+      {
+        "board_id": "kaggle-PCBA_569",
+        "style": "pcba",
+        "images": 1,
+        "image_names": [
+          "PCBA_569.jpg"
+        ],
+        "gt_boxes": 1,
+        "accepted_predictions": 0,
+        "uncertain_predictions": 1,
+        "precision": null,
+        "recall": 0.0,
+        "f1": null,
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "gt_area_median": 0.5807965021554197,
+        "gt_area_mean": 0.5807965021554197,
+        "usable_coverage_pct": 0.0,
+        "uncertain_coverage_pct": 0.0,
+        "missed_coverage_pct": 100.0
+      },
+      {
+        "board_id": "kaggle-PCBA_570",
+        "style": "pcba",
+        "images": 1,
+        "image_names": [
+          "PCBA_570.jpg"
+        ],
+        "gt_boxes": 14,
+        "accepted_predictions": 0,
+        "uncertain_predictions": 0,
+        "precision": null,
+        "recall": 0.0,
+        "f1": null,
+        "tp": 0,
+        "fp": 0,
+        "fn": 14,
+        "gt_area_median": 0.0033157622,
+        "gt_area_mean": 0.013491004342857145,
+        "usable_coverage_pct": 0.0,
+        "uncertain_coverage_pct": 0.0,
+        "missed_coverage_pct": 100.0
+      },
+      {
+        "board_id": "kaggle-PCBA_571",
+        "style": "pcba",
+        "images": 1,
+        "image_names": [
+          "PCBA_571.jpg"
+        ],
+        "gt_boxes": 14,
+        "accepted_predictions": 0,
+        "uncertain_predictions": 3,
+        "precision": null,
+        "recall": 0.0,
+        "f1": null,
+        "tp": 0,
+        "fp": 0,
+        "fn": 14,
+        "gt_area_median": 0.013453250498856279,
+        "gt_area_mean": 0.034434898831251,
+        "usable_coverage_pct": 0.0,
+        "uncertain_coverage_pct": 7.142857142857143,
+        "missed_coverage_pct": 92.85714285714286
+      },
+      {
+        "board_id": "kaggle-PCBA_572",
+        "style": "pcba",
+        "images": 1,
+        "image_names": [
+          "PCBA_572.jpg"
+        ],
+        "gt_boxes": 17,
+        "accepted_predictions": 0,
+        "uncertain_predictions": 1,
+        "precision": null,
+        "recall": 0.0,
+        "f1": null,
+        "tp": 0,
+        "fp": 0,
+        "fn": 17,
+        "gt_area_median": 0.0040315776999999995,
+        "gt_area_mean": 0.021948738476470588,
+        "usable_coverage_pct": 0.0,
+        "uncertain_coverage_pct": 5.882352941176471,
+        "missed_coverage_pct": 94.11764705882354
+      },
+      {
+        "board_id": "kaggle-PCBA_585",
+        "style": "pcba",
+        "images": 1,
+        "image_names": [
+          "PCBA_585.jpg"
+        ],
+        "gt_boxes": 5,
+        "accepted_predictions": 3,
+        "uncertain_predictions": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": null,
+        "tp": 0,
+        "fp": 3,
+        "fn": 5,
+        "gt_area_median": 0.05670185393975493,
+        "gt_area_mean": 0.14321888253063308,
+        "usable_coverage_pct": 0.0,
+        "uncertain_coverage_pct": 0.0,
+        "missed_coverage_pct": 100.0
+      },
+      {
+        "board_id": "kaggle-PCBA_603",
+        "style": "pcba",
+        "images": 1,
+        "image_names": [
+          "PCBA_603.jpg"
+        ],
+        "gt_boxes": 2,
+        "accepted_predictions": 0,
+        "uncertain_predictions": 0,
+        "precision": null,
+        "recall": 0.0,
+        "f1": null,
+        "tp": 0,
+        "fp": 0,
+        "fn": 2,
+        "gt_area_median": 0.3337857850776465,
+        "gt_area_mean": 0.3337857850776465,
+        "usable_coverage_pct": 0.0,
+        "uncertain_coverage_pct": 0.0,
+        "missed_coverage_pct": 100.0
+      },
+      {
+        "board_id": "kaggle-PCBA_608",
+        "style": "pcba",
+        "images": 1,
+        "image_names": [
+          "PCBA_608.jpg"
+        ],
+        "gt_boxes": 10,
+        "accepted_predictions": 0,
+        "uncertain_predictions": 7,
+        "precision": null,
+        "recall": 0.0,
+        "f1": null,
+        "tp": 0,
+        "fp": 0,
+        "fn": 10,
+        "gt_area_median": 0.02789594435736677,
+        "gt_area_mean": 0.03686792757314524,
+        "usable_coverage_pct": 0.0,
+        "uncertain_coverage_pct": 20.0,
+        "missed_coverage_pct": 80.0
+      },
+      {
+        "board_id": "kaggle-PCBA_614",
+        "style": "pcba",
+        "images": 1,
+        "image_names": [
+          "PCBA_614.jpg"
+        ],
+        "gt_boxes": 3,
+        "accepted_predictions": 0,
+        "uncertain_predictions": 1,
+        "precision": null,
+        "recall": 0.0,
+        "f1": null,
+        "tp": 0,
+        "fp": 0,
+        "fn": 3,
+        "gt_area_median": 0.16911485253876557,
+        "gt_area_mean": 0.18575161030595813,
+        "usable_coverage_pct": 0.0,
+        "uncertain_coverage_pct": 0.0,
+        "missed_coverage_pct": 100.0
+      },
+      {
+        "board_id": "kaggle-PCBA_623",
+        "style": "pcba",
+        "images": 1,
+        "image_names": [
+          "PCBA_623.jpeg"
+        ],
+        "gt_boxes": 10,
+        "accepted_predictions": 1,
+        "uncertain_predictions": 15,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": null,
+        "tp": 0,
+        "fp": 1,
+        "fn": 10,
+        "gt_area_median": 0.02450371332271513,
+        "gt_area_mean": 0.03261529241643273,
+        "usable_coverage_pct": 0.0,
+        "uncertain_coverage_pct": 20.0,
+        "missed_coverage_pct": 80.0
+      },
+      {
+        "board_id": "kaggle-PCBA_8",
+        "style": "pcba",
+        "images": 1,
+        "image_names": [
+          "PCBA_8.jpg"
+        ],
+        "gt_boxes": 23,
+        "accepted_predictions": 0,
+        "uncertain_predictions": 0,
+        "precision": null,
+        "recall": 0.0,
+        "f1": null,
+        "tp": 0,
+        "fp": 0,
+        "fn": 23,
+        "gt_area_median": 0.010696223109803097,
+        "gt_area_mean": 0.017708600089976732,
+        "usable_coverage_pct": 0.0,
+        "uncertain_coverage_pct": 0.0,
+        "missed_coverage_pct": 100.0
+      },
+      {
+        "board_id": "kaggle-PCBA_92",
+        "style": "pcba",
+        "images": 1,
+        "image_names": [
+          "PCBA_92.png"
+        ],
+        "gt_boxes": 1,
+        "accepted_predictions": 0,
+        "uncertain_predictions": 0,
+        "precision": null,
+        "recall": 0.0,
+        "f1": null,
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "gt_area_median": 0.46858624674173005,
+        "gt_area_mean": 0.46858624674173005,
+        "usable_coverage_pct": 0.0,
+        "uncertain_coverage_pct": 0.0,
+        "missed_coverage_pct": 100.0
+      },
+      {
+        "board_id": "kaggle-button12",
+        "style": "class_named_crop",
+        "images": 1,
+        "image_names": [
+          "button12.jpg"
+        ],
+        "gt_boxes": 1,
+        "accepted_predictions": 0,
+        "uncertain_predictions": 0,
+        "precision": null,
+        "recall": 0.0,
+        "f1": null,
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "gt_area_median": 0.9734445439002315,
+        "gt_area_mean": 0.9734445439002315,
+        "usable_coverage_pct": 0.0,
+        "uncertain_coverage_pct": 0.0,
+        "missed_coverage_pct": 100.0
+      },
+      {
+        "board_id": "kaggle-clock15",
+        "style": "class_named_crop",
+        "images": 1,
+        "image_names": [
+          "clock15.jpg"
+        ],
+        "gt_boxes": 1,
+        "accepted_predictions": 0,
+        "uncertain_predictions": 0,
+        "precision": null,
+        "recall": 0.0,
+        "f1": null,
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "gt_area_median": 0.8542140468227425,
+        "gt_area_mean": 0.8542140468227425,
+        "usable_coverage_pct": 0.0,
+        "uncertain_coverage_pct": 0.0,
+        "missed_coverage_pct": 100.0
+      },
+      {
+        "board_id": "kaggle-inductor10",
+        "style": "class_named_crop",
+        "images": 1,
+        "image_names": [
+          "inductor10.jpg"
+        ],
+        "gt_boxes": 1,
+        "accepted_predictions": 0,
+        "uncertain_predictions": 0,
+        "precision": null,
+        "recall": 0.0,
+        "f1": null,
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "gt_area_median": 0.9185923120407008,
+        "gt_area_mean": 0.9185923120407008,
+        "usable_coverage_pct": 0.0,
+        "uncertain_coverage_pct": 0.0,
+        "missed_coverage_pct": 100.0
+      },
+      {
+        "board_id": "kaggle-inductor12",
+        "style": "class_named_crop",
+        "images": 1,
+        "image_names": [
+          "inductor12.jpg"
+        ],
+        "gt_boxes": 1,
+        "accepted_predictions": 0,
+        "uncertain_predictions": 0,
+        "precision": null,
+        "recall": 0.0,
+        "f1": null,
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "gt_area_median": 0.8976431099873577,
+        "gt_area_mean": 0.8976431099873577,
+        "usable_coverage_pct": 0.0,
+        "uncertain_coverage_pct": 0.0,
+        "missed_coverage_pct": 100.0
+      },
+      {
+        "board_id": "kaggle-inductor13",
+        "style": "class_named_crop",
+        "images": 1,
+        "image_names": [
+          "inductor13.jpg"
+        ],
+        "gt_boxes": 1,
+        "accepted_predictions": 0,
+        "uncertain_predictions": 0,
+        "precision": null,
+        "recall": 0.0,
+        "f1": null,
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "gt_area_median": 0.9474572847682119,
+        "gt_area_mean": 0.9474572847682119,
+        "usable_coverage_pct": 0.0,
+        "uncertain_coverage_pct": 0.0,
+        "missed_coverage_pct": 100.0
+      },
+      {
+        "board_id": "kaggle-inductor44",
+        "style": "class_named_crop",
+        "images": 1,
+        "image_names": [
+          "inductor44.jpg"
+        ],
+        "gt_boxes": 1,
+        "accepted_predictions": 1,
+        "uncertain_predictions": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": null,
+        "tp": 0,
+        "fp": 1,
+        "fn": 1,
+        "gt_area_median": 0.7808695826243618,
+        "gt_area_mean": 0.7808695826243618,
+        "usable_coverage_pct": 0.0,
+        "uncertain_coverage_pct": 0.0,
+        "missed_coverage_pct": 100.0
+      },
+      {
+        "board_id": "kaggle-inductor58",
+        "style": "class_named_crop",
+        "images": 1,
+        "image_names": [
+          "inductor58.jpg"
+        ],
+        "gt_boxes": 1,
+        "accepted_predictions": 0,
+        "uncertain_predictions": 0,
+        "precision": null,
+        "recall": 0.0,
+        "f1": null,
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "gt_area_median": 0.8238911781414356,
+        "gt_area_mean": 0.8238911781414356,
+        "usable_coverage_pct": 0.0,
+        "uncertain_coverage_pct": 0.0,
+        "missed_coverage_pct": 100.0
+      },
+      {
+        "board_id": "kaggle-inductor64",
+        "style": "class_named_crop",
+        "images": 1,
+        "image_names": [
+          "inductor64.jpg"
+        ],
+        "gt_boxes": 1,
+        "accepted_predictions": 0,
+        "uncertain_predictions": 0,
+        "precision": null,
+        "recall": 0.0,
+        "f1": null,
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "gt_area_median": 0.7995660949681078,
+        "gt_area_mean": 0.7995660949681078,
+        "usable_coverage_pct": 0.0,
+        "uncertain_coverage_pct": 0.0,
+        "missed_coverage_pct": 100.0
+      },
+      {
+        "board_id": "kaggle-pcb-vision-7",
+        "style": "pcb_vision",
+        "images": 1,
+        "image_names": [
+          "pcb-vision-7.png"
+        ],
+        "gt_boxes": 8,
+        "accepted_predictions": 2,
+        "uncertain_predictions": 2,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": null,
+        "tp": 0,
+        "fp": 2,
+        "fn": 8,
+        "gt_area_median": 0.013558510638297872,
+        "gt_area_mean": 0.011048371010638297,
+        "usable_coverage_pct": 0.0,
+        "uncertain_coverage_pct": 0.0,
+        "missed_coverage_pct": 100.0
+      },
+      {
+        "board_id": "kaggle-potentiometer12",
+        "style": "class_named_crop",
+        "images": 1,
+        "image_names": [
+          "potentiometer12.jpg"
+        ],
+        "gt_boxes": 1,
+        "accepted_predictions": 0,
+        "uncertain_predictions": 0,
+        "precision": null,
+        "recall": 0.0,
+        "f1": null,
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "gt_area_median": 0.5272507437037036,
+        "gt_area_mean": 0.5272507437037036,
+        "usable_coverage_pct": 0.0,
+        "uncertain_coverage_pct": 0.0,
+        "missed_coverage_pct": 100.0
+      },
+      {
+        "board_id": "kaggle-s27_front",
+        "style": "other",
+        "images": 1,
+        "image_names": [
+          "s27_front.png"
+        ],
+        "gt_boxes": 22,
+        "accepted_predictions": 0,
+        "uncertain_predictions": 2,
+        "precision": null,
+        "recall": 0.0,
+        "f1": null,
+        "tp": 0,
+        "fp": 0,
+        "fn": 22,
+        "gt_area_median": 0.00011546834860059492,
+        "gt_area_mean": 0.0016777770917070242,
+        "usable_coverage_pct": 0.0,
+        "uncertain_coverage_pct": 0.0,
+        "missed_coverage_pct": 100.0
+      },
+      {
+        "board_id": "kaggle-transistor44",
+        "style": "class_named_crop",
+        "images": 1,
+        "image_names": [
+          "transistor44.jpg"
+        ],
+        "gt_boxes": 1,
+        "accepted_predictions": 0,
+        "uncertain_predictions": 0,
+        "precision": null,
+        "recall": 0.0,
+        "f1": null,
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "gt_area_median": 0.6815494364754098,
+        "gt_area_mean": 0.6815494364754098,
+        "usable_coverage_pct": 0.0,
+        "uncertain_coverage_pct": 0.0,
+        "missed_coverage_pct": 100.0
+      },
+      {
+        "board_id": "kaggle-transistor51",
+        "style": "class_named_crop",
+        "images": 1,
+        "image_names": [
+          "transistor51.jpg"
+        ],
+        "gt_boxes": 1,
+        "accepted_predictions": 0,
+        "uncertain_predictions": 0,
+        "precision": null,
+        "recall": 0.0,
+        "f1": null,
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "gt_area_median": 0.8777466075388026,
+        "gt_area_mean": 0.8777466075388026,
+        "usable_coverage_pct": 0.0,
+        "uncertain_coverage_pct": 0.0,
+        "missed_coverage_pct": 100.0
+      },
+      {
+        "board_id": "kaggle-transistor58",
+        "style": "class_named_crop",
+        "images": 1,
+        "image_names": [
+          "transistor58.jpg"
+        ],
+        "gt_boxes": 1,
+        "accepted_predictions": 0,
+        "uncertain_predictions": 0,
+        "precision": null,
+        "recall": 0.0,
+        "f1": null,
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "gt_area_median": 0.28866129032258064,
+        "gt_area_mean": 0.28866129032258064,
+        "usable_coverage_pct": 0.0,
+        "uncertain_coverage_pct": 0.0,
+        "missed_coverage_pct": 100.0
+      }
+    ],
+    "style_summary": {
+      "pcba": {
+        "boards": 62,
+        "gt_boxes": 907,
+        "mean_f1": 0.25768774502563296,
+        "mean_usable_coverage_pct": 5.366644211503679,
+        "mean_precision": 0.4362342638204707
+      },
+      "pcb_vision": {
+        "boards": 8,
+        "gt_boxes": 242,
+        "mean_f1": 0.27205476060155864,
+        "mean_usable_coverage_pct": 17.772869022869024,
+        "mean_precision": 0.8125
+      },
+      "other": {
+        "boards": 7,
+        "gt_boxes": 850,
+        "mean_f1": 0.07224928993517386,
+        "mean_usable_coverage_pct": 3.3768611963200565,
+        "mean_precision": 0.6063492063492063
+      },
+      "named_devboard": {
+        "boards": 2,
+        "gt_boxes": 531,
+        "mean_f1": 0.027010605391073795,
+        "mean_usable_coverage_pct": 1.379078612485344,
+        "mean_precision": 0.75
+      },
+      "class_named_crop": {
+        "boards": 12,
+        "gt_boxes": 12,
+        "mean_f1": null,
+        "mean_usable_coverage_pct": 0.0,
+        "mean_precision": 0.0
+      }
+    },
+    "strong_boards": [
+      {
+        "board_id": "kaggle-pcb-vision-44",
+        "f1": 0.888888888888889,
+        "gt": 10
+      },
+      {
+        "board_id": "kaggle-PCBA_1",
+        "f1": 0.5,
+        "gt": 11
+      },
+      {
+        "board_id": "kaggle-pcb-vision-51",
+        "f1": 0.5,
+        "gt": 12
+      },
+      {
+        "board_id": "kaggle-PCBA_103",
+        "f1": 0.2666666666666667,
+        "gt": 13
+      }
+    ],
+    "weak_boards": [
+      {
+        "board_id": "kaggle-PCBA_109",
+        "recall": 0.018867924528301886,
+        "gt": 53
+      },
+      {
+        "board_id": "kaggle-s22_front",
+        "recall": 0.01818181818181818,
+        "gt": 220
+      },
+      {
+        "board_id": "kaggle-s12_front",
+        "recall": 0.01639344262295082,
+        "gt": 244
+      },
+      {
+        "board_id": "kaggle-pcb-vision-6",
+        "recall": 0.009009009009009009,
+        "gt": 111
+      },
+      {
+        "board_id": "kaggle-Virtex6",
+        "recall": 0.006920415224913495,
+        "gt": 289
+      },
+      {
+        "board_id": "kaggle-s10_front",
+        "recall": 0.006493506493506494,
+        "gt": 154
+      },
+      {
+        "board_id": "kaggle-PCBA_101",
+        "recall": 0.0,
+        "gt": 34
+      },
+      {
+        "board_id": "kaggle-PCBA_117",
+        "recall": 0.0,
+        "gt": 11
+      },
+      {
+        "board_id": "kaggle-PCBA_160",
+        "recall": 0.0,
+        "gt": 12
+      },
+      {
+        "board_id": "kaggle-PCBA_163",
+        "recall": 0.0,
+        "gt": 10
+      },
+      {
+        "board_id": "kaggle-PCBA_164",
+        "recall": 0.0,
+        "gt": 40
+      },
+      {
+        "board_id": "kaggle-PCBA_18",
+        "recall": 0.0,
+        "gt": 12
+      },
+      {
+        "board_id": "kaggle-PCBA_184",
+        "recall": 0.0,
+        "gt": 46
+      },
+      {
+        "board_id": "kaggle-PCBA_225",
+        "recall": 0.0,
+        "gt": 24
+      },
+      {
+        "board_id": "kaggle-PCBA_257",
+        "recall": 0.0,
+        "gt": 19
+      },
+      {
+        "board_id": "kaggle-PCBA_263",
+        "recall": 0.0,
+        "gt": 21
+      },
+      {
+        "board_id": "kaggle-PCBA_279",
+        "recall": 0.0,
+        "gt": 13
+      },
+      {
+        "board_id": "kaggle-PCBA_281",
+        "recall": 0.0,
+        "gt": 11
+      },
+      {
+        "board_id": "kaggle-PCBA_336",
+        "recall": 0.0,
+        "gt": 15
+      },
+      {
+        "board_id": "kaggle-PCBA_340",
+        "recall": 0.0,
+        "gt": 14
+      }
+    ],
+    "note": "Images from the same board_id are not independent evidence; metrics are board-aggregated."
+  },
+  "baseline_v1_style_summary": {
+    "pcba": {
+      "boards": 62,
+      "gt_boxes": 907,
+      "mean_f1": 0.26600403646927756,
+      "mean_usable_coverage_pct": 8.175971027530185,
+      "mean_precision": 0.3873316498316498
+    },
+    "pcb_vision": {
+      "boards": 8,
+      "gt_boxes": 242,
+      "mean_f1": 0.30174907361318515,
+      "mean_usable_coverage_pct": 20.38504851004851,
+      "mean_precision": 0.6666666666666666
+    },
+    "other": {
+      "boards": 7,
+      "gt_boxes": 850,
+      "mean_f1": 0.09173902410402715,
+      "mean_usable_coverage_pct": 4.474476488243407,
+      "mean_precision": 0.4574829931972789
+    },
+    "named_devboard": {
+      "boards": 2,
+      "gt_boxes": 531,
+      "mean_f1": 0.026929636353633712,
+      "mean_usable_coverage_pct": 1.379078612485344,
+      "mean_precision": 0.6904761904761905
+    },
+    "class_named_crop": {
+      "boards": 12,
+      "gt_boxes": 12,
+      "mean_f1": null,
+      "mean_usable_coverage_pct": 0.0,
+      "mean_precision": 0.0
+    }
+  }
+}
