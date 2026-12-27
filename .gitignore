@@ -1,0 +1,79 @@
+# Secrets and local env
+.env
+.env.local
+.env.*.local
+*.pem
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+**/.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+dist/
+build/
+
+# Node / frontend
+node_modules/
+frontend/dist/
+*.local
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Data and uploads (raw PCB images/labels stay local — license + size)
+data/uploads/
+data/vision/train/
+data/vision/val/
+data/vision/test/
+data/vision/_downloads/
+data/vision/_backups/
+data/vision/boards.json
+data/vision/PROVENANCE.json
+data/vision/IMPORT_LEDGER.json
+data/vision/dataset.train.yaml
+data/vision/MODEL_REGISTRY.json
+data/vision/weights/
+data/vision/artifacts/
+data/vision/labels/
+data/vision/images/
+backend/data/
+*.db
+*.sqlite3
+*.sqlite
+backups/
+recyclai_preview.db
+
+# Heavy QA caches (keep markdown/json summaries)
+qa-reports/**/cache/
+qa-reports/phase8g/cache/
+qa-reports/phase8f/val-raw-cache-meta.json
+qa-reports/phase8i/cache/
+qa-reports/phase8j/cache/
+qa-reports/phase8a/postgres-dr/backups/
+
+# AI models and large artifacts (use LFS or external storage later)
+models/
+*.pt
+*.onnx
+*.weights
+runs/vision/
+backend/runs/
+datasets/raw/
+datasets/private/
+
+# Docker / temp
+*.log
+tmp/
+temp/
+.kittify/
