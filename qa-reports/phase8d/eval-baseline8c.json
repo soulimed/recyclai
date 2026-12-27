@@ -1,0 +1,157 @@
+{
+  "schema_version": "recyclai-phase8c-eval-v1",
+  "generated_at": "2026-12-19T11:14:46.369938+00:00",
+  "weights": "C:\\Users\\MohamedSouli\\OneDrive - Regnology Germany GmbH\\Desktop\\PDS project\\data\\vision\\weights\\pcb_baseline_8c_best.pt",
+  "test_images": 91,
+  "pred_boxes": 24,
+  "gt_boxes": 2542,
+  "dataset_stats": {
+    "labelled_sample_count": 897,
+    "splits": {
+      "train": {
+        "images": 714,
+        "labels": 714
+      },
+      "val": {
+        "images": 92,
+        "labels": 92
+      },
+      "test": {
+        "images": 91,
+        "labels": 91
+      }
+    }
+  },
+  "box_metrics_iou50": {
+    "precision": 0.2916666666666667,
+    "recall": 0.0027537372147915028,
+    "f1": 0.005455962587685113,
+    "mAP50": 0.03409090909090909,
+    "mAP50_95": 0.0268262987012987,
+    "per_class": {
+      "resistor": {
+        "tp": 0,
+        "fp": 11,
+        "fn": 748
+      },
+      "other": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 265
+      },
+      "inductor": {
+        "tp": 6,
+        "fp": 5,
+        "fn": 45
+      },
+      "transistor": {
+        "tp": 0,
+        "fp": 1,
+        "fn": 76
+      },
+      "connector": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 198
+      },
+      "integrated_circuit": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 404
+      },
+      "capacitor": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 732
+      },
+      "diode": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 67
+      }
+    },
+    "confusion_matrix": {
+      "resistor": {
+        "__background__": 11
+      },
+      "other": {
+        "other": 1
+      },
+      "inductor": {
+        "inductor": 6,
+        "__background__": 5
+      },
+      "transistor": {
+        "__background__": 1
+      }
+    },
+    "tp": 7,
+    "fp": 17,
+    "fn": 2535,
+    "sample_size": 2542,
+    "iou_threshold": 0.5,
+    "model_version": null,
+    "dataset_version": null,
+    "evaluation_date": "2026-12-19T11:14:33.311956+00:00",
+    "note": "Metrics computed on supplied labelled samples only \u2014 not a production accuracy claim.",
+    "fixture_kind": "labelled"
+  },
+  "ultralytics_test_split": {
+    "map50": 0.0004684391242722435,
+    "map50_95": 0.00012229447832134592,
+    "precision": 0.2515234956007454,
+    "recall": 0.00980392156862745
+  },
+  "calibration": {
+    "bins": [
+      {
+        "range": [
+          0.2,
+          0.4
+        ],
+        "count": 10,
+        "mean_confidence": 0.2638059467077255,
+        "empirical_accuracy": 0.4,
+        "gap": 0.13619405329227452
+      },
+      {
+        "range": [
+          0.4,
+          0.6
+        ],
+        "count": 2,
+        "mean_confidence": 0.463827520608902,
+        "empirical_accuracy": 0.5,
+        "gap": 0.03617247939109802
+      },
+      {
+        "range": [
+          0.6,
+          0.8
+        ],
+        "count": 7,
+        "mean_confidence": 0.7208619288035801,
+        "empirical_accuracy": 0.2857142857142857,
+        "gap": 0.43514764308929443
+      },
+      {
+        "range": [
+          0.8,
+          1.0
+        ],
+        "count": 5,
+        "mean_confidence": 0.9159294009208679,
+        "empirical_accuracy": 0.0,
+        "gap": 0.9159294009208679
+      }
+    ],
+    "false_positives": 17,
+    "predictions": 24,
+    "note": "Calibration on labelled fixture only."
+  },
+  "limitations": [
+    "Baseline model; metrics are not general PCB detection accuracy",
+    "Test set must not be used for training/tuning",
+    "Low imgsz / limited epochs / CPU \u2014 expect weak absolute numbers"
+  ]
+}
