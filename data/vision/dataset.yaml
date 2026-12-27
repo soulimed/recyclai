@@ -1,0 +1,21 @@
+# RECYCLAI Phase 8C — Kaggle consolidated import (remapped to 8 classes)
+# Paths are relative to this file's directory.
+path: .
+train: train/images
+val: val/images
+test: test/images
+names:
+  0: integrated_circuit
+  1: resistor
+  2: capacitor
+  3: inductor
+  4: connector
+  5: diode
+  6: transistor
+  7: other
+nc: 8
+version: kaggle-pcb-component-detection-consolidated-v1-remapped
+note: >
+  Operator-authorized Kaggle consolidated corpus. Apache-2.0 on aggregator card;
+  upstream licenses not fully cleared. Do not claim general PCB accuracy from baseline alone.
+

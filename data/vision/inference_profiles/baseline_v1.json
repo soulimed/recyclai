@@ -1,0 +1,19 @@
+{
+  "name": "baseline_v1",
+  "description": "Phase 8D-era defaults (conf=0.25, iou=0.45)",
+  "model_conf_floor": 0.01,
+  "imgsz": 416,
+  "global_confidence": 0.25,
+  "class_confidence": {},
+  "nms_iou": 0.45,
+  "duplicate_iou": 0.85,
+  "preserve_uncertain_for_review": true,
+  "review_conf_floor": 0.15,
+  "min_box_area_norm": 0.0,
+  "selected_on": "legacy",
+  "selection_criterion": "legacy_default",
+  "provenance": {
+    "phase": "8F",
+    "note": "Starting point before precision sweep; not validation-selected"
+  }
+}

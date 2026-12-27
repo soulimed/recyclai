@@ -1,0 +1,8 @@
+{
+  "boards": {
+    "boardA_top": "board-A",
+    "boardA_angle": "board-A",
+    "boardB_top": "board-B"
+  },
+  "notes": "Map each image stem to a physical board_id. Copy to boards.json when you have real images. Never invent board IDs for missing photos."
+}
