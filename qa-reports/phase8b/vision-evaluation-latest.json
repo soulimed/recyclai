@@ -1,0 +1,44 @@
+{
+  "schema_version": "recyclai-phase8b-vision-eval-v1",
+  "phase": "8b",
+  "generated_at": "2026-12-18T20:30:00.357437+00:00",
+  "overall_status": "blocked",
+  "weights_path_configured": false,
+  "weights_path": null,
+  "missing_prerequisites": [
+    "No labelled PCB samples in data/vision",
+    "No images in data/vision/test/images",
+    "VISION_YOLO_WEIGHTS not set to an existing local .pt file (no silent download)"
+  ],
+  "dataset_stats_summary": {
+    "paired_samples": 0,
+    "splits": {
+      "train": {
+        "images": 0,
+        "labels": 0
+      },
+      "val": {
+        "images": 0,
+        "labels": 0
+      },
+      "test": {
+        "images": 0,
+        "labels": 0
+      }
+    },
+    "real_world_evaluation_ready": false,
+    "data_class": "empty_or_unlabelled"
+  },
+  "real_test_metrics": null,
+  "confidence_calibration": null,
+  "fp_fn_analysis": null,
+  "synthetic_baseline_ref": "qa-reports/vision/vision-eval-latest.json",
+  "synthetic_baseline_note": "Synthetic fixture metrics are NOT real-world PCB accuracy.",
+  "model_format": {
+    "expected": "Ultralytics YOLO .pt compatible with dataset.yaml class ids",
+    "env": "VISION_YOLO_WEIGHTS=/absolute/path/to/best.pt",
+    "train": "python backend/scripts/vision_train.py --data ../data/vision/dataset.yaml --model <local_or_arch>",
+    "no_silent_download": true
+  },
+  "ocr_matching_note": "OCR and component-matching metrics remain available via Phase 7C synthetic pipeline and Visual BOM review; they are not claimed as field accuracy without labelled corpora."
+}

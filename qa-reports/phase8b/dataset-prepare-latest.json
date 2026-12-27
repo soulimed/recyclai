@@ -1,0 +1,61 @@
+{
+  "schema_version": "recyclai-phase8b-dataset-v1",
+  "phase": "8b",
+  "generated_at": "2026-12-18T20:29:58.018428+00:00",
+  "overall_status": "incomplete",
+  "inventory": {
+    "splits": {
+      "train": {
+        "images": 0,
+        "labels": 0
+      },
+      "val": {
+        "images": 0,
+        "labels": 0
+      },
+      "test": {
+        "images": 0,
+        "labels": 0
+      }
+    },
+    "paired_samples": 0,
+    "class_distribution": {},
+    "data_class": "empty_or_unlabelled",
+    "duplicate_image_groups": [],
+    "near_duplicate_groups": [],
+    "board_split_validation": {
+      "checked": false,
+      "leakage": [],
+      "note": "No board metadata (boards.json) \u2014 board-aware leakage not verified."
+    },
+    "annotation_integrity": {
+      "valid": true,
+      "box_count": 0,
+      "issues": [],
+      "fabricated_annotations": false,
+      "note": "Integrity check only \u2014 does not create labels."
+    },
+    "provenance": {
+      "present": false,
+      "path": null,
+      "data": null,
+      "note": "No PROVENANCE.json \u2014 real-world corpora require licensing + provenance before accuracy claims."
+    },
+    "boards_mapped": 0
+  },
+  "missing_prerequisites": [
+    "No paired image/label samples under data/vision/{train,val,test}",
+    "boards.json missing \u2014 board-aware leakage checks incomplete",
+    "PROVENANCE.json missing \u2014 copy PROVENANCE.template.json and fill licensing"
+  ],
+  "procedure": [
+    "1. Obtain licensed PCB photographs + YOLO labels (class ids from dataset.yaml).",
+    "2. Place files in data/vision/train|val|test/{images,labels} OR flat images/labels then split.",
+    "3. Copy boards.json.example \u2192 boards.json and map stems to board_id.",
+    "4. Copy PROVENANCE.template.json \u2192 PROVENANCE.json and fill license/rights.",
+    "5. python backend/scripts/vision_dataset_validate.py --root ../data/vision",
+    "6. Optionally: python backend/scripts/vision_dataset_validate.py --root ../data/vision --split",
+    "7. Never fabricate bounding boxes or commit private corpora without approval."
+  ],
+  "synthetic_fixtures_note": "Synthetic evaluation fixtures live in code/qa-reports/vision \u2014 not in data/vision."
+}
