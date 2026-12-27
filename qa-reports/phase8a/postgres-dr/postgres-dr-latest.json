@@ -1,0 +1,60 @@
+{
+  "schema_version": "recyclai-phase8a-postgres-dr-v1",
+  "phase": "8a",
+  "generated_at": "2026-12-18T20:16:56.300437+00:00",
+  "overall_status": "passed",
+  "checks": {
+    "primary_users_before": {
+      "status": "passed",
+      "count": "4"
+    },
+    "pg_dump": {
+      "status": "passed",
+      "file": "qa-reports\\phase8a\\postgres-dr\\backups\\recyclai-20261218T201641Z.sql",
+      "sha256": "e987074803a5460f9b58a36ee85ca539d61cb1059e2a89bc52e90fb69cb59253",
+      "bytes": 110551
+    },
+    "create_restore_db": {
+      "status": "passed",
+      "restore_db": "recyclai_dr_8a",
+      "primary_untouched": "recyclai"
+    },
+    "restore_isolated": {
+      "status": "passed",
+      "exit_code": 0,
+      "stderr_tail": ""
+    },
+    "referential_integrity": {
+      "status": "passed",
+      "users_restored": "4",
+      "users_primary": "4",
+      "projects": "4",
+      "orphan_analyses": "0"
+    },
+    "upload_volume_present": {
+      "status": "passed",
+      "stdout": "True 2"
+    },
+    "primary_untouched": {
+      "status": "passed",
+      "users_before": "4",
+      "users_after": "4",
+      "primary_db": "recyclai",
+      "restore_db": "recyclai_dr_8a"
+    },
+    "app_ready_after": {
+      "status": "passed"
+    }
+  },
+  "failures": [],
+  "commands": [
+    "docker compose exec -T db pg_dump -U recyclai -d recyclai --no-owner",
+    "CREATE DATABASE recyclai_dr_8a;  # never primary",
+    "psql -U recyclai -d recyclai_dr_8a < dump.sql"
+  ],
+  "limitations": [
+    "File volume restore is separate from pg_dump (uploads live on recyclai_uploads volume).",
+    "This test restores into an isolated database name only.",
+    "Local SQLite development DB under data/ was not touched."
+  ]
+}
