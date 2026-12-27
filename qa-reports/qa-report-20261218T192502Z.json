@@ -1,0 +1,89 @@
+{
+  "schema_version": "recyclai-qa-report-v1",
+  "phase": "7a",
+  "generated_at": "2026-12-18T19:26:01.901974+00:00",
+  "overall_status": "passed",
+  "steps": {
+    "backend_pytest": {
+      "command": [
+        "C:\\Users\\MohamedSouli\\OneDrive - Regnology Germany GmbH\\Desktop\\PDS project\\backend\\.venv\\Scripts\\python.exe",
+        "-m",
+        "pytest",
+        "-q",
+        "--tb=line"
+      ],
+      "cwd": "C:\\Users\\MohamedSouli\\OneDrive - Regnology Germany GmbH\\Desktop\\PDS project\\backend",
+      "exit_code": 0,
+      "elapsed_seconds": 45.859,
+      "stdout_tail": "........................................................................ [ 51%]\n...................................................................      [100%]\n============================== warnings summary ===============================\n.venv\\Lib\\site-packages\\starlette\\testclient.py:40\n  C:\\Users\\MohamedSouli\\OneDrive - Regnology Germany GmbH\\Desktop\\PDS project\\backend\\.venv\\Lib\\site-packages\\starlette\\testclient.py:40: DeprecationWarning: The anyio.abc.BlockingPortal alias is deprecated, use anyio.from_thread.BlockingPortal instead.\n    _PortalFactoryType = typing.Callable[[], typing.ContextManager[anyio.abc.BlockingPortal]]\n\n<frozen importlib._bootstrap>:488\n<frozen importlib._bootstrap>:488\n  <frozen importlib._bootstrap>:488: DeprecationWarning: builtin type SwigPyPacked has no __module__ attribute\n\n<frozen importlib._bootstrap>:488\n<frozen importlib._bootstrap>:488\n  <frozen importlib._bootstrap>:488: DeprecationWarning: builtin type SwigPyObject has no __module__ attribute\n\n<frozen importlib._bootstrap>:488\n  <frozen importlib._bootstrap>:488: DeprecationWarning: builtin type swigvarlink has no __module__ attribute\n\n.venv\\Lib\\site-packages\\reportlab\\lib\\rl_safe_eval.py:12\n  C:\\Users\\MohamedSouli\\OneDrive - Regnology Germany GmbH\\Desktop\\PDS project\\backend\\.venv\\Lib\\site-packages\\reportlab\\lib\\rl_safe_eval.py:12: DeprecationWarning: ast.NameConstant is deprecated and will be removed in Python 3.14; use ast.Constant instead\n    haveNameConstant = hasattr(ast,'NameConstant')\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n139 passed, 7 warnings in 35.79s\n",
+      "stderr_tail": "<sys>:0: DeprecationWarning: builtin type swigvarlink has no __module__ attribute\n",
+      "status": "passed",
+      "counts": {
+        "passed": 139,
+        "failed": 0,
+        "skipped": 0
+      }
+    },
+    "alembic_chain": {
+      "status": "passed",
+      "revision_count": 10,
+      "head": "0010_phase6b",
+      "roots": [
+        "0001_phase0"
+      ]
+    },
+    "frontend_build": {
+      "command": [
+        "npm.cmd",
+        "run",
+        "build"
+      ],
+      "cwd": "C:\\Users\\MohamedSouli\\OneDrive - Regnology Germany GmbH\\Desktop\\PDS project\\frontend",
+      "exit_code": 0,
+      "elapsed_seconds": 11.234,
+      "stdout_tail": "\n> recyclai-frontend@0.1.0 build\n> tsc -b && vite build\n\nvite v8.4.4 building client environment for production...\ntransforming...\n\u00e2\u0153\u201c 43 modules transformed.\nrendering chunks...\ncomputing gzip size...\ndist/index.html                   0.45 kB \u00e2\u201d\u201a gzip:  0.30 kB\ndist/assets/index-P7mH212c.css   20.99 kB \u00e2\u201d\u201a gzip:  5.06 kB\ndist/assets/index-BDJMMFYd.js   337.13 kB \u00e2\u201d\u201a gzip: 98.21 kB\n\n\u00e2\u0153\u201c built in 595ms\n",
+      "stderr_tail": "npm warn Unknown env config \"devdir\". This will stop working in the next major version of npm.\n",
+      "status": "passed"
+    },
+    "frontend_lint": {
+      "command": [
+        "npm.cmd",
+        "run",
+        "lint"
+      ],
+      "cwd": "C:\\Users\\MohamedSouli\\OneDrive - Regnology Germany GmbH\\Desktop\\PDS project\\frontend",
+      "exit_code": 0,
+      "elapsed_seconds": 2.64,
+      "stdout_tail": "\n> recyclai-frontend@0.1.0 lint\n> oxlint\n\nsrc/pages/ReportsPage.tsx:65:10: warning react(set-state-in-effect): Calling setState synchronously within an effect can trigger cascading renders help: Effects should synchronize React with external systems. Calling setState synchronously inside an effect starts another render and is usually unnecessary. Derive the value during render, initialize state directly, or update it from the event that caused the change. Use an effect only when synchronizing with an external system.\nsrc/pages/ComponentDetailPage.tsx:56:10: warning react(set-state-in-effect): Calling setState synchronously within an effect can trigger cascading renders help: Effects should synchronize React with external systems. Calling setState synchronously inside an effect starts another render and is usually unnecessary. Derive the value during render, initialize state directly, or update it from the event that caused the change. Use an effect only when synchronizing with an external system.\nsrc/pages/ComponentDetailPage.tsx:56:10: warning react-hooks(exhaustive-deps): React Hook useEffect has a missing dependency: 'load' help: Either include it or remove the dependency array.\nsrc/pages/KnowledgePage.tsx:53:5: warning react(set-state-in-effect): Calling setState synchronously within an effect can trigger cascading renders help: Effects should synchronize React with external systems. Calling setState synchronously inside an effect starts another render and is usually unnecessary. Derive the value during render, initialize state directly, or update it from the event that caused the change. Use an effect only when synchronizing with an external system.\nsrc/components/UploadPanel.tsx:40:10: warning react(set-state-in-effect): Calling setState synchronously within an effect can trigger cascading renders help: Effects should synchronize React with external systems. Calling setState synchronously inside an effect starts another render and is usually unnecessary. Derive the value during render, initialize state directly, or update it from the event that caused the change. Use an effect only when synchronizing with an external system.\nsrc/pages/MaterialAnalysisPage.tsx:96:10: warning react(set-state-in-effect): Calling setState synchronously within an effect can trigger cascading renders help: Effects should synchronize React with external systems. Calling setState synchronously inside an effect starts another render and is usually unnecessary. Derive the value during render, initialize state directly, or update it from the event that caused the change. Use an effect only when synchronizing with an external system.\nsrc/pages/VisualBomPage.tsx:54:10: warning react(set-state-in-effect): Calling setState synchronously within an effect can trigger cascading renders help: Effects should synchronize React with external systems. Calling setState synchronously inside an effect starts another render and is usually unnecessary. Derive the value during render, initialize state directly, or update it from the event that caused the change. Use an effect only when synchronizing with an external system.\nsrc/pages/BomAnalysisPage.tsx:107:10: warning react(set-state-in-effect): Calling setState synchronously within an effect can trigger cascading renders help: Effects should synchronize React with external systems. Calling setState synchronously inside an effect starts another render and is usually unnecessary. Derive the value during render, initialize state directly, or update it from the event that caused the change. Use an effect only when synchronizing with an external system.\nsrc/pages/PcbVisionPage.tsx:86:7: warning react(set-state-in-effect): Calling setState synchronously within an effect can trigger cascading renders help: Effects should synchronize React with external systems. Calling setState synchronously inside an effect starts another render and is usually unnecessary. Derive the value during render, initialize state directly, or update it from the event that caused the change. Use an effect only when synchronizing with an external system.\nsrc/pages/PcbVisionPage.tsx:136:7: warning react(set-state-in-effect): Calling setState synchronously within an effect can trigger cascading renders help: Effects should synchronize React with external systems. Calling setState synchronously inside an effect starts another render and is usually unnecessary. Derive the value during render, initialize state directly, or update it from the event that caused the change. Use an effect only when synchronizing with an external system.\nsrc/pages/PcbVisionPage.tsx:131:5: warning react-hooks(exhaustive-deps): React Hook useEffect has a missing dependency: 'drawOverlay' help: Either include it or remove the dependency array.\n",
+      "stderr_tail": "npm warn Unknown env config \"devdir\". This will stop working in the next major version of npm.\n",
+      "status": "passed"
+    }
+  },
+  "findings": [
+    {
+      "id": "AUTH-001",
+      "severity": "high",
+      "status": "documented",
+      "summary": "No API authentication/authorization layer (local academic default)."
+    },
+    {
+      "id": "VISION-001",
+      "severity": "info",
+      "status": "documented",
+      "summary": "Without YOLO weights, vision runs in labelled demo/fixture mode (0 or synthetic detections)."
+    },
+    {
+      "id": "FE-001",
+      "severity": "low",
+      "status": "documented",
+      "summary": "Some frontend routes remain placeholders (Results, PCB Viewer, Settings)."
+    }
+  ],
+  "blocked_by_external_resources": [],
+  "not_yet_validated": [
+    "Production multi-tenant authorization",
+    "Real labelled PCB dataset accuracy",
+    "LLM polish path with live provider",
+    "Browser-driven UI interaction suite"
+  ]
+}
