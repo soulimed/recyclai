@@ -1,0 +1,9 @@
+Manufacturer,Part Number,Quantity,Description,Reference Designator
+Texas Instruments,LM7805CT,2,5V regulator,U1
+STMicroelectronics,STM32F103C8T6,1,MCU,U2
+Texas Instruments,LM7805CT,3,5V regulator duplicate lot,U3
+Acme,UNKNOWN-PART-999,1,Unknown part,R1
+,MissingMfrPN,1,Missing manufacturer,R2
+VendorX,BAD-QTY,notanumber,Invalid qty,R3
+VendorY,NEG-QTY,-2,Negative qty,R4
+VendorZ,,1,Missing part number,R5
