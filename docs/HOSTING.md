@@ -2,41 +2,55 @@
 
 **Source of truth:** https://github.com/soulimed/recyclai  
 
-Goal: collaborators push to GitHub → `main` updates → optional cloud host redeploys the same URL.
+Goal: collaborators push to GitHub → `main` updates → Render redeploys the same public URLs.
 
-## Recommended path (Render)
+## Live URLs (current)
 
-1. Open the blueprint deploy link: [Deploy RECYCLAI on Render](https://render.com/deploy?repo=https://github.com/soulimed/recyclai).  
-   Or create a free account at [render.com](https://render.com), connect the GitHub account that owns `soulimed/recyclai`, then **New → Blueprint** and select this repo ([`render.yaml`](../render.yaml)).
-2. Set secrets in the Render dashboard (never commit them):
-   - `JWT_SECRET` (long random string)
-   - `POSTGRES_PASSWORD` (strong password)
-3. After first deploy, open the **recyclai-web** service URL (HTTPS). That URL is the public app.
-4. Set `CORS_ORIGINS` on the API to the web URL and `VITE_API_BASE_URL` on the web service to the API URL, then redeploy web once.
-5. Visit `/login` → **First-time bootstrap** to create the ADMIN.
-6. Enable **Auto-Deploy** on `main` so every push refreshes the live app.
+| Service | Role | URL |
+|---|---|---|
+| `recyclai-web` | Frontend (nginx) — open this in a browser | https://recyclai-web.onrender.com |
+| `recyclai` | FastAPI backend | https://recyclai.onrender.com |
+| — | Health | https://recyclai.onrender.com/health |
 
-### What you get
+First-time admin: open the web app → `/login` → **First-time bootstrap**.
 
-| Service | Role |
-|---|---|
-| `web` | Frontend (nginx) — public URL for humans |
-| `api` | FastAPI |
-| `db` | Managed Postgres |
+Free instances sleep when idle; cold start can take ~30–50 seconds.
 
-PCB YOLO weights are **not** in Git. For real detection on the host, upload `active.pt` via a private disk/secret file or set `VISION_YOLO_WEIGHTS` to a private object-storage URL your team controls. Without weights the API stays in demo mode (safe, zero fabricated boxes).
+## Required env (Render dashboard)
 
-## Alternatives
+**API (`recyclai`):**
 
-- **Railway / Fly.io / Azure Container Apps** — same Docker Compose images; wire “deploy on push to main”.
-- **Local only** — `docker compose up --build` (see [COLLABORATOR-GUIDE.md](COLLABORATOR-GUIDE.md)).
+```
+CORS_ORIGINS=https://recyclai-web.onrender.com
+DATABASE_URL=sqlite:////tmp/recyclai.db
+JWT_SECRET=<long-random-secret>
+ENVIRONMENT=development
+```
 
-## Collaborator workflow (keeps GitHub current)
+**Web (`recyclai-web`):**
+
+```
+VITE_API_BASE_URL=https://recyclai.onrender.com
+```
+
+(Build-time ARG in `frontend/Dockerfile` defaults to the API URL above.)
+
+## How it was deployed
+
+1. **API:** New Web Service → repo `soulimed/recyclai` → Docker → Root Directory `backend` → Free  
+2. **Web:** New Web Service → same repo → Docker → Root Directory `frontend` → Free  
+3. Auto-deploy on push to `main` (enable in each service’s settings)
+
+Blueprint alternative: [Deploy on Render](https://render.com/deploy?repo=https://github.com/soulimed/recyclai) using [`render.yaml`](../render.yaml).
+
+## Collaborator workflow
 
 ```text
 clone → branch → change → commit → push → PR → merge to main
                                               ↓
-                                    (optional) auto-deploy
+                                    Render auto-deploy
 ```
 
 Do **not** commit: `.env`, `*.pt`, raw `data/vision/train|val|test`, upload artifacts.
+
+PCB YOLO weights are **not** in Git. Without weights the API stays in demo mode (safe).

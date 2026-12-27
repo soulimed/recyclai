@@ -1,6 +1,8 @@
 # Collaborator guide — RECYCLAI (PDS-007)
 
 **Repo:** https://github.com/soulimed/recyclai  
+**Live app:** https://recyclai-web.onrender.com  
+**API:** https://recyclai.onrender.com (`/health`, `/docs`)  
 **Purpose:** Academic platform for AI-assisted identification of critical/rare materials in WEEE/DEEE electronics.
 
 ## Where we are (phase map)

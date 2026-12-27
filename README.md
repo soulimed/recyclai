@@ -8,30 +8,38 @@ Project title: *Agent IA d’identification des matières critiques/rares dans l
 ## Status
 
 **Phase 8J — Dataset remediation & training readiness** (complete; **no new training until approved**).  
-Phases 0–8J are in the repo. Next: optional cloud hosting + Phase 9 training (approval required).
+Phases 0–8J are in the repo. Live demo hosted on Render. Next: Phase 9 training (approval required).
 
 | Doc | Use |
 |---|---|
 | [PROJECT-STATUS.md](PROJECT-STATUS.md) | Phase checklist & metrics |
 | [docs/COLLABORATOR-GUIDE.md](docs/COLLABORATOR-GUIDE.md) | Onboarding, architecture, try locally |
-| [docs/HOSTING.md](docs/HOSTING.md) | Public URL via Render + auto-deploy from `main` |
+| [docs/HOSTING.md](docs/HOSTING.md) | Public URLs + Render auto-deploy from `main` |
 | [qa-reports/phase8j/TRAINING-READINESS-REPORT.md](qa-reports/phase8j/TRAINING-READINESS-REPORT.md) | Why training is paused |
 
 **GitHub:** https://github.com/soulimed/recyclai
+
+## Live demo (hosted)
+
+| What | URL |
+|---|---|
+| **App (UI)** | https://recyclai-web.onrender.com |
+| **API** | https://recyclai.onrender.com |
+| API health | https://recyclai.onrender.com/health |
+
+On `/login`, choose **First-time bootstrap** to create the first admin.  
+Free Render instances sleep after idle time — first load can take ~30–50s.
 
 ## What this app does
 
 RECYCLAI helps a team look at electronic waste and say which critical or rare materials are likely in it. You can upload a bill of materials or a board photo, match parts to manufacturers, estimate material mass from evidence, and export a report. The assistant only answers from stored evidence. It does not invent compositions.
 
-## Try it (public URL)
+## Redeploy / recreate hosting
 
-A live demo starts only after this blueprint is applied. That link creates the host and the public HTTPS address:
+**[Deploy RECYCLAI on Render](https://render.com/deploy?repo=https://github.com/soulimed/recyclai)** (Blueprint)
 
-**[Deploy RECYCLAI on Render](https://render.com/deploy?repo=https://github.com/soulimed/recyclai)**
-
-When the deploy finishes, open the **recyclai-web** service in the Render dashboard. That service URL is the app people use in a browser. On `/login`, choose **First-time bootstrap** to create the first admin. The API is the **recyclai-api** service (`/health` and `/docs`).
-
-Set `CORS_ORIGINS` on the API to the web service URL, and set `VITE_API_BASE_URL` on the web service to the API URL, then redeploy the web service once so the browser talks to the API.
+Services already live: `recyclai` (API, Docker, root `backend`) and `recyclai-web` (UI, Docker, root `frontend`).  
+Set `CORS_ORIGINS=https://recyclai-web.onrender.com` on the API and `VITE_API_BASE_URL=https://recyclai.onrender.com` on the web service.
 
 ## Install and set up
 
