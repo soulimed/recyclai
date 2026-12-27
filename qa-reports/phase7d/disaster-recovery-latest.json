@@ -1,0 +1,30 @@
+{
+  "schema_version": "recyclai-disaster-recovery-v1",
+  "phase": "7d",
+  "generated_at": "2026-12-18T19:56:20.992739+00:00",
+  "overall_status": "passed",
+  "checksum_ok": true,
+  "relationship_ok": true,
+  "files_present": true,
+  "mismatches": [],
+  "restored_ids": {
+    "user_id": "6593b3e7-1314-47aa-a3e7-6f49f57c5ee0",
+    "project_id": "8387a123-815e-44dd-9d9a-d7d4b442b0a6",
+    "analysis_id": "6587fa09-dbc5-441a-a1a1-dda961ed8fbd",
+    "upload_id": "fcc5dd37-5176-4052-b3f5-0d4ba1eede1d"
+  },
+  "primary_guard": {
+    "touched_project_data_uploads": false,
+    "sandbox_only": true,
+    "sandbox_root": "C:\\Users\\MohamedSouli\\OneDrive - Regnology Germany GmbH\\Desktop\\PDS project\\qa-reports\\phase7d\\dr-sandbox"
+  },
+  "limitations": [
+    "This DR test uses isolated SQLite under qa-reports/ \u2014 not live Compose Postgres volumes.",
+    "Postgres volume restore still requires scripts/backup_postgres.sh + restore_postgres.sh when Docker is available.",
+    "Original development DATABASE_URL / data/uploads were not overwritten."
+  ],
+  "commands": [
+    "python scripts/disaster_recovery_test.py",
+    "Inspect qa-reports/phase7d/dr-backup and dr-restore"
+  ]
+}
