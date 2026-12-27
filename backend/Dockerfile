@@ -20,5 +20,6 @@ RUN mkdir -p /data/uploads /data/vision/artifacts
 
 EXPOSE 8000
 
+# Render injects $PORT; local docker defaults to 8000
 ENTRYPOINT ["python", "/app/scripts/docker_entrypoint.py"]
-CMD ["uvicorn", "app.main:app", "--host", "0.0.0.0", "--port", "8000"]
+CMD ["sh", "-c", "uvicorn app.main:app --host 0.0.0.0 --port ${PORT:-8000}"]
