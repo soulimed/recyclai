@@ -6,12 +6,13 @@ Goal: collaborators push to GitHub → `main` updates → optional cloud host re
 
 ## Recommended path (Render)
 
-1. Create a free account at [render.com](https://render.com) and connect the GitHub account that owns `soulimed/recyclai`.
-2. **New → Blueprint** → select `soulimed/recyclai` → use [`render.yaml`](../render.yaml) in the repo root.
-3. Set secrets in the Render dashboard (never commit them):
+1. Open the blueprint deploy link: [Deploy RECYCLAI on Render](https://render.com/deploy?repo=https://github.com/soulimed/recyclai).  
+   Or create a free account at [render.com](https://render.com), connect the GitHub account that owns `soulimed/recyclai`, then **New → Blueprint** and select this repo ([`render.yaml`](../render.yaml)).
+2. Set secrets in the Render dashboard (never commit them):
    - `JWT_SECRET` (long random string)
    - `POSTGRES_PASSWORD` (strong password)
-4. After first deploy, open the **web** service URL (HTTPS).
+3. After first deploy, open the **recyclai-web** service URL (HTTPS). That URL is the public app.
+4. Set `CORS_ORIGINS` on the API to the web URL and `VITE_API_BASE_URL` on the web service to the API URL, then redeploy web once.
 5. Visit `/login` → **First-time bootstrap** to create the ADMIN.
 6. Enable **Auto-Deploy** on `main` so every push refreshes the live app.
 

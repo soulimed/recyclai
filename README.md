@@ -19,6 +19,47 @@ Phases 0–8J are in the repo. Next: optional cloud hosting + Phase 9 training (
 
 **GitHub:** https://github.com/soulimed/recyclai
 
+## What this app does
+
+RECYCLAI helps a team look at electronic waste and say which critical or rare materials are likely in it. You can upload a bill of materials or a board photo, match parts to manufacturers, estimate material mass from evidence, and export a report. The assistant only answers from stored evidence. It does not invent compositions.
+
+## Try it (public URL)
+
+A live demo starts only after this blueprint is applied. That link creates the host and the public HTTPS address:
+
+**[Deploy RECYCLAI on Render](https://render.com/deploy?repo=https://github.com/soulimed/recyclai)**
+
+When the deploy finishes, open the **recyclai-web** service in the Render dashboard. That service URL is the app people use in a browser. On `/login`, choose **First-time bootstrap** to create the first admin. The API is the **recyclai-api** service (`/health` and `/docs`).
+
+Set `CORS_ORIGINS` on the API to the web service URL, and set `VITE_API_BASE_URL` on the web service to the API URL, then redeploy the web service once so the browser talks to the API.
+
+## Install and set up
+
+### Docker (full app)
+
+```bash
+git clone https://github.com/soulimed/recyclai.git
+cd recyclai
+cp .env.example .env
+```
+
+Edit `.env` and replace `CHANGE_ME_DB_PASSWORD` and `CHANGE_ME_LONG_RANDOM_SECRET`. Then:
+
+```bash
+docker compose up --build
+```
+
+- Web app: http://localhost:8080
+- API: http://localhost:8000/docs
+- Health: http://localhost:8000/health
+
+### Without Docker
+
+Backend (from `backend/`): create a virtualenv, `pip install -r requirements.txt`, then `uvicorn app.main:app --reload --port 8000`.  
+Frontend (from `frontend/`): `npm install` then `npm run dev` (http://localhost:5173).
+
+Details: [Quick start](#quick-start) below, [docs/DEPLOYMENT-GUIDE.md](docs/DEPLOYMENT-GUIDE.md), and [BLUEPRINT.md](BLUEPRINT.md).
+
 ## Stack
 
 | Layer | Technology |
