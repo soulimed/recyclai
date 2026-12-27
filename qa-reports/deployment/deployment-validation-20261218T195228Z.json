@@ -1,0 +1,56 @@
+{
+  "schema_version": "recyclai-deployment-validation-v1",
+  "phase": "7c",
+  "generated_at": "2026-12-18T19:52:28.248444+00:00",
+  "overall_status": "blocked",
+  "checks": {
+    "docker_engine": {
+      "available": false
+    },
+    "compose_up": {
+      "status": "blocked"
+    },
+    "postgres": {
+      "status": "blocked"
+    },
+    "api_health": {
+      "status": "blocked"
+    },
+    "api_ready": {
+      "status": "blocked"
+    },
+    "frontend": {
+      "status": "blocked"
+    },
+    "persistence_restart": {
+      "status": "blocked"
+    },
+    "backup_restore_isolated": {
+      "status": "blocked"
+    },
+    "backup_verify_helper": {
+      "status": "passed",
+      "command": [
+        "C:\\Users\\MohamedSouli\\OneDrive - Regnology Germany GmbH\\Desktop\\PDS project\\backend\\.venv\\Scripts\\python.exe",
+        "C:\\Users\\MohamedSouli\\OneDrive - Regnology Germany GmbH\\Desktop\\PDS project\\scripts\\verify_backup.py",
+        "C:\\Users\\MohamedSouli\\OneDrive - Regnology Germany GmbH\\Desktop\\PDS project\\qa-reports\\deployment\\deploy-smoke.bin"
+      ],
+      "exit_code": 0,
+      "stdout_tail": "OK C:\\Users\\MohamedSouli\\OneDrive - Regnology Germany GmbH\\Desktop\\PDS project\\qa-reports\\deployment\\deploy-smoke.bin\n",
+      "stderr_tail": ""
+    }
+  },
+  "blocked": [
+    "Docker Desktop engine not running \u2014 live Compose validation not executed."
+  ],
+  "reproducible_commands": [
+    "cp .env.example .env  # set POSTGRES_PASSWORD and JWT_SECRET",
+    "docker compose up --build",
+    "curl http://localhost:8000/health",
+    "curl http://localhost:8000/ready",
+    "set RECYCLAI_COMPOSE_VALIDATE=1 && python scripts/validate_deployment.py",
+    "python scripts/backup_files.ps1   # or backup_files.sh",
+    "python scripts/verify_backup.py path/to/backup"
+  ],
+  "sqlite_local_still_supported": true
+}
