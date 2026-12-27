@@ -1,0 +1,1650 @@
+{
+  "schema_version": "recyclai-phase8j-training-readiness-v1",
+  "generated_at": "2026-12-19T12:57:55.809347+00:00",
+  "policy": {
+    "no_training": true,
+    "no_checkpoint_modification": true,
+    "original_dataset_preserved": true,
+    "classifications_are_recommendations_only": true
+  },
+  "artifact_hashes": {
+    "before": {
+      "8d": "6325c19f94bec016fedf85397f75a88dad6be5c2a314753e0da0e5982a6334e0",
+      "active": "6325c19f94bec016fedf85397f75a88dad6be5c2a314753e0da0e5982a6334e0",
+      "8c": "f802e8b15bf5eb802ada290d15df6828840b1be38e004b6ad134c3dfd86c98f7",
+      "dataset_yaml": "84cc7d92f2889293181232c21e7cc80782d692aca3e139de6729196870386c85"
+    },
+    "after": {
+      "8d": "6325c19f94bec016fedf85397f75a88dad6be5c2a314753e0da0e5982a6334e0",
+      "active": "6325c19f94bec016fedf85397f75a88dad6be5c2a314753e0da0e5982a6334e0",
+      "8c": "f802e8b15bf5eb802ada290d15df6828840b1be38e004b6ad134c3dfd86c98f7",
+      "dataset_yaml": "84cc7d92f2889293181232c21e7cc80782d692aca3e139de6729196870386c85"
+    },
+    "unchanged": true
+  },
+  "source_audit": {
+    "note": "Source families are inferred from filenames \u2014 the consolidated Kaggle pack does not ship per-image upstream tags. Classifications are recommendations only; nothing was deleted.",
+    "families": {
+      "fics_named_board": {
+        "likely_upstream": "FICS-PCB / named development boards",
+        "images": 20,
+        "boards": 14,
+        "boxes": 4009,
+        "objects_per_image": {
+          "mean": 200.45,
+          "median": 169.0,
+          "min": 17,
+          "max": 725
+        },
+        "class_counts": {
+          "connector": 298,
+          "resistor": 1347,
+          "other": 506,
+          "capacitor": 1528,
+          "integrated_circuit": 208,
+          "diode": 33,
+          "transistor": 52,
+          "inductor": 37
+        },
+        "splits": {
+          "train": 12,
+          "val": 6,
+          "test": 2
+        },
+        "low_density_or_incomplete_flags": [],
+        "n_flagged_images": 0,
+        "classification": {
+          "recommendation": "EXCLUDED_PENDING_LICENSE_OR_QUALITY_REVIEW",
+          "confidence": "medium-high",
+          "rationale": "Named development boards likely FICS lineage \u2014 license review required before training inclusion.",
+          "supports_full_board_detection": "conditional"
+        }
+      },
+      "fics_tiled": {
+        "likely_upstream": "FICS-PCB (tiled __1024__ crops)",
+        "images": 174,
+        "boards": 5,
+        "boxes": 6452,
+        "objects_per_image": {
+          "mean": 37.08045977011494,
+          "median": 36.0,
+          "min": 1,
+          "max": 199
+        },
+        "class_counts": {
+          "resistor": 2820,
+          "capacitor": 2814,
+          "integrated_circuit": 648,
+          "diode": 154,
+          "other": 9,
+          "connector": 3,
+          "inductor": 4
+        },
+        "splits": {
+          "train": 174
+        },
+        "low_density_or_incomplete_flags": [],
+        "n_flagged_images": 0,
+        "classification": {
+          "recommendation": "EXCLUDED_PENDING_LICENSE_OR_QUALITY_REVIEW",
+          "confidence": "medium-high",
+          "rationale": "Likely FICS-PCB tiles; upstream license not cleared for redistribution/commercial use. Many tiles sparsely labeled relative to visible content.",
+          "supports_full_board_detection": false
+        }
+      },
+      "kuo_s_series": {
+        "likely_upstream": "pcb-component-detection (Kuo / GTRI) s*_front/back",
+        "images": 51,
+        "boards": 51,
+        "boxes": 7004,
+        "objects_per_image": {
+          "mean": 137.33333333333334,
+          "median": 103,
+          "min": 13,
+          "max": 479
+        },
+        "class_counts": {
+          "capacitor": 3146,
+          "resistor": 2976,
+          "integrated_circuit": 448,
+          "inductor": 133,
+          "transistor": 135,
+          "diode": 155,
+          "other": 11
+        },
+        "splits": {
+          "train": 41,
+          "val": 5,
+          "test": 5
+        },
+        "low_density_or_incomplete_flags": [],
+        "n_flagged_images": 0,
+        "classification": {
+          "recommendation": "EXCLUDED_PENDING_LICENSE_OR_QUALITY_REVIEW",
+          "confidence": "medium",
+          "rationale": "Attributed to Kuo/GTRI pack; upstream license review required. Dense boards but tiny objects.",
+          "supports_full_board_detection": "conditional"
+        }
+      },
+      "oriented_class_crop": {
+        "likely_upstream": "pcb-oriented-detection (yuyi1005) class-named crops",
+        "images": 98,
+        "boards": 98,
+        "boxes": 108,
+        "objects_per_image": {
+          "mean": 1.1020408163265305,
+          "median": 1.0,
+          "min": 1,
+          "max": 6
+        },
+        "class_counts": {
+          "other": 45,
+          "integrated_circuit": 1,
+          "capacitor": 7,
+          "resistor": 2,
+          "diode": 13,
+          "inductor": 20,
+          "transistor": 20
+        },
+        "splits": {
+          "train": 82,
+          "val": 4,
+          "test": 12
+        },
+        "low_density_or_incomplete_flags": [],
+        "n_flagged_images": 0,
+        "classification": {
+          "recommendation": "REQUIRES_ANNOTATION_REVIEW",
+          "confidence": "high",
+          "rationale": "Object-centric close-ups \u2014 useful for classification few-shots, poor proxy for full-board dense detection. Keep separate from full-board KPI.",
+          "supports_full_board_detection": false
+        }
+      },
+      "other": {
+        "likely_upstream": "Unclassified residual stems",
+        "images": 27,
+        "boards": 20,
+        "boxes": 3434,
+        "objects_per_image": {
+          "mean": 127.18518518518519,
+          "median": 98,
+          "min": 17,
+          "max": 413
+        },
+        "class_counts": {
+          "other": 563,
+          "connector": 408,
+          "resistor": 770,
+          "capacitor": 1333,
+          "integrated_circuit": 255,
+          "transistor": 32,
+          "diode": 41,
+          "inductor": 32
+        },
+        "splits": {
+          "train": 25,
+          "test": 2
+        },
+        "low_density_or_incomplete_flags": [],
+        "n_flagged_images": 0,
+        "classification": {
+          "recommendation": "REQUIRES_ANNOTATION_REVIEW",
+          "confidence": "low",
+          "rationale": "Residual stems without clear upstream attribution.",
+          "supports_full_board_detection": "unknown"
+        }
+      },
+      "pcb_vision": {
+        "likely_upstream": "PCB-Vision (Zenodo / arXiv)",
+        "images": 53,
+        "boards": 53,
+        "boxes": 1767,
+        "objects_per_image": {
+          "mean": 33.339622641509436,
+          "median": 26,
+          "min": 5,
+          "max": 188
+        },
+        "class_counts": {
+          "integrated_circuit": 1245,
+          "capacitor": 437,
+          "connector": 85
+        },
+        "splits": {
+          "train": 37,
+          "val": 8,
+          "test": 8
+        },
+        "low_density_or_incomplete_flags": [
+          {
+            "stem": "pcb-vision-10",
+            "n_boxes": 75,
+            "ic": 74,
+            "discrete": 0,
+            "reason": "ic_heavy_few_discretes"
+          },
+          {
+            "stem": "pcb-vision-12",
+            "n_boxes": 11,
+            "ic": 11,
+            "discrete": 0,
+            "reason": "ic_heavy_few_discretes"
+          },
+          {
+            "stem": "pcb-vision-14",
+            "n_boxes": 13,
+            "ic": 13,
+            "discrete": 0,
+            "reason": "ic_heavy_few_discretes"
+          },
+          {
+            "stem": "pcb-vision-19",
+            "n_boxes": 28,
+            "ic": 28,
+            "discrete": 0,
+            "reason": "ic_heavy_few_discretes"
+          },
+          {
+            "stem": "pcb-vision-20",
+            "n_boxes": 8,
+            "ic": 8,
+            "discrete": 0,
+            "reason": "ic_heavy_few_discretes"
+          },
+          {
+            "stem": "pcb-vision-22",
+            "n_boxes": 28,
+            "ic": 23,
+            "discrete": 0,
+            "reason": "ic_heavy_few_discretes"
+          },
+          {
+            "stem": "pcb-vision-23",
+            "n_boxes": 5,
+            "wh": [
+              2056,
+              1318
+            ],
+            "reason": "large_image_few_boxes"
+          },
+          {
+            "stem": "pcb-vision-23",
+            "n_boxes": 5,
+            "ic": 5,
+            "discrete": 0,
+            "reason": "ic_heavy_few_discretes"
+          },
+          {
+            "stem": "pcb-vision-29",
+            "n_boxes": 48,
+            "ic": 48,
+            "discrete": 0,
+            "reason": "ic_heavy_few_discretes"
+          },
+          {
+            "stem": "pcb-vision-31",
+            "n_boxes": 62,
+            "ic": 61,
+            "discrete": 0,
+            "reason": "ic_heavy_few_discretes"
+          },
+          {
+            "stem": "pcb-vision-36",
+            "n_boxes": 32,
+            "ic": 31,
+            "discrete": 1,
+            "reason": "ic_heavy_few_discretes"
+          },
+          {
+            "stem": "pcb-vision-40",
+            "n_boxes": 150,
+            "ic": 141,
+            "discrete": 1,
+            "reason": "ic_heavy_few_discretes"
+          },
+          {
+            "stem": "pcb-vision-42",
+            "n_boxes": 10,
+            "ic": 8,
+            "discrete": 0,
+            "reason": "ic_heavy_few_discretes"
+          },
+          {
+            "stem": "pcb-vision-43",
+            "n_boxes": 10,
+            "ic": 8,
+            "discrete": 0,
+            "reason": "ic_heavy_few_discretes"
+          },
+          {
+            "stem": "pcb-vision-46",
+            "n_boxes": 10,
+            "ic": 8,
+            "discrete": 0,
+            "reason": "ic_heavy_few_discretes"
+          },
+          {
+            "stem": "pcb-vision-47",
+            "n_boxes": 9,
+            "ic": 7,
+            "discrete": 0,
+            "reason": "ic_heavy_few_discretes"
+          },
+          {
+            "stem": "pcb-vision-49",
+            "n_boxes": 8,
+            "ic": 6,
+            "discrete": 0,
+            "reason": "ic_heavy_few_discretes"
+          },
+          {
+            "stem": "pcb-vision-5",
+            "n_boxes": 12,
+            "ic": 9,
+            "discrete": 0,
+            "reason": "ic_heavy_few_discretes"
+          },
+          {
+            "stem": "pcb-vision-52",
+            "n_boxes": 9,
+            "ic": 9,
+            "discrete": 0,
+            "reason": "ic_heavy_few_discretes"
+          },
+          {
+            "stem": "pcb-vision-2",
+            "n_boxes": 188,
+            "ic": 185,
+            "discrete": 2,
+            "reason": "ic_heavy_few_discretes"
+          },
+          {
+            "stem": "pcb-vision-48",
+            "n_boxes": 13,
+            "ic": 10,
+            "discrete": 0,
+            "reason": "ic_heavy_few_discretes"
+          },
+          {
+            "stem": "pcb-vision-9",
+            "n_boxes": 32,
+            "ic": 30,
+            "discrete": 0,
+            "reason": "ic_heavy_few_discretes"
+          },
+          {
+            "stem": "pcb-vision-38",
+            "n_boxes": 39,
+            "ic": 39,
+            "discrete": 0,
+            "reason": "ic_heavy_few_discretes"
+          },
+          {
+            "stem": "pcb-vision-44",
+            "n_boxes": 10,
+            "ic": 8,
+            "discrete": 0,
+            "reason": "ic_heavy_few_discretes"
+          },
+          {
+            "stem": "pcb-vision-51",
+            "n_boxes": 12,
+            "ic": 9,
+            "discrete": 0,
+            "reason": "ic_heavy_few_discretes"
+          }
+        ],
+        "n_flagged_images": 27,
+        "classification": {
+          "recommendation": "REQUIRES_ANNOTATION_REVIEW",
+          "confidence": "high",
+          "rationale": "Phase 8I visuals showed IC-centric labeling with many visible discretes unlabeled (e.g. pcb-vision-2). Do not treat unlabeled regions as confirmed background.",
+          "supports_full_board_detection": false
+        }
+      },
+      "pcba": {
+        "likely_upstream": "CompDetect / Roboflow-like PCBA_*",
+        "images": 474,
+        "boards": 474,
+        "boxes": 6855,
+        "objects_per_image": {
+          "mean": 14.462025316455696,
+          "median": 11.0,
+          "min": 1,
+          "max": 293
+        },
+        "class_counts": {
+          "inductor": 99,
+          "other": 1409,
+          "integrated_circuit": 495,
+          "resistor": 2115,
+          "capacitor": 1355,
+          "transistor": 517,
+          "diode": 350,
+          "connector": 515
+        },
+        "splits": {
+          "train": 343,
+          "val": 69,
+          "test": 62
+        },
+        "low_density_or_incomplete_flags": [
+          {
+            "stem": "PCBA_121",
+            "n_boxes": 4,
+            "wh": [
+              1200,
+              686
+            ],
+            "reason": "large_image_few_boxes"
+          },
+          {
+            "stem": "PCBA_140",
+            "n_boxes": 1,
+            "wh": [
+              900,
+              900
+            ],
+            "reason": "large_image_few_boxes"
+          },
+          {
+            "stem": "PCBA_153",
+            "n_boxes": 5,
+            "wh": [
+              1920,
+              2560
+            ],
+            "reason": "large_image_few_boxes"
+          },
+          {
+            "stem": "PCBA_181",
+            "n_boxes": 4,
+            "wh": [
+              1280,
+              1280
+            ],
+            "reason": "large_image_few_boxes"
+          },
+          {
+            "stem": "PCBA_232",
+            "n_boxes": 1,
+            "wh": [
+              1000,
+              1000
+            ],
+            "reason": "large_image_few_boxes"
+          },
+          {
+            "stem": "PCBA_233",
+            "n_boxes": 3,
+            "wh": [
+              1000,
+              1000
+            ],
+            "reason": "large_image_few_boxes"
+          },
+          {
+            "stem": "PCBA_236",
+            "n_boxes": 1,
+            "wh": [
+              1601,
+              1601
+            ],
+            "reason": "large_image_few_boxes"
+          },
+          {
+            "stem": "PCBA_239",
+            "n_boxes": 1,
+            "wh": [
+              1000,
+              1000
+            ],
+            "reason": "large_image_few_boxes"
+          },
+          {
+            "stem": "PCBA_249",
+            "n_boxes": 1,
+            "wh": [
+              1000,
+              800
+            ],
+            "reason": "large_image_few_boxes"
+          },
+          {
+            "stem": "PCBA_269",
+            "n_boxes": 5,
+            "wh": [
+              1200,
+              1200
+            ],
+            "reason": "large_image_few_boxes"
+          },
+          {
+            "stem": "PCBA_275",
+            "n_boxes": 4,
+            "wh": [
+              1312,
+              795
+            ],
+            "reason": "large_image_few_boxes"
+          },
+          {
+            "stem": "PCBA_290",
+            "n_boxes": 5,
+            "wh": [
+              1024,
+              1024
+            ],
+            "reason": "large_image_few_boxes"
+          },
+          {
+            "stem": "PCBA_310",
+            "n_boxes": 1,
+            "wh": [
+              1400,
+              1400
+            ],
+            "reason": "large_image_few_boxes"
+          },
+          {
+            "stem": "PCBA_333",
+            "n_boxes": 4,
+            "wh": [
+              1360,
+              1360
+            ],
+            "reason": "large_image_few_boxes"
+          },
+          {
+            "stem": "PCBA_343",
+            "n_boxes": 5,
+            "wh": [
+              990,
+              990
+            ],
+            "reason": "large_image_few_boxes"
+          },
+          {
+            "stem": "PCBA_361",
+            "n_boxes": 1,
+            "wh": [
+              911,
+              1000
+            ],
+            "reason": "large_image_few_boxes"
+          },
+          {
+            "stem": "PCBA_508",
+            "n_boxes": 4,
+            "wh": [
+              1429,
+              1126
+            ],
+            "reason": "large_image_few_boxes"
+          },
+          {
+            "stem": "PCBA_509",
+            "n_boxes": 2,
+            "wh": [
+              1441,
+              2385
+            ],
+            "reason": "large_image_few_boxes"
+          },
+          {
+            "stem": "PCBA_534",
+            "n_boxes": 1,
+            "wh": [
+              1164,
+              689
+            ],
+            "reason": "large_image_few_boxes"
+          },
+          {
+            "stem": "PCBA_539",
+            "n_boxes": 2,
+            "wh": [
+              731,
+              1336
+            ],
+            "reason": "large_image_few_boxes"
+          },
+          {
+            "stem": "PCBA_592",
+            "n_boxes": 5,
+            "wh": [
+              1480,
+              1016
+            ],
+            "reason": "large_image_few_boxes"
+          },
+          {
+            "stem": "PCBA_617",
+            "n_boxes": 1,
+            "wh": [
+              897,
+              957
+            ],
+            "reason": "large_image_few_boxes"
+          },
+          {
+            "stem": "PCBA_248",
+            "n_boxes": 1,
+            "wh": [
+              1000,
+              800
+            ],
+            "reason": "large_image_few_boxes"
+          },
+          {
+            "stem": "PCBA_309",
+            "n_boxes": 1,
+            "wh": [
+              1400,
+              1400
+            ],
+            "reason": "large_image_few_boxes"
+          },
+          {
+            "stem": "PCBA_234",
+            "n_boxes": 2,
+            "wh": [
+              1000,
+              1000
+            ],
+            "reason": "large_image_few_boxes"
+          }
+        ],
+        "n_flagged_images": 27,
+        "classification": {
+          "recommendation": "APPROVED_FOR_TRAINING",
+          "confidence": "medium",
+          "rationale": "Dense multi-class labels on many boards; supports full-board detection conceptually. Caveat: extreme small-object density after letterbox; still needs multi-scale training.",
+          "supports_full_board_detection": true
+        }
+      }
+    },
+    "totals": {
+      "images": 897,
+      "boxes": 29629,
+      "boards": 715
+    }
+  },
+  "preprocessing_comparison": {
+    "split": "validation_only",
+    "n_images_raw": 91,
+    "n_images_processed": 91,
+    "skipped_tiny_lt32px": 1,
+    "imgsz": 640,
+    "profile": "precision_v1",
+    "raw": {
+      "metrics": {
+        "precision": 0.5273972602739726,
+        "recall": 0.04632972322503008,
+        "f1": 0.08517699115044249,
+        "mAP50": 0.05283353010625738,
+        "mAP50_95": 0.03119747555796879,
+        "per_class": {
+          "other": {
+            "tp": 25,
+            "fp": 82,
+            "fn": 338
+          },
+          "integrated_circuit": {
+            "tp": 63,
+            "fp": 41,
+            "fn": 412
+          },
+          "resistor": {
+            "tp": 61,
+            "fp": 7,
+            "fn": 926
+          },
+          "connector": {
+            "tp": 0,
+            "fp": 3,
+            "fn": 137
+          },
+          "capacitor": {
+            "tp": 5,
+            "fp": 5,
+            "fn": 1132
+          },
+          "diode": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 78
+          },
+          "inductor": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 49
+          },
+          "transistor": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 98
+          }
+        },
+        "confusion_matrix": {
+          "other": {
+            "other": 25,
+            "__background__": 82
+          },
+          "integrated_circuit": {
+            "integrated_circuit": 63,
+            "__background__": 41
+          },
+          "resistor": {
+            "resistor": 61,
+            "__background__": 7
+          },
+          "connector": {
+            "__background__": 3
+          },
+          "capacitor": {
+            "capacitor": 5,
+            "__background__": 5
+          }
+        },
+        "tp": 154,
+        "fp": 138,
+        "fn": 3170,
+        "sample_size": 3324,
+        "iou_threshold": 0.5,
+        "image_id_enforced": true,
+        "model_version": null,
+        "dataset_version": null,
+        "evaluation_date": "2026-12-19T12:58:38.544573+00:00",
+        "note": "Metrics computed on supplied labelled samples only \u2014 not a production accuracy claim. When image_id is present on preds/GT, matches require the same image (Phase 8J).",
+        "fixture_kind": "labelled",
+        "definitions": {
+          "precision": "TP / (TP + FP); TP = same-image same-class IoU\u2265thr match (greedy by confidence).",
+          "recall": "TP / (TP + FN); FN = unmatched GT boxes.",
+          "usable_coverage": "When using accepted-tier preds only, usable_coverage = TP / |GT| = recall (same denominators)."
+        }
+      },
+      "accepted": 292,
+      "review": 648,
+      "usable_pct": 4.632972322503008,
+      "recall": 0.04632972322503008,
+      "precision": 0.5273972602739726,
+      "f1": 0.08517699115044249,
+      "image_id_enforced": true,
+      "seconds": 10.681152299977839,
+      "sec_per_image": 0.11737529999975647
+    },
+    "production_processed": {
+      "metrics": {
+        "precision": 0.5283687943262412,
+        "recall": 0.04482551143200963,
+        "f1": 0.08264004437049362,
+        "mAP50": 0.052727272727272734,
+        "mAP50_95": 0.030873204651917112,
+        "per_class": {
+          "other": {
+            "tp": 26,
+            "fp": 81,
+            "fn": 337
+          },
+          "integrated_circuit": {
+            "tp": 65,
+            "fp": 42,
+            "fn": 410
+          },
+          "connector": {
+            "tp": 0,
+            "fp": 4,
+            "fn": 137
+          },
+          "resistor": {
+            "tp": 53,
+            "fp": 3,
+            "fn": 934
+          },
+          "capacitor": {
+            "tp": 5,
+            "fp": 3,
+            "fn": 1132
+          },
+          "diode": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 78
+          },
+          "inductor": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 49
+          },
+          "transistor": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 98
+          }
+        },
+        "confusion_matrix": {
+          "other": {
+            "other": 26,
+            "__background__": 81
+          },
+          "integrated_circuit": {
+            "integrated_circuit": 65,
+            "__background__": 42
+          },
+          "connector": {
+            "__background__": 4
+          },
+          "resistor": {
+            "resistor": 53,
+            "__background__": 3
+          },
+          "capacitor": {
+            "capacitor": 5,
+            "__background__": 3
+          }
+        },
+        "tp": 149,
+        "fp": 133,
+        "fn": 3175,
+        "sample_size": 3324,
+        "iou_threshold": 0.5,
+        "image_id_enforced": true,
+        "model_version": null,
+        "dataset_version": null,
+        "evaluation_date": "2026-12-19T12:59:50.814693+00:00",
+        "note": "Metrics computed on supplied labelled samples only \u2014 not a production accuracy claim. When image_id is present on preds/GT, matches require the same image (Phase 8J).",
+        "fixture_kind": "labelled",
+        "definitions": {
+          "precision": "TP / (TP + FP); TP = same-image same-class IoU\u2265thr match (greedy by confidence).",
+          "recall": "TP / (TP + FN); FN = unmatched GT boxes.",
+          "usable_coverage": "When using accepted-tier preds only, usable_coverage = TP / |GT| = recall (same denominators)."
+        }
+      },
+      "accepted": 282,
+      "review": 633,
+      "usable_pct": 4.482551143200963,
+      "recall": 0.04482551143200963,
+      "precision": 0.5283687943262412,
+      "f1": 0.08264004437049362,
+      "image_id_enforced": true,
+      "seconds": 8.202915999980178,
+      "sec_per_image": 0.09014193406571624,
+      "ops": [
+        "exif_transpose",
+        "RGB",
+        "max_side_2048",
+        "MedianFilter3",
+        "contrast_1.15",
+        "sharpen_1.05"
+      ]
+    },
+    "selected_for_shared_spec": "tie_prefer_raw_for_consistency",
+    "production_default_changed": false,
+    "note": "Test set not used. Production default unchanged pending operator approval."
+  },
+  "small_object": {
+    "hardware_note": "Windows CPU workstation (no CUDA assumed); tiled cost scales ~with tile count.",
+    "object_size_after_letterbox_val": {
+      "416": {
+        "median_min_side_px": 5.851023622047244,
+        "p10_min_side_px": 2.2674418604651163,
+        "pct_lt_8px": 60.330827067669176,
+        "pct_lt_16px": 79.6390977443609
+      },
+      "640": {
+        "median_min_side_px": 9.001574803149605,
+        "p10_min_side_px": 3.488372093023256,
+        "pct_lt_8px": 44.330827067669176,
+        "pct_lt_16px": 67.24812030075188
+      },
+      "960": {
+        "median_min_side_px": 13.502362204724408,
+        "p10_min_side_px": 5.232558139534883,
+        "pct_lt_8px": 30.67669172932331,
+        "pct_lt_16px": 54.91729323308271
+      },
+      "1280": {
+        "median_min_side_px": 18.00314960629921,
+        "p10_min_side_px": 6.976744186046512,
+        "pct_lt_8px": 15.488721804511279,
+        "pct_lt_16px": 44.330827067669176
+      }
+    },
+    "tile_cost_model": [
+      {
+        "tile_px": 640,
+        "overlap": 0.2,
+        "mean_tiles_on_large_val_sample": 92,
+        "max_tiles": 176,
+        "approx_relative_cost_vs_fullframe": 92,
+        "scope": "exploratory_cost_model"
+      },
+      {
+        "tile_px": 640,
+        "overlap": 0.3,
+        "mean_tiles_on_large_val_sample": 114.16666666666667,
+        "max_tiles": 216,
+        "approx_relative_cost_vs_fullframe": 114.16666666666667,
+        "scope": "exploratory_cost_model"
+      },
+      {
+        "tile_px": 512,
+        "overlap": 0.2,
+        "mean_tiles_on_large_val_sample": 147.25,
+        "max_tiles": 280,
+        "approx_relative_cost_vs_fullframe": 147.25,
+        "scope": "exploratory_cost_model"
+      },
+      {
+        "tile_px": 768,
+        "overlap": 0.2,
+        "mean_tiles_on_large_val_sample": 66.5,
+        "max_tiles": 126,
+        "approx_relative_cost_vs_fullframe": 66.5,
+        "scope": "exploratory_cost_model"
+      }
+    ],
+    "exploratory_runtime_probe": {
+      "n_images": 8,
+      "label": "EXPLORATORY_SUBSET \u2014 not for promotion",
+      "full_640": {
+        "metrics": {
+          "precision": 0.6285714285714286,
+          "recall": 0.01870748299319728,
+          "f1": 0.03633360858794385,
+          "mAP50": 0.043093270365997645,
+          "mAP50_95": 0.018401451489686783,
+          "per_class": {
+            "integrated_circuit": {
+              "tp": 22,
+              "fp": 11,
+              "fn": 41
+            },
+            "other": {
+              "tp": 0,
+              "fp": 1,
+              "fn": 45
+            },
+            "capacitor": {
+              "tp": 0,
+              "fp": 1,
+              "fn": 576
+            },
+            "resistor": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 433
+            },
+            "inductor": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 20
+            },
+            "transistor": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 7
+            },
+            "diode": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 9
+            },
+            "connector": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 23
+            }
+          },
+          "confusion_matrix": {
+            "integrated_circuit": {
+              "integrated_circuit": 22,
+              "__background__": 11
+            },
+            "other": {
+              "__background__": 1
+            },
+            "capacitor": {
+              "__background__": 1
+            }
+          },
+          "tp": 22,
+          "fp": 13,
+          "fn": 1154,
+          "sample_size": 1176,
+          "iou_threshold": 0.5,
+          "image_id_enforced": true,
+          "model_version": null,
+          "dataset_version": null,
+          "evaluation_date": "2026-12-19T12:59:56.665780+00:00",
+          "note": "Metrics computed on supplied labelled samples only \u2014 not a production accuracy claim. When image_id is present on preds/GT, matches require the same image (Phase 8J).",
+          "fixture_kind": "labelled",
+          "definitions": {
+            "precision": "TP / (TP + FP); TP = same-image same-class IoU\u2265thr match (greedy by confidence).",
+            "recall": "TP / (TP + FN); FN = unmatched GT boxes.",
+            "usable_coverage": "When using accepted-tier preds only, usable_coverage = TP / |GT| = recall (same denominators)."
+          }
+        },
+        "accepted": 35,
+        "review": 74,
+        "usable_pct": 1.870748299319728,
+        "recall": 0.01870748299319728,
+        "precision": 0.6285714285714286,
+        "f1": 0.03633360858794385,
+        "image_id_enforced": true,
+        "seconds": 5.6704335999675095,
+        "sec_per_image": 0.7088041999959387
+      },
+      "tiled_640_ov20": {
+        "metrics": {
+          "precision": 0.040238450074515646,
+          "recall": 0.02295918367346939,
+          "f1": 0.029236599891716297,
+          "mAP50": 0.01901941954758856,
+          "mAP50_95": 0.013360275288092189,
+          "per_class": {
+            "other": {
+              "tp": 2,
+              "fp": 608,
+              "fn": 43
+            },
+            "integrated_circuit": {
+              "tp": 4,
+              "fp": 9,
+              "fn": 59
+            },
+            "capacitor": {
+              "tp": 21,
+              "fp": 15,
+              "fn": 555
+            },
+            "resistor": {
+              "tp": 0,
+              "fp": 11,
+              "fn": 433
+            },
+            "diode": {
+              "tp": 0,
+              "fp": 1,
+              "fn": 9
+            },
+            "inductor": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 20
+            },
+            "transistor": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 7
+            },
+            "connector": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 23
+            }
+          },
+          "confusion_matrix": {
+            "other": {
+              "__background__": 608,
+              "other": 2
+            },
+            "integrated_circuit": {
+              "__background__": 9,
+              "integrated_circuit": 4
+            },
+            "capacitor": {
+              "capacitor": 21,
+              "__background__": 15
+            },
+            "resistor": {
+              "__background__": 11
+            },
+            "diode": {
+              "__background__": 1
+            }
+          },
+          "tp": 27,
+          "fp": 644,
+          "fn": 1149,
+          "sample_size": 1176,
+          "iou_threshold": 0.5,
+          "image_id_enforced": true,
+          "model_version": null,
+          "dataset_version": null,
+          "evaluation_date": "2026-12-19T13:04:32.637281+00:00",
+          "note": "Metrics computed on supplied labelled samples only \u2014 not a production accuracy claim. When image_id is present on preds/GT, matches require the same image (Phase 8J).",
+          "fixture_kind": "labelled",
+          "definitions": {
+            "precision": "TP / (TP + FP); TP = same-image same-class IoU\u2265thr match (greedy by confidence).",
+            "recall": "TP / (TP + FN); FN = unmatched GT boxes.",
+            "usable_coverage": "When using accepted-tier preds only, usable_coverage = TP / |GT| = recall (same denominators)."
+          }
+        },
+        "accepted": 671,
+        "review": 1665,
+        "usable_pct": 2.295918367346939,
+        "recall": 0.02295918367346939,
+        "precision": 0.040238450074515646,
+        "f1": 0.029236599891716297,
+        "image_id_enforced": true,
+        "seconds": 194.7649303000071,
+        "sec_per_image": 24.34561628750089
+      }
+    },
+    "recommendation": {
+      "practical_now": "full-frame imgsz=640 (already in precision_v1) as default inference",
+      "for_next_training": "multi-scale / mosaic + optional SAHI-style tiles at train or infer time; prefer tile\u2265640 with overlap 0.2\u20130.3 after a stronger checkpoint exists",
+      "not_promoted": "tiled inference remains exploratory until full-val corrected eval + stronger model",
+      "960_1280_fullframe": "reduces tiny-object fraction but CPU cost rises; defer until GPU or approved longer runs"
+    }
+  },
+  "taxonomy": {
+    "current_8_class": [
+      "integrated_circuit",
+      "resistor",
+      "capacitor",
+      "inductor",
+      "connector",
+      "diode",
+      "transistor",
+      "other"
+    ],
+    "counts": {
+      "resistor": 10030,
+      "capacitor": 10620,
+      "integrated_circuit": 3300,
+      "diode": 746,
+      "other": 2543,
+      "connector": 1309,
+      "inductor": 325,
+      "transistor": 756
+    },
+    "other_collapsed_from": [
+      "battery",
+      "button",
+      "buzzer",
+      "clock",
+      "display",
+      "fuse",
+      "heatsink",
+      "led",
+      "pads",
+      "pins",
+      "potentiometer",
+      "relay",
+      "switch",
+      "transducer",
+      "transformer"
+    ],
+    "findings": [
+      {
+        "issue": "other_too_heterogeneous",
+        "severity": "high",
+        "detail": "15 upstream types collapsed into `other` (2543 boxes)."
+      },
+      {
+        "issue": "rare_clean_examples",
+        "severity": "high",
+        "detail": "inductor=325, diode=746, transistor=756 \u2014 too few for reliable single-stage learning."
+      },
+      {
+        "issue": "resistor_capacitor_dominance",
+        "severity": "medium",
+        "detail": "R+C share 69.7% \u2014 imbalance + visual similarity."
+      }
+    ],
+    "proposed_taxonomy": {
+      "status": "proposal_only_labels_unchanged",
+      "detection_head": [
+        "integrated_circuit",
+        "passive_smd",
+        "connector",
+        "semiconductor_discrete",
+        "other_known"
+      ],
+      "optional_second_stage": {
+        "passive_smd": [
+          "resistor",
+          "capacitor",
+          "inductor"
+        ],
+        "semiconductor_discrete": [
+          "diode",
+          "transistor"
+        ]
+      },
+      "exclude_from_primary_kpi": [
+        "other"
+      ],
+      "rationale": "Hierarchical detect-then-classify reduces pressure on tiny visually similar classes while preserving RECYCLAI identity needs at the review/OCR stage."
+    },
+    "do_not": "Existing YOLO label files were not modified in Phase 8J."
+  },
+  "evaluation_correction": {
+    "bug": "evaluate_detections matched across images when image_id absent from matching logic; apply_profile NMS across multi-image batches",
+    "fix": "image_id enforced when present; apply_profile_per_image for batch scoring",
+    "validation_corrected": {
+      "metrics": {
+        "precision": 0.5255972696245734,
+        "recall": 0.04631578947368421,
+        "f1": 0.08512990602542843,
+        "mAP50": 0.05283353010625738,
+        "mAP50_95": 0.03119747555796879,
+        "per_class": {
+          "other": {
+            "tp": 25,
+            "fp": 83,
+            "fn": 338
+          },
+          "integrated_circuit": {
+            "tp": 63,
+            "fp": 41,
+            "fn": 412
+          },
+          "resistor": {
+            "tp": 61,
+            "fp": 7,
+            "fn": 926
+          },
+          "connector": {
+            "tp": 0,
+            "fp": 3,
+            "fn": 137
+          },
+          "capacitor": {
+            "tp": 5,
+            "fp": 5,
+            "fn": 1132
+          },
+          "diode": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 78
+          },
+          "inductor": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 49
+          },
+          "transistor": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 99
+          }
+        },
+        "confusion_matrix": {
+          "other": {
+            "other": 25,
+            "__background__": 83
+          },
+          "integrated_circuit": {
+            "integrated_circuit": 63,
+            "__background__": 41
+          },
+          "resistor": {
+            "resistor": 61,
+            "__background__": 7
+          },
+          "connector": {
+            "__background__": 3
+          },
+          "capacitor": {
+            "capacitor": 5,
+            "__background__": 5
+          }
+        },
+        "tp": 154,
+        "fp": 139,
+        "fn": 3171,
+        "sample_size": 3325,
+        "iou_threshold": 0.5,
+        "image_id_enforced": true,
+        "model_version": null,
+        "dataset_version": null,
+        "evaluation_date": "2026-12-19T13:04:46.834650+00:00",
+        "note": "Metrics computed on supplied labelled samples only \u2014 not a production accuracy claim. When image_id is present on preds/GT, matches require the same image (Phase 8J).",
+        "fixture_kind": "labelled",
+        "definitions": {
+          "precision": "TP / (TP + FP); TP = same-image same-class IoU\u2265thr match (greedy by confidence).",
+          "recall": "TP / (TP + FN); FN = unmatched GT boxes.",
+          "usable_coverage": "When using accepted-tier preds only, usable_coverage = TP / |GT| = recall (same denominators)."
+        }
+      },
+      "accepted": 293,
+      "review": 648,
+      "usable_pct": 4.631578947368421,
+      "recall": 0.04631578947368421,
+      "precision": 0.5255972696245734,
+      "f1": 0.08512990602542843,
+      "image_id_enforced": true
+    },
+    "validation_legacy_no_image_id": {
+      "metrics": {
+        "precision": 0.6460176991150443,
+        "recall": 0.043909774436090225,
+        "f1": 0.0822303576457336,
+        "mAP50": 0.05348484848484848,
+        "mAP50_95": 0.03341960036740544,
+        "per_class": {
+          "other": {
+            "tp": 19,
+            "fp": 31,
+            "fn": 344
+          },
+          "integrated_circuit": {
+            "tp": 63,
+            "fp": 35,
+            "fn": 412
+          },
+          "resistor": {
+            "tp": 58,
+            "fp": 7,
+            "fn": 929
+          },
+          "connector": {
+            "tp": 0,
+            "fp": 3,
+            "fn": 137
+          },
+          "capacitor": {
+            "tp": 6,
+            "fp": 4,
+            "fn": 1131
+          },
+          "diode": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 78
+          },
+          "inductor": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 49
+          },
+          "transistor": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 99
+          }
+        },
+        "confusion_matrix": {
+          "other": {
+            "other": 19,
+            "__background__": 31
+          },
+          "integrated_circuit": {
+            "integrated_circuit": 63,
+            "__background__": 35
+          },
+          "resistor": {
+            "resistor": 58,
+            "__background__": 7
+          },
+          "connector": {
+            "__background__": 3
+          },
+          "capacitor": {
+            "capacitor": 6,
+            "__background__": 4
+          }
+        },
+        "tp": 146,
+        "fp": 80,
+        "fn": 3179,
+        "sample_size": 3325,
+        "iou_threshold": 0.5,
+        "image_id_enforced": false,
+        "model_version": null,
+        "dataset_version": null,
+        "evaluation_date": "2026-12-19T13:05:05.612958+00:00",
+        "note": "Metrics computed on supplied labelled samples only \u2014 not a production accuracy claim. When image_id is present on preds/GT, matches require the same image (Phase 8J).",
+        "fixture_kind": "labelled",
+        "definitions": {
+          "precision": "TP / (TP + FP); TP = same-image same-class IoU\u2265thr match (greedy by confidence).",
+          "recall": "TP / (TP + FN); FN = unmatched GT boxes.",
+          "usable_coverage": "When using accepted-tier preds only, usable_coverage = TP / |GT| = recall (same denominators)."
+        }
+      },
+      "note": "IDs stripped \u2014 reproduces pre-8J cross-image risk"
+    },
+    "validation_global_nms_with_image_id": {
+      "precision": 0.6106194690265486,
+      "recall": 0.04150375939849624,
+      "f1": 0.07772458462404956,
+      "tp": 138,
+      "image_id_enforced": true
+    },
+    "definitions": {
+      "precision": "TP / (TP + FP); TP = same-image same-class IoU\u2265thr match (greedy by confidence).",
+      "recall": "TP / (TP + FN); FN = unmatched GT boxes.",
+      "usable_coverage": "When using accepted-tier preds only, usable_coverage = TP / |GT| = recall (same denominators)."
+    },
+    "retrospective_test": {
+      "source": "phase8g/cache/test_raw_preds.json + corrected evaluator",
+      "note": "RETROSPECTIVE \u2014 not used for tuning; cache may be imgsz/conf of 8G era",
+      "corrected": {
+        "metrics": {
+          "precision": 0.5625,
+          "recall": 0.042486231313926044,
+          "f1": 0.07900512070226774,
+          "mAP50": 0.04682765151515152,
+          "mAP50_95": 0.026687303523233313,
+          "per_class": {
+            "other": {
+              "tp": 19,
+              "fp": 30,
+              "fn": 247
+            },
+            "integrated_circuit": {
+              "tp": 74,
+              "fp": 36,
+              "fn": 330
+            },
+            "resistor": {
+              "tp": 12,
+              "fp": 11,
+              "fn": 736
+            },
+            "connector": {
+              "tp": 0,
+              "fp": 4,
+              "fn": 198
+            },
+            "capacitor": {
+              "tp": 3,
+              "fp": 3,
+              "fn": 729
+            },
+            "transistor": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 76
+            },
+            "inductor": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 51
+            },
+            "diode": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 67
+            }
+          },
+          "confusion_matrix": {
+            "other": {
+              "__background__": 30,
+              "other": 19
+            },
+            "integrated_circuit": {
+              "integrated_circuit": 74,
+              "__background__": 36
+            },
+            "resistor": {
+              "__background__": 11,
+              "resistor": 12
+            },
+            "connector": {
+              "__background__": 4
+            },
+            "capacitor": {
+              "capacitor": 3,
+              "__background__": 3
+            }
+          },
+          "tp": 108,
+          "fp": 84,
+          "fn": 2434,
+          "sample_size": 2542,
+          "iou_threshold": 0.5,
+          "image_id_enforced": true,
+          "model_version": null,
+          "dataset_version": null,
+          "evaluation_date": "2026-12-19T13:05:23.510404+00:00",
+          "note": "Metrics computed on supplied labelled samples only \u2014 not a production accuracy claim. When image_id is present on preds/GT, matches require the same image (Phase 8J).",
+          "fixture_kind": "labelled",
+          "definitions": {
+            "precision": "TP / (TP + FP); TP = same-image same-class IoU\u2265thr match (greedy by confidence).",
+            "recall": "TP / (TP + FN); FN = unmatched GT boxes.",
+            "usable_coverage": "When using accepted-tier preds only, usable_coverage = TP / |GT| = recall (same denominators)."
+          }
+        },
+        "accepted": 192,
+        "review": 385,
+        "usable_pct": 4.248623131392605,
+        "recall": 0.042486231313926044,
+        "precision": 0.5625,
+        "f1": 0.07900512070226774,
+        "image_id_enforced": true
+      },
+      "historical_8h_reported": {
+        "precision": 0.6180257510729614,
+        "recall": 0.05664830841856806,
+        "usable_pct": 5.2321007081038555
+      }
+    },
+    "historical_8h_test_as_published": {
+      "precision": 0.6180257510729614,
+      "recall": 0.05664830841856806,
+      "usable_pct": 5.2321007081038555,
+      "label": "as published in Phase 8H \u2014 may include cross-image TP inflation"
+    },
+    "baseline_vs_precision_same_evaluator": "Use apply_profile_per_image + evaluate_detections(image_id) for both profiles."
+  },
+  "blueprint": {
+    "status": "blueprint_only_not_executed",
+    "pretrained_options": [
+      {
+        "option": "Ultralytics YOLOv8n/s COCO .pt",
+        "license": "AGPL-3.0 (Ultralytics) \u2014 requires commercial license OR avoid AGPL distribution",
+        "action": "Do not download until legal approves AGPL or commercial terms"
+      },
+      {
+        "option": "Train from yaml scratch again",
+        "license": "N/A",
+        "action": "Not recommended \u2014 Phase 8C proved this fails for this task"
+      },
+      {
+        "option": "Operator-supplied local pretrained weights with clear license",
+        "license": "Must be documented in PROVENANCE",
+        "action": "Preferred path when available"
+      }
+    ],
+    "architecture_resolution": {
+      "imgsz": "\u2265640; evaluate 960 if GPU available",
+      "small_object": "mosaic + multi-scale; optional tiled infer after checkpoint quality improves",
+      "model_size": "yolov8s preferred over n if compute allows"
+    },
+    "dataset_plan": {
+      "include_families": [
+        "pcba"
+      ],
+      "review_before_include": [
+        "oriented_class_crop",
+        "other",
+        "pcb_vision"
+      ],
+      "exclude_until_cleared": [
+        "fics_named_board",
+        "fics_tiled",
+        "kuo_s_series"
+      ],
+      "balancing": "class weights / copy-paste for rare classes; downsample extreme R/C density carefully",
+      "splits": "board-aware; source-aware reporting; never leak board_id across splits",
+      "annotation_gates": [
+        "reject images with large area and \u22645 boxes unless documented crop",
+        "flag IC-only boards with visible discretes for human review",
+        "keep original dataset immutable; training views via allow-lists"
+      ]
+    },
+    "taxonomy_plan": {
+      "status": "proposal_only_labels_unchanged",
+      "detection_head": [
+        "integrated_circuit",
+        "passive_smd",
+        "connector",
+        "semiconductor_discrete",
+        "other_known"
+      ],
+      "optional_second_stage": {
+        "passive_smd": [
+          "resistor",
+          "capacitor",
+          "inductor"
+        ],
+        "semiconductor_discrete": [
+          "diode",
+          "transistor"
+        ]
+      },
+      "exclude_from_primary_kpi": [
+        "other"
+      ],
+      "rationale": "Hierarchical detect-then-classify reduces pressure on tiny visually similar classes while preserving RECYCLAI identity needs at the review/OCR stage."
+    },
+    "preprocessing": {
+      "shared_spec": "data/vision/preprocessing_spec_v1.json",
+      "val_selection": "tie_prefer_raw_for_consistency",
+      "align_production_after_approval": true
+    },
+    "training_controls": {
+      "early_stopping": "patience on val mAP50 / usable coverage",
+      "overfitting": "board-level val; monitor train-val gap",
+      "epochs": "enough to plateau (>>30 if from weak init; with pretrained fewer may suffice)",
+      "no_test_tuning": true
+    },
+    "external_evaluation": {
+      "required": true,
+      "note": "Hold out a never-seen physical board set before claiming generalization"
+    },
+    "small_object_inference": {
+      "practical_now": "full-frame imgsz=640 (already in precision_v1) as default inference",
+      "for_next_training": "multi-scale / mosaic + optional SAHI-style tiles at train or infer time; prefer tile\u2265640 with overlap 0.2\u20130.3 after a stronger checkpoint exists",
+      "not_promoted": "tiled inference remains exploratory until full-val corrected eval + stronger model",
+      "960_1280_fullframe": "reduces tiny-object fraction but CPU cost rises; defer until GPU or approved longer runs"
+    },
+    "do_not_start_until": [
+      "Operator approves source allow-list / license clearances",
+      "Pretrained weight license approved",
+      "Shared preprocess adopted in train+serve",
+      "Explicit Phase 9 / training kickoff"
+    ]
+  },
+  "figures": [
+    "qa-reports/phase8j/figures/src_fics_tiled_train_00025__1024__2472___824.jpg",
+    "qa-reports/phase8j/figures/src_fics_tiled_train_00001__1024__1648___0.jpg",
+    "qa-reports/phase8j/figures/src_fics_named_board_train_ML365_Bottom.jpg",
+    "qa-reports/phase8j/figures/src_fics_named_board_train_ArduinoMega_Bottom.jpg",
+    "qa-reports/phase8j/figures/src_oriented_class_crop_train_battery3.jpg",
+    "qa-reports/phase8j/figures/src_other_train_ML450_Top1.jpg",
+    "qa-reports/phase8j/figures/src_other_train_SystemAce_Bottom.jpg",
+    "qa-reports/phase8j/figures/src_pcb_vision_val_pcb-vision-2.jpg",
+    "qa-reports/phase8j/figures/src_pcb_vision_train_pcb-vision-23.jpg",
+    "qa-reports/phase8j/figures/src_pcba_train_PCBA_218.jpg",
+    "qa-reports/phase8j/figures/src_pcba_train_PCBA_140.jpg",
+    "qa-reports/phase8j/figures/src_kuo_s_series_val_s11_front3.jpg",
+    "qa-reports/phase8j/figures/src_kuo_s_series_train_s8_back.jpg"
+  ]
+}
