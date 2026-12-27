@@ -1,0 +1,36 @@
+{
+  "started_at": "2026-12-19T09:32:02.838158+00:00",
+  "command": [
+    "C:\\Users\\MohamedSouli\\OneDrive - Regnology Germany GmbH\\Desktop\\PDS project\\backend\\.venv\\Scripts\\python.exe",
+    "C:\\Users\\MohamedSouli\\OneDrive - Regnology Germany GmbH\\Desktop\\PDS project\\backend\\scripts\\vision_train.py",
+    "--data",
+    "C:\\Users\\MohamedSouli\\OneDrive - Regnology Germany GmbH\\Desktop\\PDS project\\data\\vision\\dataset.yaml",
+    "--model",
+    "yolov8n.yaml",
+    "--epochs",
+    "3",
+    "--imgsz",
+    "256",
+    "--batch",
+    "1",
+    "--device",
+    "cpu",
+    "--workers",
+    "0",
+    "--fraction",
+    "0.25",
+    "--patience",
+    "3",
+    "--project",
+    "C:\\Users\\MohamedSouli\\OneDrive - Regnology Germany GmbH\\Desktop\\PDS project\\runs\\vision",
+    "--name",
+    "pcb_baseline_8c",
+    "--seed",
+    "42"
+  ],
+  "hardware": {
+    "device": "cpu",
+    "cuda": false
+  },
+  "note": "Small baseline: 25% train fraction, 3 epochs, imgsz 256, batch 1, from-scratch"
+}
