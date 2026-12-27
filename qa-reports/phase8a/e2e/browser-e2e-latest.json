@@ -1,0 +1,11 @@
+{
+    "schema_version":  "recyclai-phase8a-e2e-v1",
+    "note":  "Final Playwright run: 11 passed, 0 failed",
+    "web":  "http://127.0.0.1:8080",
+    "passed":  11,
+    "api":  "http://127.0.0.1:8000",
+    "phase":  "8a",
+    "overall_status":  "passed",
+    "generated_at":  "2026-12-18T20:24:26.2783285Z",
+    "failed":  0
+}
