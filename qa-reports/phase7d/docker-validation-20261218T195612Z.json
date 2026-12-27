@@ -1,0 +1,91 @@
+{
+  "schema_version": "recyclai-phase7d-docker-v1",
+  "phase": "7d",
+  "generated_at": "2026-12-18T19:56:12.839417+00:00",
+  "overall_status": "blocked",
+  "checks": {
+    "docker_info": {
+      "available": false,
+      "command": [
+        "docker",
+        "info"
+      ],
+      "exit_code": 1,
+      "stdout_tail": "\n    Path:     C:\\Program Files\\Docker\\cli-plugins\\docker-debug.exe\n  desktop: Docker Desktop commands (Docker Inc.)\n    Version:  v0.2.0\n    Path:     C:\\Program Files\\Docker\\cli-plugins\\docker-desktop.exe\n  extension: Manages Docker extensions (Docker Inc.)\n    Version:  v0.2.31\n    Path:     C:\\Program Files\\Docker\\cli-plugins\\docker-extension.exe\n  init: Creates Docker-related starter files for your project (Docker Inc.)\n    Version:  v1.4.0\n    Path:     C:\\Program Files\\Docker\\cli-plugins\\docker-init.exe\n  mcp: Docker MCP Plugin (Docker Inc.)\n    Version:  v0.28.0\n    Path:     C:\\Program Files\\Docker\\cli-plugins\\docker-mcp.exe\n  model: Docker Model Runner (Docker Inc.)\n    Version:  v1.0.2\n    Path:     C:\\Program Files\\Docker\\cli-plugins\\docker-model.exe\n  offload: Docker Offload (Docker Inc.)\n    Version:  v0.5.29\n    Path:     C:\\Program Files\\Docker\\cli-plugins\\docker-offload.exe\n  pass: Docker Pass Secrets Manager Plugin (beta) (Docker Inc.)\n    Version:  v0.0.15\n    Path:     C:\\Program Files\\Docker\\cli-plugins\\docker-pass.exe\n  sandbox: Docker Sandbox (Docker Inc.)\n    Version:  v0.6.0\n    Path:     C:\\Program Files\\Docker\\cli-plugins\\docker-sandbox.exe\n  sbom: View the packaged-based Software Bill Of Materials (SBOM) for an image (Anchore Inc.)\n    Version:  0.6.0\n    Path:     C:\\Program Files\\Docker\\cli-plugins\\docker-sbom.exe\n  scout: Docker Scout (Docker Inc.)\n    Version:  v1.18.3\n    Path:     C:\\Program Files\\Docker\\cli-plugins\\docker-scout.exe\n\nServer:\n",
+      "stderr_tail": "failed to connect to the docker API at npipe:////./pipe/dockerDesktopLinuxEngine; check if the path is correct and if the daemon is running: open //./pipe/dockerDesktopLinuxEngine: The system cannot find the file specified.\n"
+    },
+    "compose_build": {
+      "status": "blocked",
+      "reason": "docker_engine_unavailable"
+    },
+    "compose_up": {
+      "status": "blocked",
+      "reason": "docker_engine_unavailable"
+    },
+    "postgres_ready": {
+      "status": "blocked",
+      "reason": "docker_engine_unavailable"
+    },
+    "alembic_upgrade_head": {
+      "status": "blocked",
+      "reason": "docker_engine_unavailable"
+    },
+    "api_health": {
+      "status": "blocked",
+      "reason": "docker_engine_unavailable"
+    },
+    "api_ready": {
+      "status": "blocked",
+      "reason": "docker_engine_unavailable"
+    },
+    "web_reachable": {
+      "status": "blocked",
+      "reason": "docker_engine_unavailable"
+    },
+    "bootstrap_admin": {
+      "status": "blocked",
+      "reason": "docker_engine_unavailable"
+    },
+    "login_logout": {
+      "status": "blocked",
+      "reason": "docker_engine_unavailable"
+    },
+    "role_permissions": {
+      "status": "blocked",
+      "reason": "docker_engine_unavailable"
+    },
+    "isolation": {
+      "status": "blocked",
+      "reason": "docker_engine_unavailable"
+    },
+    "upload_workflow": {
+      "status": "blocked",
+      "reason": "docker_engine_unavailable"
+    },
+    "report_generation": {
+      "status": "blocked",
+      "reason": "docker_engine_unavailable"
+    },
+    "container_restart_persistence": {
+      "status": "blocked",
+      "reason": "docker_engine_unavailable"
+    },
+    "frontend_backend_communication": {
+      "status": "blocked",
+      "reason": "docker_engine_unavailable"
+    }
+  },
+  "blocked": [
+    "Docker Desktop engine not running (npipe dockerDesktopLinuxEngine unavailable). Live Compose build/start/migration/admin/persistence checks were NOT executed."
+  ],
+  "reproducible_commands": [
+    "Start Docker Desktop, then:",
+    "cp .env.example .env  # set POSTGRES_PASSWORD and JWT_SECRET",
+    "docker compose up --build",
+    "curl http://localhost:8000/health && curl http://localhost:8000/ready",
+    "POST /api/v1/auth/bootstrap  # first ADMIN",
+    "set RECYCLAI_COMPOSE_VALIDATE=1 && python scripts/phase7d_docker_validation.py",
+    "cd backend && alembic upgrade head  # also runs in container entrypoint"
+  ],
+  "sqlite_local_preserved": true
+}
