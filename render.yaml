@@ -1,0 +1,51 @@
+# Render Blueprint — connect this repo at https://dashboard.render.com
+# Auto-deploy on push to main once linked. Secrets must be set in the dashboard.
+# Docs: docs/HOSTING.md
+
+databases:
+  - name: recyclai-db
+    plan: free
+    databaseName: recyclai
+    user: recyclai
+
+services:
+  - type: web
+    name: recyclai-api
+    runtime: docker
+    plan: free
+    rootDir: backend
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /health
+    envVars:
+      - key: ENVIRONMENT
+        value: shared
+      - key: JWT_SECRET
+        generateValue: true
+      - key: DATABASE_URL
+        fromDatabase:
+          name: recyclai-db
+          property: connectionString
+      - key: CORS_ORIGINS
+        sync: false
+      - key: UPLOAD_DIR
+        value: /data/uploads
+      - key: VISION_ARTIFACT_DIR
+        value: /data/vision/artifacts
+      - key: VISION_DATASET_DIR
+        value: /data/vision
+      - key: VISION_INFERENCE_PROFILE
+        value: precision_v1
+      - key: VISION_DEMO_MODE
+        value: "true"
+      - key: YOLO_OFFLINE
+        value: "1"
+
+  - type: web
+    name: recyclai-web
+    runtime: docker
+    plan: free
+    rootDir: frontend
+    dockerfilePath: ./Dockerfile
+    envVars:
+      - key: VITE_API_BASE_URL
+        sync: false
