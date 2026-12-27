@@ -1,0 +1,26 @@
+{
+  "name": "precision_v1",
+  "description": "Val-selected precision profile (Phase 8F) + imgsz 640 (Phase 8H coverage)",
+  "model_conf_floor": 0.01,
+  "imgsz": 640,
+  "global_confidence": 0.4,
+  "class_confidence": {},
+  "nms_iou": 0.4,
+  "duplicate_iou": 0.8,
+  "preserve_uncertain_for_review": true,
+  "review_conf_floor": 0.15,
+  "min_box_area_norm": 0.0,
+  "selected_on": "validation",
+  "selection_criterion": "8F: max precision s.t. recall floor; 8H: imgsz 640 max usable coverage on full val among full-frame configs",
+  "provenance": {
+    "phase": "8H",
+    "no_training": true,
+    "test_untouched_during_selection": true,
+    "weights": "pcb_improved_8d_best.pt",
+    "phase8f_conf": 0.4,
+    "phase8h_imgsz": 640,
+    "test_usable_coverage_416": 3.23,
+    "test_usable_coverage_640": 5.23,
+    "note": "Checkpoints 8C/8D/active.pt unchanged; tiled inference remains exploratory"
+  }
+}

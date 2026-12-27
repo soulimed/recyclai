@@ -1,0 +1,20 @@
+{
+  "schema_version": "recyclai-vision-provenance-v1",
+  "dataset_version": "vision-dataset-v0",
+  "title": "REPLACE_WITH_DATASET_TITLE",
+  "license": "REPLACE_WITH_SPDX_OR_LICENSE_NAME",
+  "license_url": null,
+  "rights_holder": null,
+  "collection_method": "photographs | manufacturer renders | other",
+  "acquisition_date": null,
+  "annotator": null,
+  "annotation_tool": null,
+  "annotation_guidelines_url": null,
+  "board_count": 0,
+  "image_count": 0,
+  "notes": "Fill this file as PROVENANCE.json before claiming real-world PCB accuracy. Do not invent licensing.",
+  "restrictions": [
+    "Do not commit private customer board photos without approval",
+    "Keep the same physical board in only one of train/val/test"
+  ]
+}

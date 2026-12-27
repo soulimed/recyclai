@@ -1,0 +1,22 @@
+{
+  "name": "detection_preprocess_v1",
+  "status": "proposed_not_production_default",
+  "phase": "8J",
+  "purpose": "Single shared preprocess for train / val / test eval / production detection",
+  "recommendation": "raw_rgb_exif_letterbox_only",
+  "rationale": "Val-only comparison (Phase 8J): cosmetic denoise/contrast/sharpen did not improve accepted-tier metrics vs raw; they introduce train/serve skew.",
+  "steps": [
+    {"op": "exif_transpose", "enabled": true},
+    {"op": "convert_rgb", "enabled": true},
+    {"op": "denoise_median", "enabled": false, "note": "disabled for detection; may remain for OCR crops later"},
+    {"op": "contrast_enhance", "enabled": false},
+    {"op": "sharpen", "enabled": false},
+    {"op": "max_side_cap", "enabled": true, "max_side": 4096, "note": "safety only; do not downscale typical PCB photos before YOLO letterbox"},
+    {"op": "yolo_letterbox", "enabled": true, "owner": "ultralytics.predict", "imgsz_from": "inference_profile"}
+  ],
+  "color_space": "RGB",
+  "do_not": [
+    "Apply production cosmetic filters before YOLO until a stronger checkpoint is trained with the same filters",
+    "Select preprocess using the held-out test set"
+  ]
+}
