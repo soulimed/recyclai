@@ -1,0 +1,59 @@
+{
+  "board_leakage": {
+    "status": "confirmed_pass",
+    "detail": {
+      "checked": true,
+      "boards_mapped": 715,
+      "leakage": [],
+      "valid": true,
+      "note": "Same physical board must not appear in more than one split."
+    }
+  },
+  "exact_duplicate_groups": {
+    "status": "confirmed_pass",
+    "groups": [],
+    "count": 0
+  },
+  "near_duplicate_groups": {
+    "status": "confirmed_pass",
+    "count": 0,
+    "sample": [],
+    "note": "Cheap size+prefix heuristic \u2014 not perceptual hash."
+  },
+  "class_imbalance": {
+    "status": "confirmed_issue",
+    "per_class_boxes": {
+      "resistor": 10030,
+      "capacitor": 10620,
+      "integrated_circuit": 3300,
+      "diode": 746,
+      "other": 2543,
+      "connector": 1309,
+      "inductor": 325,
+      "transistor": 756
+    },
+    "shares_pct": {
+      "resistor": 33.85,
+      "capacitor": 35.84,
+      "integrated_circuit": 11.14,
+      "diode": 2.52,
+      "other": 8.58,
+      "connector": 4.42,
+      "inductor": 1.1,
+      "transistor": 2.55
+    },
+    "note": "R+C dominate; inductor/diode scarce \u2014 confirmed from label counts."
+  },
+  "dataset_specific_visual_patterns": {
+    "status": "suspected_risk",
+    "note": "Consolidated multi-source corpus (PCBA crops, pcb-vision, tiled boards, class-named crops). Style-dependent F1 differences are descriptive, not proof of causal style bias without controlled experiment."
+  },
+  "annotation_inconsistency": {
+    "status": "suspected_risk",
+    "note": "Mixed upstream annotators; quality gates check integrity/leakage, not box tightness or IAA."
+  },
+  "filename_board_inference": {
+    "status": "suspected_risk",
+    "note": "board_id inferred from filenames; visually similar boards with different stems could still leak."
+  }
+}

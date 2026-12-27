@@ -1,0 +1,47 @@
+{
+  "checks": [
+    {
+      "check": "accepted_predictions_unverified",
+      "status": "pass",
+      "evidence": "VisionAnalysisService sets identification_status=DETECTED (accepted) or REQUIRES_REVIEW (uncertain). Visual class alone never sets IDENTIFIED.",
+      "file": "backend/app/modules/vision/service.py"
+    },
+    {
+      "check": "uncertain_requires_review",
+      "status": "pass",
+      "evidence": "display_tier=review \u2192 identification_status=REQUIRES_REVIEW; frontend labels as uncertain.",
+      "file": "backend/app/modules/vision/service.py + frontend PcbVisionPage.tsx"
+    },
+    {
+      "check": "reject_cannot_silently_enter_bom",
+      "status": "pass",
+      "evidence": "transfer_to_phase3(only_confirmed=True) skips lines unless identification_status==IDENTIFIED and component_id set. Reject \u2192 UNIDENTIFIED.",
+      "file": "backend/app/modules/vision/integration.py"
+    },
+    {
+      "check": "human_confirmation_recorded",
+      "status": "pass",
+      "evidence": "review action=confirm writes VisionReview, sets match_source=human_reviewed, identification_status=IDENTIFIED.",
+      "file": "backend/app/modules/vision/integration.py"
+    },
+    {
+      "check": "traceable_diagnostics",
+      "status": "pass",
+      "evidence": "Detections keep confidence, bounding_box.display_tier/threshold_applied, crop_path; analysis image_meta.inference_provenance; VisionReview snapshots on actions.",
+      "file": "service.py / models ComponentDetection / VisionReview"
+    },
+    {
+      "check": "verified_materials_gate",
+      "status": "pass",
+      "evidence": "MassEstimationService._lines_from_visual skips lines unless identification_status==IDENTIFIED and component_id present.",
+      "file": "backend/app/modules/mass_estimation/service.py"
+    },
+    {
+      "check": "automatic_ocr_identify_caveat",
+      "status": "caveat",
+      "evidence": "associate_detection may set IDENTIFIED automatically when exact unique part match AND OCR conf\u22650.75 with match_source='automatic' \u2014 not human_reviewed. Still not from visual class alone; materials path accepts IDENTIFIED. Operators should treat automatic \u2260 human confirmation for high-stakes claims.",
+      "file": "backend/app/modules/vision/matching.py"
+    }
+  ],
+  "summary": "Core safeguards pass; automatic OCR exact-match IDENTIFIED is a documented caveat."
+}

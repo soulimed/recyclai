@@ -1,0 +1,1396 @@
+{
+  "schema_version": "recyclai-phase8h-inference-coverage-v1",
+  "generated_at": "2026-12-19T12:27:57.850075+00:00",
+  "policy": {
+    "no_training": true,
+    "checkpoints_unchanged": true,
+    "tuned_on": "validation_full (full-frame only); tiled marked exploratory",
+    "test_eval": "once",
+    "profile": "precision_v1",
+    "weights": "C:\\Users\\MohamedSouli\\OneDrive - Regnology Germany GmbH\\Desktop\\PDS project\\data\\vision\\weights\\pcb_improved_8d_best.pt"
+  },
+  "selection": {
+    "selected": "val_full_640_precision_v1",
+    "criterion": "max usable_coverage among full-val configs with precision>=0.6209; tie-break F1",
+    "precision_floor": 0.6208860759493671,
+    "candidates_full_val": {
+      "val_full_416_precision_v1": {
+        "usable_pct": 3.0676691729323307,
+        "precision": 0.689873417721519,
+        "f1": 0.06258972150445019,
+        "sec_per_image": 0.10921027826059246
+      },
+      "val_full_640_precision_v1": {
+        "usable_pct": 4.150375939849624,
+        "precision": 0.6460176991150443,
+        "f1": 0.0822303576457336,
+        "sec_per_image": 0.14195059891283998
+      }
+    }
+  },
+  "runs": {
+    "val_full_416_precision_v1": {
+      "metrics": {
+        "precision": 0.689873417721519,
+        "recall": 0.032781954887218044,
+        "f1": 0.06258972150445019,
+        "mAP50": 0.05292652552926526,
+        "mAP50_95": 0.027250590157676845,
+        "per_class": {
+          "other": {
+            "tp": 11,
+            "fp": 10,
+            "fn": 352
+          },
+          "integrated_circuit": {
+            "tp": 48,
+            "fp": 25,
+            "fn": 427
+          },
+          "resistor": {
+            "tp": 39,
+            "fp": 11,
+            "fn": 948
+          },
+          "capacitor": {
+            "tp": 11,
+            "fp": 0,
+            "fn": 1126
+          },
+          "connector": {
+            "tp": 0,
+            "fp": 3,
+            "fn": 137
+          },
+          "diode": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 78
+          },
+          "inductor": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 49
+          },
+          "transistor": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 99
+          }
+        },
+        "confusion_matrix": {
+          "other": {
+            "other": 11,
+            "__background__": 10
+          },
+          "integrated_circuit": {
+            "integrated_circuit": 48,
+            "__background__": 25
+          },
+          "resistor": {
+            "resistor": 39,
+            "__background__": 11
+          },
+          "capacitor": {
+            "capacitor": 11
+          },
+          "connector": {
+            "__background__": 3
+          }
+        },
+        "tp": 109,
+        "fp": 49,
+        "fn": 3216,
+        "sample_size": 3325,
+        "iou_threshold": 0.5,
+        "model_version": null,
+        "dataset_version": null,
+        "evaluation_date": "2026-12-19T12:23:52.528507+00:00",
+        "note": "Metrics computed on supplied labelled samples only \u2014 not a production accuracy claim.",
+        "fixture_kind": "labelled"
+      },
+      "coverage": {
+        "usable_pct": 3.0676691729323307,
+        "uncertain_pct": 3.4586466165413534,
+        "missed_pct": 93.47368421052632,
+        "usable": 102,
+        "uncertain": 115,
+        "missed": 3108,
+        "gt": 3325
+      },
+      "accepted": 158,
+      "uncertain": 372,
+      "raw_preds": 9211,
+      "per_class": {
+        "integrated_circuit": {
+          "gt": 475,
+          "accepted": 73,
+          "precision": 0.6575342465753424,
+          "recall": 0.10105263157894737,
+          "f1": 0.17518248175182483
+        },
+        "resistor": {
+          "gt": 987,
+          "accepted": 50,
+          "precision": 0.78,
+          "recall": 0.03951367781155015,
+          "f1": 0.07521697203471553
+        },
+        "capacitor": {
+          "gt": 1137,
+          "accepted": 11,
+          "precision": 1.0,
+          "recall": 0.009674582233948988,
+          "f1": 0.01916376306620209
+        },
+        "inductor": {
+          "gt": 49,
+          "accepted": 0,
+          "precision": null,
+          "recall": 0.0,
+          "f1": null
+        },
+        "connector": {
+          "gt": 137,
+          "accepted": 3,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": null
+        },
+        "diode": {
+          "gt": 78,
+          "accepted": 0,
+          "precision": null,
+          "recall": 0.0,
+          "f1": null
+        },
+        "transistor": {
+          "gt": 99,
+          "accepted": 0,
+          "precision": null,
+          "recall": 0.0,
+          "f1": null
+        },
+        "other": {
+          "gt": 363,
+          "accepted": 21,
+          "precision": 0.5238095238095238,
+          "recall": 0.030303030303030304,
+          "f1": 0.05729166666666668
+        }
+      },
+      "scope": "validation_full",
+      "imgsz": 416,
+      "mode": "full_frame",
+      "n_images": 92,
+      "seconds": 10.047345599974506,
+      "sec_per_image": 0.10921027826059246,
+      "tracemalloc_peak_mb": 328.57080364227295,
+      "rss_mb_before": 354.953125,
+      "rss_mb_after": 495.2734375
+    },
+    "val_full_640_precision_v1": {
+      "metrics": {
+        "precision": 0.6460176991150443,
+        "recall": 0.043909774436090225,
+        "f1": 0.0822303576457336,
+        "mAP50": 0.05348484848484848,
+        "mAP50_95": 0.03341960036740544,
+        "per_class": {
+          "other": {
+            "tp": 19,
+            "fp": 31,
+            "fn": 344
+          },
+          "integrated_circuit": {
+            "tp": 63,
+            "fp": 35,
+            "fn": 412
+          },
+          "resistor": {
+            "tp": 58,
+            "fp": 7,
+            "fn": 929
+          },
+          "connector": {
+            "tp": 0,
+            "fp": 3,
+            "fn": 137
+          },
+          "capacitor": {
+            "tp": 6,
+            "fp": 4,
+            "fn": 1131
+          },
+          "diode": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 78
+          },
+          "inductor": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 49
+          },
+          "transistor": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 99
+          }
+        },
+        "confusion_matrix": {
+          "other": {
+            "other": 19,
+            "__background__": 31
+          },
+          "integrated_circuit": {
+            "integrated_circuit": 63,
+            "__background__": 35
+          },
+          "resistor": {
+            "resistor": 58,
+            "__background__": 7
+          },
+          "connector": {
+            "__background__": 3
+          },
+          "capacitor": {
+            "capacitor": 6,
+            "__background__": 4
+          }
+        },
+        "tp": 146,
+        "fp": 80,
+        "fn": 3179,
+        "sample_size": 3325,
+        "iou_threshold": 0.5,
+        "model_version": null,
+        "dataset_version": null,
+        "evaluation_date": "2026-12-19T12:24:19.702200+00:00",
+        "note": "Metrics computed on supplied labelled samples only \u2014 not a production accuracy claim.",
+        "fixture_kind": "labelled"
+      },
+      "coverage": {
+        "usable_pct": 4.150375939849624,
+        "uncertain_pct": 5.62406015037594,
+        "missed_pct": 90.22556390977444,
+        "usable": 138,
+        "uncertain": 187,
+        "missed": 3000,
+        "gt": 3325
+      },
+      "accepted": 226,
+      "uncertain": 538,
+      "raw_preds": 12900,
+      "per_class": {
+        "integrated_circuit": {
+          "gt": 475,
+          "accepted": 98,
+          "precision": 0.6428571428571429,
+          "recall": 0.13263157894736843,
+          "f1": 0.21989528795811522
+        },
+        "resistor": {
+          "gt": 987,
+          "accepted": 65,
+          "precision": 0.8923076923076924,
+          "recall": 0.05876393110435663,
+          "f1": 0.11026615969581749
+        },
+        "capacitor": {
+          "gt": 1137,
+          "accepted": 10,
+          "precision": 0.6,
+          "recall": 0.005277044854881266,
+          "f1": 0.010462074978204011
+        },
+        "inductor": {
+          "gt": 49,
+          "accepted": 0,
+          "precision": null,
+          "recall": 0.0,
+          "f1": null
+        },
+        "connector": {
+          "gt": 137,
+          "accepted": 3,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": null
+        },
+        "diode": {
+          "gt": 78,
+          "accepted": 0,
+          "precision": null,
+          "recall": 0.0,
+          "f1": null
+        },
+        "transistor": {
+          "gt": 99,
+          "accepted": 0,
+          "precision": null,
+          "recall": 0.0,
+          "f1": null
+        },
+        "other": {
+          "gt": 363,
+          "accepted": 50,
+          "precision": 0.38,
+          "recall": 0.05234159779614325,
+          "f1": 0.09200968523002422
+        }
+      },
+      "scope": "validation_full",
+      "imgsz": 640,
+      "mode": "full_frame",
+      "n_images": 92,
+      "seconds": 13.059455099981278,
+      "sec_per_image": 0.14195059891283998,
+      "tracemalloc_peak_mb": 328.91807556152344,
+      "rss_mb_before": 495.484375,
+      "rss_mb_after": 547.328125
+    },
+    "val_tiled_416_tile640_ov20_EXPLORATORY": {
+      "metrics": {
+        "precision": 0.41975308641975306,
+        "recall": 0.04843304843304843,
+        "f1": 0.08684546615581099,
+        "mAP50": 0.04220779220779221,
+        "mAP50_95": 0.020446950378170473,
+        "per_class": {
+          "other": {
+            "tp": 5,
+            "fp": 45,
+            "fn": 137
+          },
+          "integrated_circuit": {
+            "tp": 41,
+            "fp": 46,
+            "fn": 318
+          },
+          "resistor": {
+            "tp": 18,
+            "fp": 0,
+            "fn": 288
+          },
+          "capacitor": {
+            "tp": 4,
+            "fp": 2,
+            "fn": 425
+          },
+          "connector": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 94
+          },
+          "diode": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 34
+          },
+          "inductor": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 22
+          },
+          "transistor": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 18
+          }
+        },
+        "confusion_matrix": {
+          "other": {
+            "__background__": 45,
+            "other": 5
+          },
+          "integrated_circuit": {
+            "__background__": 46,
+            "integrated_circuit": 41
+          },
+          "resistor": {
+            "resistor": 18
+          },
+          "capacitor": {
+            "capacitor": 4,
+            "__background__": 2
+          },
+          "connector": {
+            "__background__": 1
+          }
+        },
+        "tp": 68,
+        "fp": 94,
+        "fn": 1336,
+        "sample_size": 1404,
+        "iou_threshold": 0.5,
+        "model_version": null,
+        "dataset_version": null,
+        "evaluation_date": "2026-12-19T12:25:42.240758+00:00",
+        "note": "Metrics computed on supplied labelled samples only \u2014 not a production accuracy claim.",
+        "fixture_kind": "labelled"
+      },
+      "coverage": {
+        "usable_pct": 4.700854700854701,
+        "uncertain_pct": 6.339031339031339,
+        "missed_pct": 88.96011396011396,
+        "usable": 66,
+        "uncertain": 89,
+        "missed": 1249,
+        "gt": 1404
+      },
+      "accepted": 162,
+      "uncertain": 482,
+      "raw_preds": 14361,
+      "per_class": {
+        "integrated_circuit": {
+          "gt": 359,
+          "accepted": 87,
+          "precision": 0.47126436781609193,
+          "recall": 0.11420612813370473,
+          "f1": 0.18385650224215244
+        },
+        "resistor": {
+          "gt": 306,
+          "accepted": 18,
+          "precision": 1.0,
+          "recall": 0.058823529411764705,
+          "f1": 0.1111111111111111
+        },
+        "capacitor": {
+          "gt": 429,
+          "accepted": 6,
+          "precision": 0.6666666666666666,
+          "recall": 0.009324009324009324,
+          "f1": 0.01839080459770115
+        },
+        "inductor": {
+          "gt": 22,
+          "accepted": 0,
+          "precision": null,
+          "recall": 0.0,
+          "f1": null
+        },
+        "connector": {
+          "gt": 94,
+          "accepted": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": null
+        },
+        "diode": {
+          "gt": 34,
+          "accepted": 0,
+          "precision": null,
+          "recall": 0.0,
+          "f1": null
+        },
+        "transistor": {
+          "gt": 18,
+          "accepted": 0,
+          "precision": null,
+          "recall": 0.0,
+          "f1": null
+        },
+        "other": {
+          "gt": 142,
+          "accepted": 50,
+          "precision": 0.1,
+          "recall": 0.035211267605633804,
+          "f1": 0.052083333333333336
+        }
+      },
+      "scope": "validation_exploratory_subset",
+      "imgsz": 416,
+      "mode": "tiled",
+      "tile_px": 640,
+      "overlap": 0.2,
+      "n_images": 20,
+      "seconds": 32.0608844999806,
+      "sec_per_image": 1.6030442249990302,
+      "tracemalloc_peak_mb": 13.841565132141113,
+      "rss_mb_before": 547.60546875,
+      "rss_mb_after": 526.296875,
+      "tile_meta_sample": [
+        {
+          "image": "ATTIOT_Bottom.jpg",
+          "image_wh": [
+            2373,
+            1444
+          ],
+          "tile_px": 640,
+          "overlap": 0.2,
+          "n_tiles": 15,
+          "raw_preds": 2932,
+          "merged_preds": 1712,
+          "seconds": 1.384827999980189
+        },
+        {
+          "image": "ATTIOT_Top.JPG",
+          "image_wh": [
+            3730,
+            2428
+          ],
+          "tile_px": 640,
+          "overlap": 0.2,
+          "n_tiles": 40,
+          "raw_preds": 2370,
+          "merged_preds": 1256,
+          "seconds": 3.127896799996961
+        },
+        {
+          "image": "DigitalDiscovery.jpg",
+          "image_wh": [
+            1520,
+            1500
+          ],
+          "tile_px": 640,
+          "overlap": 0.2,
+          "n_tiles": 9,
+          "raw_preds": 2350,
+          "merged_preds": 1432,
+          "seconds": 0.9288951000198722
+        }
+      ],
+      "mean_tiles": 12.65
+    },
+    "val_tiled_640_tile640_ov20_EXPLORATORY": {
+      "metrics": {
+        "precision": 0.136986301369863,
+        "recall": 0.016246953696181964,
+        "f1": 0.02904865649963689,
+        "mAP50": 0.021022727272727273,
+        "mAP50_95": 0.010999063465753507,
+        "per_class": {
+          "other": {
+            "tp": 4,
+            "fp": 98,
+            "fn": 117
+          },
+          "integrated_circuit": {
+            "tp": 15,
+            "fp": 24,
+            "fn": 290
+          },
+          "resistor": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 266
+          },
+          "capacitor": {
+            "tp": 1,
+            "fp": 3,
+            "fn": 406
+          },
+          "connector": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 76
+          },
+          "diode": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 26
+          },
+          "inductor": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 19
+          },
+          "transistor": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 11
+          }
+        },
+        "confusion_matrix": {
+          "other": {
+            "__background__": 98,
+            "other": 4
+          },
+          "integrated_circuit": {
+            "__background__": 24,
+            "integrated_circuit": 15
+          },
+          "resistor": {
+            "__background__": 1
+          },
+          "capacitor": {
+            "capacitor": 1,
+            "__background__": 3
+          }
+        },
+        "tp": 20,
+        "fp": 126,
+        "fn": 1211,
+        "sample_size": 1231,
+        "iou_threshold": 0.5,
+        "model_version": null,
+        "dataset_version": null,
+        "evaluation_date": "2026-12-19T12:27:03.654435+00:00",
+        "note": "Metrics computed on supplied labelled samples only \u2014 not a production accuracy claim.",
+        "fixture_kind": "labelled"
+      },
+      "coverage": {
+        "usable_pct": 1.5434606011372867,
+        "uncertain_pct": 6.742485783915516,
+        "missed_pct": 91.7140536149472,
+        "usable": 19,
+        "uncertain": 83,
+        "missed": 1129,
+        "gt": 1231
+      },
+      "accepted": 146,
+      "uncertain": 537,
+      "raw_preds": 13914,
+      "per_class": {
+        "integrated_circuit": {
+          "gt": 305,
+          "accepted": 39,
+          "precision": 0.38461538461538464,
+          "recall": 0.04918032786885246,
+          "f1": 0.08720930232558138
+        },
+        "resistor": {
+          "gt": 266,
+          "accepted": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": null
+        },
+        "capacitor": {
+          "gt": 407,
+          "accepted": 4,
+          "precision": 0.25,
+          "recall": 0.002457002457002457,
+          "f1": 0.0048661800486618
+        },
+        "inductor": {
+          "gt": 19,
+          "accepted": 0,
+          "precision": null,
+          "recall": 0.0,
+          "f1": null
+        },
+        "connector": {
+          "gt": 76,
+          "accepted": 0,
+          "precision": null,
+          "recall": 0.0,
+          "f1": null
+        },
+        "diode": {
+          "gt": 26,
+          "accepted": 0,
+          "precision": null,
+          "recall": 0.0,
+          "f1": null
+        },
+        "transistor": {
+          "gt": 11,
+          "accepted": 0,
+          "precision": null,
+          "recall": 0.0,
+          "f1": null
+        },
+        "other": {
+          "gt": 121,
+          "accepted": 102,
+          "precision": 0.0392156862745098,
+          "recall": 0.03305785123966942,
+          "f1": 0.03587443946188341
+        }
+      },
+      "scope": "validation_exploratory_subset",
+      "imgsz": 640,
+      "mode": "tiled",
+      "tile_px": 640,
+      "overlap": 0.2,
+      "n_images": 10,
+      "seconds": 37.03683220001403,
+      "sec_per_image": 3.703683220001403,
+      "tracemalloc_peak_mb": 15.533893585205078,
+      "rss_mb_before": 526.48046875,
+      "rss_mb_after": 536.09765625,
+      "tile_meta_sample": [
+        {
+          "image": "ATTIOT_Bottom.jpg",
+          "image_wh": [
+            2373,
+            1444
+          ],
+          "tile_px": 640,
+          "overlap": 0.2,
+          "n_tiles": 15,
+          "raw_preds": 3123,
+          "merged_preds": 1648,
+          "seconds": 1.9204908999963664
+        },
+        {
+          "image": "ATTIOT_Top.JPG",
+          "image_wh": [
+            3730,
+            2428
+          ],
+          "tile_px": 640,
+          "overlap": 0.2,
+          "n_tiles": 40,
+          "raw_preds": 3365,
+          "merged_preds": 1564,
+          "seconds": 4.347386699984781
+        },
+        {
+          "image": "DigitalDiscovery.jpg",
+          "image_wh": [
+            1520,
+            1500
+          ],
+          "tile_px": 640,
+          "overlap": 0.2,
+          "n_tiles": 9,
+          "raw_preds": 2579,
+          "merged_preds": 1280,
+          "seconds": 1.1636476999847218
+        }
+      ],
+      "mean_tiles": 20.9
+    },
+    "val_full_416_on_exploratory_subset": {
+      "metrics": {
+        "precision": 0.5384615384615384,
+        "recall": 0.014957264957264958,
+        "f1": 0.02910602910602911,
+        "mAP50": 0.025,
+        "mAP50_95": 0.011232782369146006,
+        "per_class": {
+          "integrated_circuit": {
+            "tp": 17,
+            "fp": 13,
+            "fn": 342
+          },
+          "other": {
+            "tp": 1,
+            "fp": 4,
+            "fn": 141
+          },
+          "resistor": {
+            "tp": 3,
+            "fp": 1,
+            "fn": 303
+          },
+          "connector": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 94
+          },
+          "capacitor": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 429
+          },
+          "diode": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 34
+          },
+          "inductor": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 22
+          },
+          "transistor": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 18
+          }
+        },
+        "confusion_matrix": {
+          "integrated_circuit": {
+            "integrated_circuit": 17,
+            "__background__": 13
+          },
+          "other": {
+            "__background__": 4,
+            "other": 1
+          },
+          "resistor": {
+            "resistor": 3,
+            "__background__": 1
+          }
+        },
+        "tp": 21,
+        "fp": 18,
+        "fn": 1383,
+        "sample_size": 1404,
+        "iou_threshold": 0.5,
+        "model_version": null,
+        "dataset_version": null,
+        "evaluation_date": "2026-12-19T12:27:06.950171+00:00",
+        "note": "Metrics computed on supplied labelled samples only \u2014 not a production accuracy claim.",
+        "fixture_kind": "labelled"
+      },
+      "coverage": {
+        "usable_pct": 1.4957264957264957,
+        "uncertain_pct": 2.0655270655270654,
+        "missed_pct": 96.43874643874643,
+        "usable": 21,
+        "uncertain": 29,
+        "missed": 1354,
+        "gt": 1404
+      },
+      "accepted": 39,
+      "uncertain": 103,
+      "raw_preds": 2984,
+      "per_class": {
+        "integrated_circuit": {
+          "gt": 359,
+          "accepted": 30,
+          "precision": 0.5666666666666667,
+          "recall": 0.04735376044568245,
+          "f1": 0.08740359897172237
+        },
+        "resistor": {
+          "gt": 306,
+          "accepted": 4,
+          "precision": 0.75,
+          "recall": 0.00980392156862745,
+          "f1": 0.01935483870967742
+        },
+        "capacitor": {
+          "gt": 429,
+          "accepted": 0,
+          "precision": null,
+          "recall": 0.0,
+          "f1": null
+        },
+        "inductor": {
+          "gt": 22,
+          "accepted": 0,
+          "precision": null,
+          "recall": 0.0,
+          "f1": null
+        },
+        "connector": {
+          "gt": 94,
+          "accepted": 0,
+          "precision": null,
+          "recall": 0.0,
+          "f1": null
+        },
+        "diode": {
+          "gt": 34,
+          "accepted": 0,
+          "precision": null,
+          "recall": 0.0,
+          "f1": null
+        },
+        "transistor": {
+          "gt": 18,
+          "accepted": 0,
+          "precision": null,
+          "recall": 0.0,
+          "f1": null
+        },
+        "other": {
+          "gt": 142,
+          "accepted": 5,
+          "precision": 0.2,
+          "recall": 0.007042253521126761,
+          "f1": 0.01360544217687075
+        }
+      },
+      "scope": "validation_exploratory_subset",
+      "imgsz": 416,
+      "mode": "full_frame",
+      "n_images": 20,
+      "seconds": 1.9861725000082515,
+      "sec_per_image": 0.09930862500041257,
+      "tracemalloc_peak_mb": 59.14055347442627,
+      "rss_mb_before": 536.23828125,
+      "rss_mb_after": 536.734375
+    },
+    "val_full_640_on_exploratory_subset": {
+      "metrics": {
+        "precision": 0.5384615384615384,
+        "recall": 0.029914529914529916,
+        "f1": 0.05668016194331984,
+        "mAP50": 0.03409090909090909,
+        "mAP50_95": 0.01965909090909091,
+        "per_class": {
+          "other": {
+            "tp": 4,
+            "fp": 9,
+            "fn": 138
+          },
+          "integrated_circuit": {
+            "tp": 30,
+            "fp": 26,
+            "fn": 329
+          },
+          "resistor": {
+            "tp": 8,
+            "fp": 0,
+            "fn": 298
+          },
+          "capacitor": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 429
+          },
+          "connector": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 94
+          },
+          "diode": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 34
+          },
+          "inductor": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 22
+          },
+          "transistor": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 18
+          }
+        },
+        "confusion_matrix": {
+          "other": {
+            "other": 4,
+            "__background__": 9
+          },
+          "integrated_circuit": {
+            "integrated_circuit": 30,
+            "__background__": 26
+          },
+          "resistor": {
+            "resistor": 8
+          },
+          "capacitor": {
+            "__background__": 1
+          }
+        },
+        "tp": 42,
+        "fp": 36,
+        "fn": 1362,
+        "sample_size": 1404,
+        "iou_threshold": 0.5,
+        "model_version": null,
+        "dataset_version": null,
+        "evaluation_date": "2026-12-19T12:27:11.939784+00:00",
+        "note": "Metrics computed on supplied labelled samples only \u2014 not a production accuracy claim.",
+        "fixture_kind": "labelled"
+      },
+      "coverage": {
+        "usable_pct": 2.9914529914529915,
+        "uncertain_pct": 3.561253561253561,
+        "missed_pct": 93.44729344729345,
+        "usable": 42,
+        "uncertain": 50,
+        "missed": 1312,
+        "gt": 1404
+      },
+      "accepted": 78,
+      "uncertain": 182,
+      "raw_preds": 3946,
+      "per_class": {
+        "integrated_circuit": {
+          "gt": 359,
+          "accepted": 56,
+          "precision": 0.5357142857142857,
+          "recall": 0.08356545961002786,
+          "f1": 0.14457831325301207
+        },
+        "resistor": {
+          "gt": 306,
+          "accepted": 8,
+          "precision": 1.0,
+          "recall": 0.026143790849673203,
+          "f1": 0.05095541401273886
+        },
+        "capacitor": {
+          "gt": 429,
+          "accepted": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": null
+        },
+        "inductor": {
+          "gt": 22,
+          "accepted": 0,
+          "precision": null,
+          "recall": 0.0,
+          "f1": null
+        },
+        "connector": {
+          "gt": 94,
+          "accepted": 0,
+          "precision": null,
+          "recall": 0.0,
+          "f1": null
+        },
+        "diode": {
+          "gt": 34,
+          "accepted": 0,
+          "precision": null,
+          "recall": 0.0,
+          "f1": null
+        },
+        "transistor": {
+          "gt": 18,
+          "accepted": 0,
+          "precision": null,
+          "recall": 0.0,
+          "f1": null
+        },
+        "other": {
+          "gt": 142,
+          "accepted": 13,
+          "precision": 0.3076923076923077,
+          "recall": 0.028169014084507043,
+          "f1": 0.05161290322580645
+        }
+      },
+      "scope": "validation_exploratory_subset",
+      "imgsz": 640,
+      "mode": "full_frame",
+      "n_images": 20,
+      "seconds": 2.759280900005251,
+      "sec_per_image": 0.13796404500026255,
+      "tracemalloc_peak_mb": 59.23920726776123,
+      "rss_mb_before": 536.734375,
+      "rss_mb_after": 538.69921875
+    },
+    "test_full_416_precision_v1": {
+      "metrics": {
+        "precision": 0.6571428571428571,
+        "recall": 0.03619197482297404,
+        "f1": 0.0686055182699478,
+        "mAP50": 0.061049323017408126,
+        "mAP50_95": 0.03364100234864435,
+        "per_class": {
+          "other": {
+            "tp": 10,
+            "fp": 3,
+            "fn": 256
+          },
+          "integrated_circuit": {
+            "tp": 64,
+            "fp": 30,
+            "fn": 340
+          },
+          "resistor": {
+            "tp": 14,
+            "fp": 9,
+            "fn": 734
+          },
+          "connector": {
+            "tp": 1,
+            "fp": 3,
+            "fn": 197
+          },
+          "capacitor": {
+            "tp": 3,
+            "fp": 3,
+            "fn": 729
+          },
+          "transistor": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 76
+          },
+          "inductor": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 51
+          },
+          "diode": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 67
+          }
+        },
+        "confusion_matrix": {
+          "other": {
+            "other": 10,
+            "__background__": 3
+          },
+          "integrated_circuit": {
+            "integrated_circuit": 64,
+            "__background__": 30
+          },
+          "resistor": {
+            "resistor": 14,
+            "__background__": 9
+          },
+          "connector": {
+            "__background__": 3,
+            "connector": 1
+          },
+          "capacitor": {
+            "capacitor": 3,
+            "__background__": 3
+          }
+        },
+        "tp": 92,
+        "fp": 48,
+        "fn": 2450,
+        "sample_size": 2542,
+        "iou_threshold": 0.5,
+        "model_version": null,
+        "dataset_version": null,
+        "evaluation_date": "2026-12-19T12:27:30.488390+00:00",
+        "note": "Metrics computed on supplied labelled samples only \u2014 not a production accuracy claim.",
+        "fixture_kind": "labelled"
+      },
+      "coverage": {
+        "usable_pct": 3.225806451612903,
+        "uncertain_pct": 3.3438237608182533,
+        "missed_pct": 93.43036978756885,
+        "usable": 82,
+        "uncertain": 85,
+        "missed": 2375,
+        "gt": 2542
+      },
+      "accepted": 140,
+      "uncertain": 335,
+      "raw_preds": 8405,
+      "per_class": {
+        "integrated_circuit": {
+          "gt": 404,
+          "accepted": 94,
+          "precision": 0.6808510638297872,
+          "recall": 0.15841584158415842,
+          "f1": 0.2570281124497992
+        },
+        "resistor": {
+          "gt": 748,
+          "accepted": 23,
+          "precision": 0.6086956521739131,
+          "recall": 0.01871657754010695,
+          "f1": 0.03631647211413749
+        },
+        "capacitor": {
+          "gt": 732,
+          "accepted": 6,
+          "precision": 0.5,
+          "recall": 0.004098360655737705,
+          "f1": 0.008130081300813009
+        },
+        "inductor": {
+          "gt": 51,
+          "accepted": 0,
+          "precision": null,
+          "recall": 0.0,
+          "f1": null
+        },
+        "connector": {
+          "gt": 198,
+          "accepted": 4,
+          "precision": 0.25,
+          "recall": 0.005050505050505051,
+          "f1": 0.009900990099009903
+        },
+        "diode": {
+          "gt": 67,
+          "accepted": 0,
+          "precision": null,
+          "recall": 0.0,
+          "f1": null
+        },
+        "transistor": {
+          "gt": 76,
+          "accepted": 0,
+          "precision": null,
+          "recall": 0.0,
+          "f1": null
+        },
+        "other": {
+          "gt": 266,
+          "accepted": 13,
+          "precision": 0.7692307692307693,
+          "recall": 0.03759398496240601,
+          "f1": 0.07168458781362007
+        }
+      },
+      "scope": "test_once",
+      "imgsz": 416,
+      "mode": "full_frame",
+      "n_images": 91,
+      "seconds": 10.167679300007876,
+      "sec_per_image": 0.11173273956052611,
+      "tracemalloc_peak_mb": 336.42786502838135,
+      "rss_mb_before": 538.7109375,
+      "rss_mb_after": 522.890625
+    },
+    "test_full_640_precision_v1_SELECTED": {
+      "metrics": {
+        "precision": 0.6180257510729614,
+        "recall": 0.05664830841856806,
+        "f1": 0.10378378378378379,
+        "mAP50": 0.06880706099456099,
+        "mAP50_95": 0.03300393611612874,
+        "per_class": {
+          "other": {
+            "tp": 16,
+            "fp": 13,
+            "fn": 250
+          },
+          "integrated_circuit": {
+            "tp": 83,
+            "fp": 41,
+            "fn": 321
+          },
+          "connector": {
+            "tp": 1,
+            "fp": 4,
+            "fn": 197
+          },
+          "resistor": {
+            "tp": 37,
+            "fp": 17,
+            "fn": 711
+          },
+          "capacitor": {
+            "tp": 7,
+            "fp": 13,
+            "fn": 725
+          },
+          "diode": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 67
+          },
+          "transistor": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 76
+          },
+          "inductor": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 51
+          }
+        },
+        "confusion_matrix": {
+          "other": {
+            "other": 16,
+            "__background__": 13
+          },
+          "integrated_circuit": {
+            "integrated_circuit": 83,
+            "__background__": 41
+          },
+          "connector": {
+            "__background__": 4,
+            "connector": 1
+          },
+          "resistor": {
+            "resistor": 37,
+            "__background__": 17
+          },
+          "capacitor": {
+            "capacitor": 7,
+            "__background__": 13
+          },
+          "diode": {
+            "__background__": 1
+          }
+        },
+        "tp": 144,
+        "fp": 89,
+        "fn": 2398,
+        "sample_size": 2542,
+        "iou_threshold": 0.5,
+        "model_version": null,
+        "dataset_version": null,
+        "evaluation_date": "2026-12-19T12:27:57.013054+00:00",
+        "note": "Metrics computed on supplied labelled samples only \u2014 not a production accuracy claim.",
+        "fixture_kind": "labelled"
+      },
+      "coverage": {
+        "usable_pct": 5.2321007081038555,
+        "uncertain_pct": 5.940204563335956,
+        "missed_pct": 88.82769472856019,
+        "usable": 133,
+        "uncertain": 151,
+        "missed": 2258,
+        "gt": 2542
+      },
+      "accepted": 233,
+      "uncertain": 543,
+      "raw_preds": 11782,
+      "per_class": {
+        "integrated_circuit": {
+          "gt": 404,
+          "accepted": 124,
+          "precision": 0.6693548387096774,
+          "recall": 0.20544554455445543,
+          "f1": 0.3143939393939394
+        },
+        "resistor": {
+          "gt": 748,
+          "accepted": 54,
+          "precision": 0.6851851851851852,
+          "recall": 0.04946524064171123,
+          "f1": 0.09226932668329178
+        },
+        "capacitor": {
+          "gt": 732,
+          "accepted": 20,
+          "precision": 0.35,
+          "recall": 0.009562841530054645,
+          "f1": 0.018617021276595744
+        },
+        "inductor": {
+          "gt": 51,
+          "accepted": 0,
+          "precision": null,
+          "recall": 0.0,
+          "f1": null
+        },
+        "connector": {
+          "gt": 198,
+          "accepted": 5,
+          "precision": 0.2,
+          "recall": 0.005050505050505051,
+          "f1": 0.009852216748768475
+        },
+        "diode": {
+          "gt": 67,
+          "accepted": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": null
+        },
+        "transistor": {
+          "gt": 76,
+          "accepted": 0,
+          "precision": null,
+          "recall": 0.0,
+          "f1": null
+        },
+        "other": {
+          "gt": 266,
+          "accepted": 29,
+          "precision": 0.5517241379310345,
+          "recall": 0.06015037593984962,
+          "f1": 0.10847457627118644
+        }
+      },
+      "scope": "test_once",
+      "imgsz": 640,
+      "mode": "full_frame",
+      "n_images": 91,
+      "seconds": 12.527316000021528,
+      "sec_per_image": 0.13766281318704976,
+      "tracemalloc_peak_mb": 337.6690626144409,
+      "rss_mb_before": 522.91796875,
+      "rss_mb_after": 541.5390625
+    }
+  }
+}
