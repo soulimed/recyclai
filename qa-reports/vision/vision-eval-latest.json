@@ -1,0 +1,165 @@
+{
+  "schema_version": "recyclai-vision-eval-v1",
+  "phase": "7c",
+  "generated_at": "2026-12-18T19:52:18.525840+00:00",
+  "dataset": {
+    "dataset_version": "vision-dataset-v0",
+    "valid": true,
+    "paired_samples": 0,
+    "orphan_images": 0,
+    "orphan_labels": 0,
+    "class_distribution": {},
+    "duplicate_image_groups": [],
+    "issues": [],
+    "warning": "Avoid putting multiple photos of the same physical board into both train and test.",
+    "dataset_yaml": {
+      "path": ".",
+      "train": "train/images",
+      "val": "val/images",
+      "test": "test/images",
+      "names": {
+        "0": "integrated_circuit",
+        "1": "resistor",
+        "2": "capacitor",
+        "3": "inductor",
+        "4": "connector",
+        "5": "diode",
+        "6": "transistor",
+        "7": "other"
+      },
+      "nc": 8,
+      "version": "vision-dataset-v0",
+      "note": "Do not commit large datasets without approval. Check image licensing."
+    },
+    "splits": {
+      "train": {
+        "images": 0,
+        "labels": 0
+      },
+      "val": {
+        "images": 0,
+        "labels": 0
+      },
+      "test": {
+        "images": 0,
+        "labels": 0
+      }
+    },
+    "board_split_validation": {
+      "checked": false,
+      "leakage": [],
+      "note": "No board metadata (boards.json) \u2014 board-aware leakage not verified."
+    },
+    "near_duplicate_groups": [],
+    "labelled_sample_count": 0,
+    "accuracy_claim_allowed": false
+  },
+  "detection": {
+    "precision": 0.75,
+    "recall": 1.0,
+    "f1": 0.8571428571428571,
+    "mAP50": 1.0,
+    "mAP50_95": 0.7333333333333333,
+    "per_class": {
+      "resistor": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0
+      },
+      "capacitor": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0
+      },
+      "integrated_circuit": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0
+      },
+      "diode": {
+        "tp": 0,
+        "fp": 1,
+        "fn": 0
+      }
+    },
+    "confusion_matrix": {
+      "resistor": {
+        "resistor": 1
+      },
+      "capacitor": {
+        "capacitor": 1
+      },
+      "integrated_circuit": {
+        "integrated_circuit": 1
+      },
+      "diode": {
+        "__background__": 1
+      }
+    },
+    "tp": 3,
+    "fp": 1,
+    "fn": 0,
+    "sample_size": 3,
+    "iou_threshold": 0.5,
+    "model_version": "synthetic-fixture-evaluator",
+    "dataset_version": "vision-dataset-v0",
+    "evaluation_date": "2026-12-18T19:52:18.525617+00:00",
+    "note": "Metrics computed on supplied labelled samples only \u2014 not a production accuracy claim.",
+    "fixture_kind": "labelled_synthetic",
+    "weights_available": false,
+    "demo_mode_separate": true,
+    "unavailable": "Real YOLO weights not configured \u2014 synthetic labelled fixture metrics only; not a claim of PCB model accuracy."
+  },
+  "ocr": {
+    "character_error_rate": 0.05555555555555555,
+    "word_error_rate": 0.3333333333333333,
+    "exact_marking_match_rate": 0.6666666666666666,
+    "sample_size": 3,
+    "model_version": null,
+    "dataset_version": "vision-dataset-v0",
+    "evaluation_date": "2026-12-18T19:52:18.525719+00:00",
+    "fixture_kind": "labelled",
+    "note": "OCR metrics on labelled pairs only."
+  },
+  "component_matching": {
+    "top1_accuracy": 0.6666666666666666,
+    "correct": 2,
+    "sample_size": 3,
+    "fixture_kind": "labelled_synthetic",
+    "note": "Matching accuracy on labelled pairs only; separate from detection/OCR.",
+    "evaluation_date": "2026-12-18T19:52:18.525751+00:00"
+  },
+  "calibration": {
+    "bins": [
+      {
+        "range": [
+          0.4,
+          0.6
+        ],
+        "count": 1,
+        "mean_confidence": 0.55,
+        "empirical_accuracy": 0.0,
+        "gap": 0.55
+      },
+      {
+        "range": [
+          0.8,
+          1.0
+        ],
+        "count": 3,
+        "mean_confidence": 0.8700000000000001,
+        "empirical_accuracy": 1.0,
+        "gap": 0.1299999999999999
+      }
+    ],
+    "false_positives": 1,
+    "predictions": 4,
+    "note": "Calibration on labelled fixture only."
+  },
+  "limitations": [
+    "Synthetic fixtures are labelled explicitly \u2014 not real PCB photographs.",
+    "Without VISION_YOLO_WEIGHTS, real inference accuracy is not evaluated.",
+    "Detection, OCR, identification, and material verification remain separate stages.",
+    "mAP/F1 on fixtures do not certify field performance."
+  ]
+}
