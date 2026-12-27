@@ -1,0 +1,37 @@
+{
+  "schema_version": "recyclai-browser-e2e-v1",
+  "phase": "7d",
+  "generated_at": "2026-12-18T19:56:21.559490+00:00",
+  "overall_status": "blocked",
+  "checks": {
+    "playwright_in_package_json": false
+  },
+  "blocked": [
+    "@playwright/test not listed in frontend package.json \u2014 install with npm i -D @playwright/test",
+    "RECYCLAI_E2E!=1 \u2014 live browser suite not executed (by design for default QA)."
+  ],
+  "journeys_specified": [
+    "login page render",
+    "protected route redirect",
+    "API health (request fixture)"
+  ],
+  "journeys_not_executed_when_blocked": [
+    "bootstrap admin",
+    "logout",
+    "role restrictions",
+    "document ingestion",
+    "component lookup",
+    "BOM analysis",
+    "PCB upload",
+    "material estimation",
+    "report download",
+    "assistant conversation",
+    "cross-user isolation"
+  ],
+  "how_to_run": [
+    "cd frontend && npm i -D @playwright/test && npx playwright install chromium",
+    "Start API (uvicorn) and frontend (npm run dev or preview)",
+    "set RECYCLAI_E2E=1 && set RECYCLAI_WEB_URL=http://127.0.0.1:5173",
+    "python scripts/phase7d_browser_e2e.py"
+  ]
+}
