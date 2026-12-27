@@ -1,0 +1,15 @@
+{
+  "name": "precision_v1",
+  "description": "Val-selected precision profile (Phase 8F)",
+  "model_conf_floor": 0.01,
+  "global_confidence": 0.4,
+  "class_confidence": {},
+  "nms_iou": 0.4,
+  "duplicate_iou": 0.8,
+  "preserve_uncertain_for_review": true,
+  "review_conf_floor": 0.15,
+  "min_box_area_norm": 0.0,
+  "selected_on": "validation",
+  "selection_criterion": "max precision s.t. recall>=0.0274 (50% of baseline@0.25 recall=0.0547); tie-break F1",
+  "provenance": {}
+}
