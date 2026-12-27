@@ -1,0 +1,1872 @@
+{
+  "schema_version": "recyclai-phase8e-investigation-v1",
+  "generated_at": "2026-12-19T11:26:01.530323+00:00",
+  "weights": "C:\\Users\\MohamedSouli\\OneDrive - Regnology Germany GmbH\\Desktop\\PDS project\\data\\vision\\weights\\pcb_improved_8d_best.pt",
+  "policy": {
+    "no_training": true,
+    "checkpoints_preserved": [
+      "pcb_baseline_8c_best.pt",
+      "pcb_improved_8d_best.pt",
+      "active.pt"
+    ],
+    "phase8c_8d_reports_untouched": true,
+    "yolo_offline": true,
+    "imgsz": 416,
+    "iou": 0.5,
+    "confidence_operating_point": 0.25,
+    "confidence_analysis_floor": 0.001
+  },
+  "test_images": 91,
+  "gt_boxes": 2542,
+  "pred_boxes_conf_ge_0.25": 406,
+  "pred_boxes_conf_ge_0.001": 21365,
+  "overall_box_metrics_conf025_iou50": {
+    "precision": 0.43596059113300495,
+    "recall": 0.06963021243115657,
+    "f1": 0.12008141112618724,
+    "mAP50": 0.09463997899326755,
+    "mAP50_95": 0.048178841769474456,
+    "per_class": {
+      "other": {
+        "tp": 32,
+        "fp": 71,
+        "fn": 234
+      },
+      "integrated_circuit": {
+        "tp": 98,
+        "fp": 101,
+        "fn": 306
+      },
+      "resistor": {
+        "tp": 35,
+        "fp": 35,
+        "fn": 713
+      },
+      "connector": {
+        "tp": 1,
+        "fp": 6,
+        "fn": 197
+      },
+      "capacitor": {
+        "tp": 7,
+        "fp": 12,
+        "fn": 725
+      },
+      "transistor": {
+        "tp": 3,
+        "fp": 3,
+        "fn": 73
+      },
+      "diode": {
+        "tp": 1,
+        "fp": 1,
+        "fn": 66
+      },
+      "inductor": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 51
+      }
+    },
+    "confusion_matrix": {
+      "other": {
+        "other": 32,
+        "__background__": 71
+      },
+      "integrated_circuit": {
+        "integrated_circuit": 98,
+        "__background__": 101
+      },
+      "resistor": {
+        "resistor": 35,
+        "__background__": 35
+      },
+      "connector": {
+        "__background__": 6,
+        "connector": 1
+      },
+      "capacitor": {
+        "capacitor": 7,
+        "__background__": 12
+      },
+      "transistor": {
+        "__background__": 3,
+        "transistor": 3
+      },
+      "diode": {
+        "diode": 1,
+        "__background__": 1
+      }
+    },
+    "tp": 177,
+    "fp": 229,
+    "fn": 2365,
+    "sample_size": 2542,
+    "iou_threshold": 0.5,
+    "model_version": null,
+    "dataset_version": null,
+    "evaluation_date": "2026-12-19T11:26:01.530296+00:00",
+    "note": "Metrics computed on supplied labelled samples only \u2014 not a production accuracy claim.",
+    "fixture_kind": "labelled"
+  },
+  "cross_class_match_conf025": {
+    "tp": 168,
+    "fp_background": 126,
+    "wrong_class": 112,
+    "fn": 2262,
+    "confusion_pred_to_gt": {
+      "other": {
+        "inductor": 12,
+        "other": 29,
+        "transistor": 4,
+        "diode": 2,
+        "integrated_circuit": 3,
+        "__background__": 41,
+        "connector": 7,
+        "capacitor": 4,
+        "resistor": 1
+      },
+      "integrated_circuit": {
+        "integrated_circuit": 94,
+        "other": 28,
+        "__background__": 49,
+        "diode": 2,
+        "inductor": 6,
+        "connector": 4,
+        "transistor": 9,
+        "resistor": 3,
+        "capacitor": 4
+      },
+      "resistor": {
+        "resistor": 35,
+        "integrated_circuit": 1,
+        "__background__": 26,
+        "capacitor": 5,
+        "inductor": 1,
+        "other": 1,
+        "connector": 1
+      },
+      "connector": {
+        "other": 1,
+        "connector": 1,
+        "__background__": 4,
+        "capacitor": 1
+      },
+      "capacitor": {
+        "capacitor": 7,
+        "diode": 3,
+        "other": 3,
+        "__background__": 4,
+        "integrated_circuit": 1,
+        "connector": 1
+      },
+      "transistor": {
+        "other": 1,
+        "integrated_circuit": 1,
+        "transistor": 2,
+        "connector": 1,
+        "diode": 1
+      },
+      "diode": {
+        "__background__": 2
+      }
+    }
+  },
+  "cross_class_match_conf001": {
+    "tp": 491,
+    "fp_background": 20155,
+    "wrong_class": 719,
+    "fn": 1332
+  },
+  "per_class_conf025": {
+    "integrated_circuit": {
+      "precision": 0.49246231155778897,
+      "recall": 0.24257425742574257,
+      "f1": 0.3250414593698176,
+      "tp": 98,
+      "fp": 101,
+      "fn": 306,
+      "ap50": 0.23171876242742384,
+      "wrong_class_as_pred": 56
+    },
+    "resistor": {
+      "precision": 0.5,
+      "recall": 0.04679144385026738,
+      "f1": 0.08557457212713937,
+      "tp": 35,
+      "fp": 35,
+      "fn": 713,
+      "ap50": 0.09090909090909091,
+      "wrong_class_as_pred": 9
+    },
+    "capacitor": {
+      "precision": 0.3684210526315789,
+      "recall": 0.009562841530054645,
+      "f1": 0.018641810918774968,
+      "tp": 7,
+      "fp": 12,
+      "fn": 725,
+      "ap50": 0.09090909090909091,
+      "wrong_class_as_pred": 8
+    },
+    "inductor": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 51,
+      "ap50": 0.0,
+      "wrong_class_as_pred": 0
+    },
+    "connector": {
+      "precision": 0.14285714285714285,
+      "recall": 0.005050505050505051,
+      "f1": 0.00975609756097561,
+      "tp": 1,
+      "fp": 6,
+      "fn": 197,
+      "ap50": 0.045454545454545456,
+      "wrong_class_as_pred": 2
+    },
+    "diode": {
+      "precision": 0.5,
+      "recall": 0.014925373134328358,
+      "f1": 0.02898550724637681,
+      "tp": 1,
+      "fp": 1,
+      "fn": 66,
+      "ap50": 0.09090909090909091,
+      "wrong_class_as_pred": 0
+    },
+    "transistor": {
+      "precision": 0.5,
+      "recall": 0.039473684210526314,
+      "f1": 0.07317073170731707,
+      "tp": 3,
+      "fp": 3,
+      "fn": 73,
+      "ap50": 0.06818181818181818,
+      "wrong_class_as_pred": 4
+    },
+    "other": {
+      "precision": 0.3106796116504854,
+      "recall": 0.12030075187969924,
+      "f1": 0.17344173441734417,
+      "tp": 32,
+      "fp": 71,
+      "fn": 234,
+      "ap50": 0.13903743315508021,
+      "wrong_class_as_pred": 33
+    }
+  },
+  "ultralytics_test_imgsz416": {
+    "map50": 0.0772450882480309,
+    "map50_95": 0.03487057980108803,
+    "precision": 0.14135981010506038,
+    "recall": 0.13954755010333014,
+    "per_class_ap50": {
+      "integrated_circuit": 0.2369991701808941,
+      "resistor": 0.06801574184319617,
+      "capacitor": 0.04608926794147195,
+      "inductor": 0.10749740056451744,
+      "connector": 0.01536848416194148,
+      "diode": 0.01593138770423623,
+      "transistor": 0.038431543006542015,
+      "other": 0.08962771058144785
+    },
+    "per_class_ap50_95": {
+      "integrated_circuit": 0.10213791057157995,
+      "resistor": 0.021717721250135293,
+      "capacitor": 0.01648655585471335,
+      "inductor": 0.06369320449124424,
+      "connector": 0.005327674446120773,
+      "diode": 0.0059176714147666665,
+      "transistor": 0.017343220276232953,
+      "other": 0.046340680103911
+    }
+  },
+  "weak_class_deep_dive": {
+    "resistor": {
+      "precision": 0.5,
+      "recall": 0.04679144385026738,
+      "f1": 0.08557457212713937,
+      "tp": 35,
+      "fp": 35,
+      "fn": 713,
+      "ap50": 0.09090909090909091,
+      "wrong_class_as_pred": 9,
+      "gt_count_test": 748,
+      "gt_area_median": 0.00022573412435123217,
+      "gt_area_mean": 0.0013898922843558173
+    },
+    "capacitor": {
+      "precision": 0.3684210526315789,
+      "recall": 0.009562841530054645,
+      "f1": 0.018641810918774968,
+      "tp": 7,
+      "fp": 12,
+      "fn": 725,
+      "ap50": 0.09090909090909091,
+      "wrong_class_as_pred": 8,
+      "gt_count_test": 732,
+      "gt_area_median": 0.00025721435841156515,
+      "gt_area_mean": 0.0038181058695305674
+    },
+    "inductor": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 51,
+      "ap50": 0.0,
+      "wrong_class_as_pred": 0,
+      "gt_count_test": 51,
+      "gt_area_median": 0.0028909657320872273,
+      "gt_area_mean": 0.14158563059255766
+    },
+    "other": {
+      "precision": 0.3106796116504854,
+      "recall": 0.12030075187969924,
+      "f1": 0.17344173441734417,
+      "tp": 32,
+      "fp": 71,
+      "fn": 234,
+      "ap50": 0.13903743315508021,
+      "wrong_class_as_pred": 33,
+      "gt_count_test": 266,
+      "gt_area_median": 0.006054761941005347,
+      "gt_area_mean": 0.05231524731943803
+    },
+    "integrated_circuit": {
+      "precision": 0.49246231155778897,
+      "recall": 0.24257425742574257,
+      "f1": 0.3250414593698176,
+      "tp": 98,
+      "fp": 101,
+      "fn": 306,
+      "ap50": 0.23171876242742384,
+      "wrong_class_as_pred": 56,
+      "gt_count_test": 404,
+      "gt_area_median": 0.0017719907407407406,
+      "gt_area_mean": 0.008589306846830146
+    }
+  },
+  "dataset_imbalance_and_boxes": {
+    "boxes_total": 29629,
+    "per_class_boxes": {
+      "resistor": 10030,
+      "capacitor": 10620,
+      "integrated_circuit": 3300,
+      "diode": 746,
+      "other": 2543,
+      "connector": 1309,
+      "inductor": 325,
+      "transistor": 756
+    },
+    "per_split_boxes": {
+      "train": {
+        "resistor": 8295,
+        "capacitor": 8751,
+        "integrated_circuit": 2421,
+        "diode": 601,
+        "other": 1914,
+        "connector": 974,
+        "inductor": 225,
+        "transistor": 581
+      },
+      "val": {
+        "other": 363,
+        "connector": 137,
+        "capacitor": 1137,
+        "resistor": 987,
+        "integrated_circuit": 475,
+        "diode": 78,
+        "inductor": 49,
+        "transistor": 99
+      },
+      "test": {
+        "other": 266,
+        "connector": 198,
+        "integrated_circuit": 404,
+        "transistor": 76,
+        "capacitor": 732,
+        "resistor": 748,
+        "inductor": 51,
+        "diode": 67
+      }
+    },
+    "area_norm_by_class": {
+      "resistor": {
+        "n": 10030,
+        "mean": 0.0010447449911595785,
+        "median": 0.00031502985217701584,
+        "p10": 4.2648686790156845e-05,
+        "p90": 0.002439133727093746,
+        "min": 2.3445908187763888e-05,
+        "max": 0.046312771054020846
+      },
+      "capacitor": {
+        "n": 10620,
+        "mean": 0.00227396845127178,
+        "median": 0.00018888888888888888,
+        "p10": 5.3325887060165484e-05,
+        "p90": 0.0022513357093361277,
+        "min": 1.9403510224356323e-05,
+        "max": 0.848257300596501
+      },
+      "integrated_circuit": {
+        "n": 3300,
+        "mean": 0.009797170376395188,
+        "median": 0.0021079728609471127,
+        "p10": 0.0004144523268933818,
+        "p90": 0.02333945537666468,
+        "min": 4.802368780528189e-05,
+        "max": 0.3560083333333334
+      },
+      "diode": {
+        "n": 746,
+        "mean": 0.01999389260982937,
+        "median": 0.0017158040392208796,
+        "p10": 0.00021101507293701103,
+        "p90": 0.016666678894042972,
+        "min": 0.00010028383163196322,
+        "max": 0.9469737704918033
+      },
+      "other": {
+        "n": 2543,
+        "mean": 0.04366369745326882,
+        "median": 0.003944769059543684,
+        "p10": 0.0002298960758272497,
+        "p90": 0.08449828160000002,
+        "min": 3.3632751055550955e-05,
+        "max": 0.9902970297029703
+      },
+      "connector": {
+        "n": 1309,
+        "mean": 0.02478785447591939,
+        "median": 0.0074191507633592,
+        "p10": 0.00048366682585245,
+        "p90": 0.06349513948427092,
+        "min": 2.9957198652425345e-05,
+        "max": 0.4520964113386779
+      },
+      "inductor": {
+        "n": 325,
+        "mean": 0.08400720535709456,
+        "median": 0.0022306798862144093,
+        "p10": 0.00014795176546071695,
+        "p90": 0.22775410353535352,
+        "min": 7.06850268162971e-05,
+        "max": 0.9767265687899597
+      },
+      "transistor": {
+        "n": 756,
+        "mean": 0.029263396357823157,
+        "median": 0.002003637564236111,
+        "p10": 0.00020723564680232557,
+        "p90": 0.04203810436429052,
+        "min": 0.00010028383163196322,
+        "max": 0.9315
+      }
+    },
+    "image_resolutions": {
+      "unique_count": 596,
+      "sample": [
+        {
+          "w": 26,
+          "h": 37
+        },
+        {
+          "w": 27,
+          "h": 34
+        },
+        {
+          "w": 32,
+          "h": 31
+        },
+        {
+          "w": 41,
+          "h": 55
+        },
+        {
+          "w": 43,
+          "h": 95
+        },
+        {
+          "w": 45,
+          "h": 81
+        },
+        {
+          "w": 48,
+          "h": 56
+        },
+        {
+          "w": 49,
+          "h": 39
+        },
+        {
+          "w": 54,
+          "h": 40
+        },
+        {
+          "w": 54,
+          "h": 72
+        },
+        {
+          "w": 54,
+          "h": 87
+        },
+        {
+          "w": 56,
+          "h": 57
+        },
+        {
+          "w": 57,
+          "h": 68
+        },
+        {
+          "w": 57,
+          "h": 82
+        },
+        {
+          "w": 59,
+          "h": 100
+        },
+        {
+          "w": 61,
+          "h": 96
+        },
+        {
+          "w": 62,
+          "h": 67
+        },
+        {
+          "w": 62,
+          "h": 68
+        },
+        {
+          "w": 62,
+          "h": 95
+        },
+        {
+          "w": 63,
+          "h": 61
+        },
+        {
+          "w": 63,
+          "h": 63
+        },
+        {
+          "w": 63,
+          "h": 97
+        },
+        {
+          "w": 64,
+          "h": 61
+        },
+        {
+          "w": 64,
+          "h": 98
+        },
+        {
+          "w": 64,
+          "h": 106
+        }
+      ],
+      "note": "Mixed resolutions across consolidated upstream sources"
+    }
+  },
+  "class_mapping_22_to_8": {
+    "source_ontology_size": 22,
+    "target_ontology_size": 8,
+    "core_preserved": [
+      "integrated_circuit",
+      "resistor",
+      "capacitor",
+      "inductor",
+      "connector",
+      "diode",
+      "transistor"
+    ],
+    "collapsed_into_other": [
+      "battery",
+      "button",
+      "buzzer",
+      "clock",
+      "display",
+      "fuse",
+      "heatsink",
+      "led",
+      "leds",
+      "pads",
+      "pins",
+      "potentiometer",
+      "relay",
+      "switch",
+      "transducer",
+      "transformer"
+    ],
+    "evidence": "14 of 22 source types map to `other` (LED, battery, switch, fuse, \u2026). `other` therefore mixes visually dissimilar objects \u2014 raises FP rate and dilutes learning signal for true residual types.",
+    "provenance_remap": {
+      "source_names": [
+        "battery",
+        "button",
+        "buzzer",
+        "capacitor",
+        "clock",
+        "connector",
+        "diode",
+        "display",
+        "fuse",
+        "heatsink",
+        "ic",
+        "inductor",
+        "led",
+        "pads",
+        "pins",
+        "potentiometer",
+        "relay",
+        "resistor",
+        "switch",
+        "transducer",
+        "transformer",
+        "transistor"
+      ],
+      "target_names": [
+        "integrated_circuit",
+        "resistor",
+        "capacitor",
+        "inductor",
+        "connector",
+        "diode",
+        "transistor",
+        "other"
+      ],
+      "id_map": {
+        "0": 7,
+        "1": 7,
+        "2": 7,
+        "3": 2,
+        "4": 7,
+        "5": 4,
+        "6": 5,
+        "7": 7,
+        "8": 7,
+        "9": 7,
+        "10": 0,
+        "11": 3,
+        "12": 7,
+        "13": 7,
+        "14": 7,
+        "15": 7,
+        "16": 7,
+        "17": 1,
+        "18": 7,
+        "19": 7,
+        "20": 7,
+        "21": 6
+      },
+      "mapped": [
+        {
+          "source_id": 0,
+          "source_name": "battery",
+          "target_id": 7,
+          "target_name": "other"
+        },
+        {
+          "source_id": 1,
+          "source_name": "button",
+          "target_id": 7,
+          "target_name": "other"
+        },
+        {
+          "source_id": 2,
+          "source_name": "buzzer",
+          "target_id": 7,
+          "target_name": "other"
+        },
+        {
+          "source_id": 3,
+          "source_name": "capacitor",
+          "target_id": 2,
+          "target_name": "capacitor"
+        },
+        {
+          "source_id": 4,
+          "source_name": "clock",
+          "target_id": 7,
+          "target_name": "other"
+        },
+        {
+          "source_id": 5,
+          "source_name": "connector",
+          "target_id": 4,
+          "target_name": "connector"
+        },
+        {
+          "source_id": 6,
+          "source_name": "diode",
+          "target_id": 5,
+          "target_name": "diode"
+        },
+        {
+          "source_id": 7,
+          "source_name": "display",
+          "target_id": 7,
+          "target_name": "other"
+        },
+        {
+          "source_id": 8,
+          "source_name": "fuse",
+          "target_id": 7,
+          "target_name": "other"
+        },
+        {
+          "source_id": 9,
+          "source_name": "heatsink",
+          "target_id": 7,
+          "target_name": "other"
+        },
+        {
+          "source_id": 10,
+          "source_name": "ic",
+          "target_id": 0,
+          "target_name": "integrated_circuit"
+        },
+        {
+          "source_id": 11,
+          "source_name": "inductor",
+          "target_id": 3,
+          "target_name": "inductor"
+        },
+        {
+          "source_id": 12,
+          "source_name": "led",
+          "target_id": 7,
+          "target_name": "other"
+        },
+        {
+          "source_id": 13,
+          "source_name": "pads",
+          "target_id": 7,
+          "target_name": "other"
+        },
+        {
+          "source_id": 14,
+          "source_name": "pins",
+          "target_id": 7,
+          "target_name": "other"
+        },
+        {
+          "source_id": 15,
+          "source_name": "potentiometer",
+          "target_id": 7,
+          "target_name": "other"
+        },
+        {
+          "source_id": 16,
+          "source_name": "relay",
+          "target_id": 7,
+          "target_name": "other"
+        },
+        {
+          "source_id": 17,
+          "source_name": "resistor",
+          "target_id": 1,
+          "target_name": "resistor"
+        },
+        {
+          "source_id": 18,
+          "source_name": "switch",
+          "target_id": 7,
+          "target_name": "other"
+        },
+        {
+          "source_id": 19,
+          "source_name": "transducer",
+          "target_id": 7,
+          "target_name": "other"
+        },
+        {
+          "source_id": 20,
+          "source_name": "transformer",
+          "target_id": 7,
+          "target_name": "other"
+        },
+        {
+          "source_id": 21,
+          "source_name": "transistor",
+          "target_id": 6,
+          "target_name": "transistor"
+        }
+      ]
+    }
+  },
+  "generalization_and_leakage": {
+    "board_leakage_after_repair": "PASS (per Phase 8C quality gates)",
+    "filename_board_inference": true,
+    "risks": [
+      "Board ids inferred from filenames \u2014 similar boards with different stems may still leak visually",
+      "Consolidated multi-source corpus: train/test style shift (lighting, resolution, annotation conventions)",
+      "Class-name-themed filenames (e.g. resistor*, inductor*) may correlate with class prevalence in splits",
+      "Publisher splits originally leaked; repaired by majority-vote move \u2014 distribution may be uneven"
+    ],
+    "repair_moved_pairs": 57,
+    "boards": 718,
+    "quality_overall": "passed",
+    "unique_boards_gate": {
+      "name": "unique_boards",
+      "ok": true,
+      "required": true,
+      "detail": {
+        "value": 718,
+        "min": 5
+      }
+    }
+  },
+  "figures": {
+    "success_tp": [
+      "qa-reports/phase8e/figures/success_tp_00_PCBA_569.jpg",
+      "qa-reports/phase8e/figures/success_tp_01_transistor44.jpg",
+      "qa-reports/phase8e/figures/success_tp_02_PCBA_336.jpg",
+      "qa-reports/phase8e/figures/success_tp_03_PCBA_175.jpg",
+      "qa-reports/phase8e/figures/success_tp_04_PCBA_330.jpg",
+      "qa-reports/phase8e/figures/success_tp_05_inductor44.jpg"
+    ],
+    "fail_fn": [
+      "qa-reports/phase8e/figures/fail_fn_00_HackRF.jpg",
+      "qa-reports/phase8e/figures/fail_fn_01_pcb-vision-28.jpg",
+      "qa-reports/phase8e/figures/fail_fn_02_pcb-vision-3.jpg",
+      "qa-reports/phase8e/figures/fail_fn_03_pcb-vision-35.jpg",
+      "qa-reports/phase8e/figures/fail_fn_04_pcb-vision-38.jpg",
+      "qa-reports/phase8e/figures/fail_fn_05_pcb-vision-44.jpg"
+    ],
+    "fail_fp": [
+      "qa-reports/phase8e/figures/fail_fp_00_inductor13.jpg",
+      "qa-reports/phase8e/figures/fail_fp_01_transistor51.jpg",
+      "qa-reports/phase8e/figures/fail_fp_02_transistor44.jpg",
+      "qa-reports/phase8e/figures/fail_fp_03_inductor10.jpg",
+      "qa-reports/phase8e/figures/fail_fp_04_inductor64.jpg",
+      "qa-reports/phase8e/figures/fail_fp_05_s22_front.jpg"
+    ],
+    "fail_wrong_class": [
+      "qa-reports/phase8e/figures/fail_wrong_class_00_inductor44.jpg",
+      "qa-reports/phase8e/figures/fail_wrong_class_01_PCBA_148.jpg",
+      "qa-reports/phase8e/figures/fail_wrong_class_02_inductor12.jpg",
+      "qa-reports/phase8e/figures/fail_wrong_class_03_inductor64.jpg"
+    ]
+  },
+  "example_records": {
+    "tp_sample": [
+      {
+        "image_id": "PCBA_569.jpg",
+        "pred": "other",
+        "gt": "other",
+        "iou": 0.945,
+        "confidence": 0.999,
+        "pred_box": [
+          0.0384,
+          0.022,
+          0.9793,
+          1.0
+        ],
+        "gt_box": [
+          0.0129,
+          0.0139,
+          1.0,
+          1.0
+        ],
+        "gt_area_norm": 0.97344
+      },
+      {
+        "image_id": "transistor44.jpg",
+        "pred": "other",
+        "gt": "other",
+        "iou": 0.936,
+        "confidence": 0.998,
+        "pred_box": [
+          0.0684,
+          0.0,
+          0.9799,
+          1.0
+        ],
+        "gt_box": [
+          0.0681,
+          0.0,
+          0.9223,
+          1.0
+        ],
+        "gt_area_norm": 0.85421
+      },
+      {
+        "image_id": "PCBA_336.jpg",
+        "pred": "other",
+        "gt": "other",
+        "iou": 0.732,
+        "confidence": 0.983,
+        "pred_box": [
+          0.0,
+          0.1881,
+          0.9865,
+          0.8851
+        ],
+        "gt_box": [
+          0.1898,
+          0.2121,
+          0.9884,
+          0.9394
+        ],
+        "gt_area_norm": 0.5808
+      },
+      {
+        "image_id": "PCBA_175.jpg",
+        "pred": "other",
+        "gt": "other",
+        "iou": 0.837,
+        "confidence": 0.982,
+        "pred_box": [
+          0.2446,
+          0.3475,
+          0.7609,
+          0.8642
+        ],
+        "gt_box": [
+          0.2667,
+          0.3867,
+          0.74,
+          0.8583
+        ],
+        "gt_area_norm": 0.22326
+      },
+      {
+        "image_id": "PCBA_330.jpg",
+        "pred": "other",
+        "gt": "other",
+        "iou": 0.883,
+        "confidence": 0.979,
+        "pred_box": [
+          0.0997,
+          0.0057,
+          0.8713,
+          0.8502
+        ],
+        "gt_box": [
+          0.0708,
+          0.0014,
+          0.9146,
+          0.8762
+        ],
+        "gt_area_norm": 0.73818
+      },
+      {
+        "image_id": "inductor44.jpg",
+        "pred": "other",
+        "gt": "other",
+        "iou": 0.766,
+        "confidence": 0.979,
+        "pred_box": [
+          0.0409,
+          0.0517,
+          0.8159,
+          0.951
+        ],
+        "gt_box": [
+          0.1839,
+          0.0223,
+          0.8125,
+          0.9861
+        ],
+        "gt_area_norm": 0.6058
+      },
+      {
+        "image_id": "inductor12.jpg",
+        "pred": "other",
+        "gt": "other",
+        "iou": 0.811,
+        "confidence": 0.961,
+        "pred_box": [
+          0.0277,
+          0.0351,
+          0.9107,
+          0.8242
+        ],
+        "gt_box": [
+          0.0635,
+          0.1086,
+          0.8762,
+          0.8495
+        ],
+        "gt_area_norm": 0.60213
+      },
+      {
+        "image_id": "PCBA_1.jpg",
+        "pred": "other",
+        "gt": "other",
+        "iou": 0.568,
+        "confidence": 0.958,
+        "pred_box": [
+          0.2646,
+          0.0055,
+          0.7686,
+          0.247
+        ],
+        "gt_box": [
+          0.2657,
+          0.049,
+          0.7401,
+          0.1948
+        ],
+        "gt_area_norm": 0.06917
+      },
+      {
+        "image_id": "PCBA_569.jpg",
+        "pred": "other",
+        "gt": "other",
+        "iou": 0.68,
+        "confidence": 0.951,
+        "pred_box": [
+          0.127,
+          0.2076,
+          0.9508,
+          0.9359
+        ],
+        "gt_box": [
+          0.1754,
+          0.1311,
+          0.9039,
+          0.8197
+        ],
+        "gt_area_norm": 0.50167
+      },
+      {
+        "image_id": "PCBA_92.png",
+        "pred": "other",
+        "gt": "other",
+        "iou": 0.907,
+        "confidence": 0.948,
+        "pred_box": [
+          0.1145,
+          0.0331,
+          0.6471,
+          0.9801
+        ],
+        "gt_box": [
+          0.1407,
+          0.0213,
+          0.642,
+          0.9559
+        ],
+        "gt_area_norm": 0.46859
+      },
+      {
+        "image_id": "PCBA_553.jpg",
+        "pred": "other",
+        "gt": "other",
+        "iou": 0.682,
+        "confidence": 0.944,
+        "pred_box": [
+          0.088,
+          0.0221,
+          1.0,
+          0.8535
+        ],
+        "gt_box": [
+          0.1178,
+          0.0,
+          0.8927,
+          0.7042
+        ],
+        "gt_area_norm": 0.54561
+      },
+      {
+        "image_id": "inductor58.jpg",
+        "pred": "other",
+        "gt": "other",
+        "iou": 0.629,
+        "confidence": 0.939,
+        "pred_box": [
+          0.0884,
+          0.0588,
+          0.951,
+          0.9518
+        ],
+        "gt_box": [
+          0.0634,
+          0.0463,
+          0.847,
+          0.7193
+        ],
+        "gt_area_norm": 0.52725
+      },
+      {
+        "image_id": "transistor44.jpg",
+        "pred": "other",
+        "gt": "other",
+        "iou": 0.6,
+        "confidence": 0.931,
+        "pred_box": [
+          0.1213,
+          0.1855,
+          0.9525,
+          0.9584
+        ],
+        "gt_box": [
+          0.0661,
+          0.1773,
+          0.9286,
+          0.6887
+        ],
+        "gt_area_norm": 0.44107
+      },
+      {
+        "image_id": "inductor44.jpg",
+        "pred": "other",
+        "gt": "other",
+        "iou": 0.546,
+        "confidence": 0.923,
+        "pred_box": [
+          0.184,
+          0.0533,
+          1.0,
+          0.9346
+        ],
+        "gt_box": [
+          0.019,
+          0.1603,
+          0.9943,
+          0.705
+        ],
+        "gt_area_norm": 0.53127
+      },
+      {
+        "image_id": "PCBA_230.jpg",
+        "pred": "other",
+        "gt": "other",
+        "iou": 0.824,
+        "confidence": 0.921,
+        "pred_box": [
+          0.2244,
+          0.3743,
+          0.8566,
+          0.6312
+        ],
+        "gt_box": [
+          0.2354,
+          0.371,
+          0.7627,
+          0.6317
+        ],
+        "gt_area_norm": 0.13747
+      }
+    ],
+    "fn_sample": [
+      {
+        "image_id": "HackRF.JPG",
+        "gt": "other",
+        "gt_box": [
+          0.0713,
+          0.286,
+          0.1359,
+          0.381
+        ],
+        "gt_area_norm": 0.00614
+      },
+      {
+        "image_id": "HackRF.JPG",
+        "gt": "other",
+        "gt_box": [
+          0.0705,
+          0.1161,
+          0.1365,
+          0.2204
+        ],
+        "gt_area_norm": 0.00688
+      },
+      {
+        "image_id": "HackRF.JPG",
+        "gt": "other",
+        "gt_box": [
+          0.0888,
+          0.2258,
+          0.1215,
+          0.286
+        ],
+        "gt_area_norm": 0.00197
+      },
+      {
+        "image_id": "pcb-vision-28.png",
+        "gt": "integrated_circuit",
+        "gt_box": [
+          0.6929,
+          0.6545,
+          0.7467,
+          0.6974
+        ],
+        "gt_area_norm": 0.00231
+      },
+      {
+        "image_id": "pcb-vision-28.png",
+        "gt": "integrated_circuit",
+        "gt_box": [
+          0.2616,
+          0.6472,
+          0.3347,
+          0.6917
+        ],
+        "gt_area_norm": 0.00325
+      },
+      {
+        "image_id": "pcb-vision-28.png",
+        "gt": "integrated_circuit",
+        "gt_box": [
+          0.4646,
+          0.64,
+          0.5399,
+          0.6788
+        ],
+        "gt_area_norm": 0.00293
+      },
+      {
+        "image_id": "pcb-vision-3.png",
+        "gt": "integrated_circuit",
+        "gt_box": [
+          0.6016,
+          0.6977,
+          0.6423,
+          0.8154
+        ],
+        "gt_area_norm": 0.00479
+      },
+      {
+        "image_id": "pcb-vision-3.png",
+        "gt": "integrated_circuit",
+        "gt_box": [
+          0.3341,
+          0.5877,
+          0.3544,
+          0.6062
+        ],
+        "gt_area_norm": 0.00038
+      },
+      {
+        "image_id": "pcb-vision-3.png",
+        "gt": "integrated_circuit",
+        "gt_box": [
+          0.3588,
+          0.3669,
+          0.3747,
+          0.4169
+        ],
+        "gt_area_norm": 0.0008
+      },
+      {
+        "image_id": "pcb-vision-35.png",
+        "gt": "integrated_circuit",
+        "gt_box": [
+          0.4836,
+          0.3141,
+          0.5042,
+          0.343
+        ],
+        "gt_area_norm": 0.00059
+      },
+      {
+        "image_id": "pcb-vision-35.png",
+        "gt": "capacitor",
+        "gt_box": [
+          0.5408,
+          0.4504,
+          0.5552,
+          0.4738
+        ],
+        "gt_area_norm": 0.00034
+      },
+      {
+        "image_id": "pcb-vision-35.png",
+        "gt": "capacitor",
+        "gt_box": [
+          0.4881,
+          0.3854,
+          0.5141,
+          0.4278
+        ],
+        "gt_area_norm": 0.00111
+      },
+      {
+        "image_id": "pcb-vision-38.png",
+        "gt": "integrated_circuit",
+        "gt_box": [
+          0.8216,
+          0.8168,
+          0.9063,
+          0.8393
+        ],
+        "gt_area_norm": 0.0019
+      },
+      {
+        "image_id": "pcb-vision-38.png",
+        "gt": "integrated_circuit",
+        "gt_box": [
+          0.7216,
+          0.8154,
+          0.8091,
+          0.8397
+        ],
+        "gt_area_norm": 0.00213
+      },
+      {
+        "image_id": "pcb-vision-38.png",
+        "gt": "integrated_circuit",
+        "gt_box": [
+          0.5036,
+          0.8069,
+          0.5322,
+          0.836
+        ],
+        "gt_area_norm": 0.00083
+      }
+    ],
+    "fp_sample": [
+      {
+        "image_id": "inductor13.jpg",
+        "pred": "other",
+        "confidence": 0.894,
+        "pred_box": [
+          0.024,
+          0.1147,
+          0.9654,
+          0.9639
+        ],
+        "pred_area_norm": 0.79936
+      },
+      {
+        "image_id": "transistor51.jpg",
+        "pred": "other",
+        "confidence": 0.89,
+        "pred_box": [
+          0.0516,
+          0.1192,
+          0.9799,
+          0.8964
+        ],
+        "pred_area_norm": 0.72148
+      },
+      {
+        "image_id": "transistor44.jpg",
+        "pred": "other",
+        "confidence": 0.847,
+        "pred_box": [
+          0.1089,
+          0.0203,
+          0.8709,
+          0.8392
+        ],
+        "pred_area_norm": 0.62394
+      },
+      {
+        "image_id": "inductor10.jpg",
+        "pred": "other",
+        "confidence": 0.841,
+        "pred_box": [
+          0.0517,
+          0.0238,
+          0.8939,
+          0.9958
+        ],
+        "pred_area_norm": 0.81867
+      },
+      {
+        "image_id": "inductor64.jpg",
+        "pred": "other",
+        "confidence": 0.789,
+        "pred_box": [
+          0.0247,
+          0.0156,
+          0.8222,
+          0.8536
+        ],
+        "pred_area_norm": 0.66827
+      },
+      {
+        "image_id": "s22_front.png",
+        "pred": "integrated_circuit",
+        "confidence": 0.751,
+        "pred_box": [
+          0.4401,
+          0.7011,
+          0.495,
+          0.7898
+        ],
+        "pred_area_norm": 0.00487
+      },
+      {
+        "image_id": "PCBA_585.jpg",
+        "pred": "other",
+        "confidence": 0.703,
+        "pred_box": [
+          0.1149,
+          0.5425,
+          0.9551,
+          0.9775
+        ],
+        "pred_area_norm": 0.36553
+      },
+      {
+        "image_id": "inductor12.jpg",
+        "pred": "other",
+        "confidence": 0.702,
+        "pred_box": [
+          0.1505,
+          0.0326,
+          1.0,
+          0.7472
+        ],
+        "pred_area_norm": 0.60706
+      },
+      {
+        "image_id": "PCBA_73.jpg",
+        "pred": "resistor",
+        "confidence": 0.682,
+        "pred_box": [
+          0.8032,
+          0.2115,
+          0.8745,
+          0.2336
+        ],
+        "pred_area_norm": 0.00158
+      },
+      {
+        "image_id": "PCBA_569.jpg",
+        "pred": "other",
+        "confidence": 0.679,
+        "pred_box": [
+          0.0449,
+          0.0443,
+          0.8174,
+          0.8012
+        ],
+        "pred_area_norm": 0.58461
+      },
+      {
+        "image_id": "s12_front.png",
+        "pred": "integrated_circuit",
+        "confidence": 0.657,
+        "pred_box": [
+          0.7245,
+          0.7538,
+          0.786,
+          0.875
+        ],
+        "pred_area_norm": 0.00745
+      },
+      {
+        "image_id": "pcb-vision-7.png",
+        "pred": "integrated_circuit",
+        "confidence": 0.608,
+        "pred_box": [
+          0.5873,
+          0.5809,
+          0.6358,
+          0.7133
+        ],
+        "pred_area_norm": 0.00642
+      },
+      {
+        "image_id": "s22_front.png",
+        "pred": "integrated_circuit",
+        "confidence": 0.607,
+        "pred_box": [
+          0.7021,
+          0.635,
+          0.7526,
+          0.7454
+        ],
+        "pred_area_norm": 0.00557
+      },
+      {
+        "image_id": "PCBA_585.jpg",
+        "pred": "integrated_circuit",
+        "confidence": 0.601,
+        "pred_box": [
+          0.1406,
+          0.5526,
+          0.9381,
+          0.9724
+        ],
+        "pred_area_norm": 0.33479
+      },
+      {
+        "image_id": "Virtex6.jpg",
+        "pred": "integrated_circuit",
+        "confidence": 0.599,
+        "pred_box": [
+          0.172,
+          0.557,
+          0.2351,
+          0.6191
+        ],
+        "pred_area_norm": 0.00392
+      }
+    ],
+    "wrong_class_sample": [
+      {
+        "image_id": "inductor44.jpg",
+        "pred": "other",
+        "gt": "inductor",
+        "iou": 0.944,
+        "confidence": 1.0,
+        "pred_box": [
+          0.0266,
+          0.0,
+          0.9706,
+          1.0
+        ],
+        "gt_box": [
+          0.042,
+          0.0111,
+          1.0,
+          1.0
+        ],
+        "gt_area_norm": 0.94746
+      },
+      {
+        "image_id": "PCBA_148.jpg",
+        "pred": "other",
+        "gt": "inductor",
+        "iou": 0.855,
+        "confidence": 1.0,
+        "pred_box": [
+          0.0363,
+          0.0744,
+          0.9592,
+          0.8886
+        ],
+        "gt_box": [
+          0.0526,
+          0.0735,
+          0.9445,
+          0.9972
+        ],
+        "gt_area_norm": 0.82389
+      },
+      {
+        "image_id": "inductor12.jpg",
+        "pred": "other",
+        "gt": "transistor",
+        "iou": 0.896,
+        "confidence": 0.999,
+        "pred_box": [
+          0.0005,
+          0.0,
+          1.0,
+          0.9529
+        ],
+        "gt_box": [
+          0.0079,
+          0.011,
+          0.9399,
+          0.9262
+        ],
+        "gt_area_norm": 0.85308
+      },
+      {
+        "image_id": "inductor64.jpg",
+        "pred": "other",
+        "gt": "transistor",
+        "iou": 0.862,
+        "confidence": 0.999,
+        "pred_box": [
+          0.0119,
+          0.0,
+          0.969,
+          0.9533
+        ],
+        "gt_box": [
+          0.0121,
+          0.0871,
+          1.0001,
+          0.9755
+        ],
+        "gt_area_norm": 0.87775
+      },
+      {
+        "image_id": "transistor58.jpg",
+        "pred": "other",
+        "gt": "inductor",
+        "iou": 0.919,
+        "confidence": 0.999,
+        "pred_box": [
+          0.089,
+          0.0521,
+          0.9258,
+          0.9737
+        ],
+        "gt_box": [
+          0.0386,
+          0.0503,
+          0.9149,
+          0.9628
+        ],
+        "gt_area_norm": 0.79957
+      },
+      {
+        "image_id": "PCBA_365.jpg",
+        "pred": "other",
+        "gt": "inductor",
+        "iou": 0.852,
+        "confidence": 0.996,
+        "pred_box": [
+          0.0278,
+          0.0,
+          0.9756,
+          0.9549
+        ],
+        "gt_box": [
+          0.0146,
+          0.0797,
+          0.9949,
+          0.9954
+        ],
+        "gt_area_norm": 0.89764
+      },
+      {
+        "image_id": "inductor10.jpg",
+        "pred": "other",
+        "gt": "inductor",
+        "iou": 0.86,
+        "confidence": 0.995,
+        "pred_box": [
+          0.0,
+          0.0,
+          1.0,
+          0.9355
+        ],
+        "gt_box": [
+          0.0038,
+          0.075,
+          1.0,
+          0.9971
+        ],
+        "gt_area_norm": 0.91859
+      },
+      {
+        "image_id": "inductor13.jpg",
+        "pred": "other",
+        "gt": "inductor",
+        "iou": 0.835,
+        "confidence": 0.994,
+        "pred_box": [
+          0.087,
+          0.0,
+          1.0,
+          1.0
+        ],
+        "gt_box": [
+          0.0757,
+          0.1016,
+          0.9449,
+          1.0001
+        ],
+        "gt_area_norm": 0.78087
+      },
+      {
+        "image_id": "button12.jpg",
+        "pred": "other",
+        "gt": "transistor",
+        "iou": 0.829,
+        "confidence": 0.993,
+        "pred_box": [
+          0.1118,
+          0.1493,
+          0.9118,
+          0.9831
+        ],
+        "gt_box": [
+          0.1452,
+          0.0556,
+          0.8976,
+          0.9615
+        ],
+        "gt_area_norm": 0.68155
+      },
+      {
+        "image_id": "PCBA_163.jpg",
+        "pred": "other",
+        "gt": "diode",
+        "iou": 0.84,
+        "confidence": 0.944,
+        "pred_box": [
+          0.1636,
+          0.2178,
+          0.8099,
+          0.7717
+        ],
+        "gt_box": [
+          0.1721,
+          0.183,
+          0.7656,
+          0.7534
+        ],
+        "gt_area_norm": 0.33859
+      },
+      {
+        "image_id": "PCBA_234.jpg",
+        "pred": "other",
+        "gt": "integrated_circuit",
+        "iou": 0.575,
+        "confidence": 0.899,
+        "pred_box": [
+          0.2543,
+          0.2527,
+          0.6211,
+          0.6323
+        ],
+        "gt_box": [
+          0.2468,
+          0.2177,
+          0.5038,
+          0.685
+        ],
+        "gt_area_norm": 0.12011
+      },
+      {
+        "image_id": "PCBA_251.jpg",
+        "pred": "integrated_circuit",
+        "gt": "other",
+        "iou": 0.781,
+        "confidence": 0.882,
+        "pred_box": [
+          0.3056,
+          0.3676,
+          0.684,
+          0.6979
+        ],
+        "gt_box": [
+          0.311,
+          0.393,
+          0.6836,
+          0.6548
+        ],
+        "gt_area_norm": 0.09759
+      },
+      {
+        "image_id": "button12.jpg",
+        "pred": "other",
+        "gt": "connector",
+        "iou": 0.654,
+        "confidence": 0.878,
+        "pred_box": [
+          0.1342,
+          0.3018,
+          0.9064,
+          0.901
+        ],
+        "gt_box": [
+          0.2793,
+          0.3857,
+          0.9625,
+          0.8981
+        ],
+        "gt_area_norm": 0.3501
+      },
+      {
+        "image_id": "PCBA_518.jpg",
+        "pred": "other",
+        "gt": "inductor",
+        "iou": 0.84,
+        "confidence": 0.857,
+        "pred_box": [
+          0.0412,
+          0.3206,
+          0.6224,
+          0.889
+        ],
+        "gt_box": [
+          0.04,
+          0.2723,
+          0.6363,
+          0.8514
+        ],
+        "gt_area_norm": 0.34532
+      },
+      {
+        "image_id": "PCBA_148.jpg",
+        "pred": "other",
+        "gt": "capacitor",
+        "iou": 0.568,
+        "confidence": 0.818,
+        "pred_box": [
+          0.054,
+          0.1264,
+          0.7268,
+          0.8193
+        ],
+        "gt_box": [
+          0.073,
+          0.0661,
+          0.5033,
+          0.896
+        ],
+        "gt_area_norm": 0.3571
+      }
+    ]
+  },
+  "prioritized_improvement_plan": [
+    {
+      "priority": 1,
+      "action": "Raise effective resolution for tiny objects (train/infer imgsz \u2265640; multi-scale or SAHI/tiling at inference)",
+      "why": "Resistor/capacitor dominate GT but have tiny median area (R=0.0002, C=0.0003 of image). Recall is 0.047/0.010 \u2014 FN-dominated.",
+      "expected_signal": "Largest lift in R/C recall and mAP50 if compute allows",
+      "depends_on": "GPU or much longer CPU budget; no annotation fabrication"
+    },
+    {
+      "priority": 2,
+      "action": "Address class imbalance (class weights / focal loss / controlled oversampling of minority boards; do not invent boxes)",
+      "why": "Inductor has only 325 boxes corpus-wide and test recall 0.000 with 51 FN / 0 TP.",
+      "expected_signal": "Inductor/diode/connector AP recovery without harming IC",
+      "depends_on": "Training experiment (Phase 8F+)"
+    },
+    {
+      "priority": 3,
+      "action": "Revisit 22\u21928 mapping: split high-volume `other` subtypes (LED, switch, battery) OR train multi-label / hierarchical head; keep RECYCLAI product ontology via post-map",
+      "why": "`other` has high FP (71) and mixed semantics from 16 collapsed source types.",
+      "expected_signal": "Lower FP on `other`; cleaner confusion matrix",
+      "depends_on": "Decision on product ontology vs detector ontology"
+    },
+    {
+      "priority": 4,
+      "action": "Confidence / NMS calibration for dense PCBs (raise conf for display; class-aware NMS; soft-NMS)",
+      "why": "Overall pred boxes >> useful TPs; IC FP\u2248TP (101 FP vs 98 TP). Cross-class confusions present.",
+      "expected_signal": "Higher precision at operating point; better UX without retraining",
+      "depends_on": "Eval sweep only (can do before next train)"
+    },
+    {
+      "priority": 5,
+      "action": "Authorized local pretrained backbone (COCO yolov8n.pt) only if explicitly approved \u2014 still offline-copied, never silent hub pull",
+      "why": "8C from-scratch + 8D warm-start from weak 8C still underfits visual features on CPU schedule",
+      "expected_signal": "Faster convergence / higher floor mAP on same data",
+      "depends_on": "Explicit operator authorization + local file"
+    },
+    {
+      "priority": 6,
+      "action": "Annotation audit on FN-heavy R/C images (missing/loose boxes) \u2014 fix only verified errors; never fabricate for metrics",
+      "why": "Mixed upstream annotators; inconsistent resolutions; quality gates check integrity not box tightness",
+      "expected_signal": "Reduced label noise; clearer learning target",
+      "depends_on": "Human review budget"
+    },
+    {
+      "priority": 7,
+      "action": "External held-out boards (different camera/lighting) for generalization claim; keep current test for model selection only once used for 8D promote",
+      "why": "Board-id leakage repaired, but multi-source style shift and filename-board inference remain generalization risks",
+      "expected_signal": "Honest external mAP; avoid overfitting narrative to repaired internal test",
+      "depends_on": "New authorized images"
+    }
+  ],
+  "comparison_to_phase8d_headline": {
+    "note": "8D promotion used Ultralytics test mAP50\u22480.0658 @ prior eval settings; 8E re-evals @ imgsz=416 for training parity",
+    "phase8d_ultralytics_map50": 0.065786,
+    "phase8d_box_f1": 0.120081
+  }
+}
