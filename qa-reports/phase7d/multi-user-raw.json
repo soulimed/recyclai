@@ -1,0 +1,7 @@
+{
+  "users": 3,
+  "analyses_created": 3,
+  "elapsed_seconds": 0.082,
+  "cross_user_report_denied": true,
+  "note": "Sequential SQLite smoke \u2014 not production concurrency certification."
+}

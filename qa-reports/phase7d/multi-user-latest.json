@@ -1,0 +1,20 @@
+{
+  "schema_version": "recyclai-multi-user-v1",
+  "phase": "7d",
+  "generated_at": "2026-12-18T19:56:31.473617+00:00",
+  "overall_status": "passed",
+  "pytest_passed": 4,
+  "pytest_failed": 0,
+  "measurements": {
+    "users": 3,
+    "analyses_created": 3,
+    "elapsed_seconds": 0.0765,
+    "cross_user_report_denied": true,
+    "note": "Sequential SQLite smoke \u2014 not production concurrency certification."
+  },
+  "limitations": [
+    "SQLite sequential smoke \u2014 not a claim of production concurrent scalability.",
+    "Postgres under Docker concurrency remains blocked until Compose is available."
+  ],
+  "stdout_tail": "....                                                                     [100%]\n============================== warnings summary ===============================\n.venv\\Lib\\site-packages\\starlette\\testclient.py:40\n  C:\\Users\\MohamedSouli\\OneDrive - Regnology Germany GmbH\\Desktop\\PDS project\\backend\\.venv\\Lib\\site-packages\\starlette\\testclient.py:40: DeprecationWarning: The anyio.abc.BlockingPortal alias is deprecated, use anyio.from_thread.BlockingPortal instead.\n    _PortalFactoryType = typing.Callable[[], typing.ContextManager[anyio.abc.BlockingPortal]]\n\n<frozen importlib._bootstrap>:488\n<frozen importlib._bootstrap>:488\n  <frozen importlib._bootstrap>:488: DeprecationWarning: builtin type SwigPyPacked has no __module__ attribute\n\n<frozen importlib._bootstrap>:488\n<frozen importlib._bootstrap>:488\n  <frozen importlib._bootstrap>:488: DeprecationWarning: builtin type SwigPyObject has no __module__ attribute\n\n<frozen importlib._bootstrap>:488\n  <frozen importlib._bootstrap>:488: DeprecationWarning: builtin type swigvarlink has no __module__ attribute\n\n.venv\\Lib\\site-packages\\reportlab\\lib\\rl_safe_eval.py:12\n  C:\\Users\\MohamedSouli\\OneDrive - Regnology Germany GmbH\\Desktop\\PDS project\\backend\\.venv\\Lib\\site-packages\\reportlab\\lib\\rl_safe_eval.py:12: DeprecationWarning: ast.NameConstant is deprecated and will be removed in Python 3.14; use ast.Constant instead\n    haveNameConstant = hasattr(ast,'NameConstant')\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n4 passed, 7 warnings in 2.71s\n<sys>:0: DeprecationWarning: builtin type swigvarlink has no __module__ attribute\n"
+}
