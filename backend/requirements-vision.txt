@@ -1,0 +1,11 @@
+# Optional vision training/inference stack (Phase 8C).
+# Install into backend/.venv:
+#   pip install -r requirements-vision.txt
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+#
+# Policy: do not silently download YOLO .pt weights in application code.
+# Prefer --model yolov8n.yaml (from-scratch) or an existing local .pt checkpoint.
+
+ultralytics>=8.3.0,<8.4
+opencv-python-headless>=4.8,<5
+# torch / torchvision: install the CPU (or CUDA) wheel matching your platform separately.
