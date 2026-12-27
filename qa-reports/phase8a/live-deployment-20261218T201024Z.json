@@ -1,0 +1,87 @@
+{
+  "schema_version": "recyclai-phase8a-live-v1",
+  "phase": "8a",
+  "generated_at": "2026-12-18T20:10:24.467851+00:00",
+  "overall_status": "failed",
+  "api": "http://127.0.0.1:8000",
+  "web": "http://127.0.0.1:8080",
+  "checks": {
+    "api_health": {
+      "status": 200
+    },
+    "api_ready": {
+      "status": 404,
+      "error": "HTTP Error 404: Not Found"
+    },
+    "web_reachable": {
+      "status": 200
+    },
+    "alembic_upgrade_head": {
+      "status": "passed",
+      "head_expected": "0011_phase7b",
+      "stdout_tail": "0011_phase7b (head)\n"
+    },
+    "bootstrap_admin": {
+      "status": "failed",
+      "http": 404,
+      "error": "HTTP Error 404: Not Found"
+    },
+    "login_logout": {
+      "status": "failed",
+      "reason": "no_admin_token"
+    },
+    "role_permissions": {
+      "status": "failed",
+      "reason": "no_admin_token"
+    },
+    "isolation": {
+      "status": "failed",
+      "reason": "no_admin_token"
+    },
+    "upload_workflow": {
+      "status": "failed",
+      "reason": "no_admin_token"
+    },
+    "report_generation": {
+      "status": "failed",
+      "reason": "no_admin_token"
+    },
+    "estimation_assistant": {
+      "status": "failed",
+      "reason": "no_admin_token"
+    },
+    "account_deactivation": {
+      "status": "failed",
+      "reason": "no_admin_token"
+    },
+    "container_restart_persistence": {
+      "status": "failed",
+      "restart_exit": 0,
+      "login_after_restart": 404,
+      "bom_persisted": false
+    },
+    "frontend_backend_communication": {
+      "status": "failed",
+      "web_http": 200,
+      "api_login_http": 404
+    }
+  },
+  "failures": [
+    "api_health",
+    "api_ready",
+    "web_reachable",
+    "bootstrap_admin",
+    "login_logout",
+    "role_permissions",
+    "isolation",
+    "upload_workflow",
+    "report_generation",
+    "estimation_assistant",
+    "account_deactivation",
+    "container_restart_persistence",
+    "frontend_backend_communication"
+  ],
+  "blocked": [],
+  "sqlite_local_preserved": true,
+  "secrets_redacted": true
+}

@@ -1,0 +1,84 @@
+{
+  "schema_version": "recyclai-phase8a-live-v1",
+  "phase": "8a",
+  "generated_at": "2026-12-18T20:24:03.892134+00:00",
+  "overall_status": "passed",
+  "api": "http://127.0.0.1:8000",
+  "web": "http://127.0.0.1:8080",
+  "checks": {
+    "api_health": {
+      "status": "passed",
+      "http": 200,
+      "error": null
+    },
+    "api_ready": {
+      "status": "passed",
+      "http": 200,
+      "error": null
+    },
+    "web_reachable": {
+      "status": "passed",
+      "http": 200,
+      "error": null
+    },
+    "alembic_upgrade_head": {
+      "status": "passed",
+      "head_expected": "0011_phase7b",
+      "stdout_tail": "0011_phase7b (head)\n"
+    },
+    "bootstrap_admin": {
+      "status": "passed",
+      "note": "already_exists_login_ok",
+      "http": 400
+    },
+    "login_logout": {
+      "status": "passed",
+      "me": 200,
+      "refresh": 200,
+      "logout": 200,
+      "revoked_refresh_rejected": true
+    },
+    "role_permissions": {
+      "status": "passed",
+      "viewer_create_user_http": 403
+    },
+    "isolation": {
+      "status": "passed",
+      "analyst_analysis": 201,
+      "viewer_get_analysis": 403,
+      "note": "Cross-user report denial checked in upload/report steps"
+    },
+    "upload_workflow": {
+      "status": "passed",
+      "http": 200,
+      "bom_id": "01801c06-69f0-4031-b71a-7d95b69fd5f3"
+    },
+    "report_generation": {
+      "status": "passed",
+      "http": 200,
+      "report_id": "3bc9b3dc-fd63-4e86-98ff-d4100201321e",
+      "viewer_download_http": 403
+    },
+    "estimation_assistant": {
+      "status": "passed",
+      "estimation_http": 200,
+      "conversation_http": 201,
+      "message_http": 200
+    },
+    "container_restart_persistence": {
+      "status": "passed",
+      "restart_exit": 0,
+      "login_after_restart": 200,
+      "bom_persisted": true
+    },
+    "frontend_backend_communication": {
+      "status": "passed",
+      "web_http": 200,
+      "api_login_http": 200
+    }
+  },
+  "failures": [],
+  "blocked": [],
+  "sqlite_local_preserved": true,
+  "secrets_redacted": true
+}
