@@ -1,0 +1,113 @@
+{
+  "meta": {
+    "dataset_id": "eu-2024-1252-crm-srm-v1",
+    "title": "EU Critical and Strategic Raw Materials reference seed",
+    "regulation": "Regulation (EU) 2024/1252",
+    "eli": "https://eur-lex.europa.eu/eli/reg/2024/1252/oj",
+    "official_text": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1252",
+    "rmis": "https://rmis.jrc.ec.europa.eu/",
+    "retrieval_date": "2026-12-18",
+    "notes": [
+      "CRM list from Annex II Section 1 (34 entries).",
+      "SRM list from Annex I Section 1 (17 entries).",
+      "CRM and SRM are not mutually exclusive; SRMs are included among CRMs per Art. 4.",
+      "Precious-metal category is a RECYCLAI reference layer, not an EU annex label.",
+      "Gold and silver are PRECIOUS only — they are not listed as CRM/SRM in Annexes I/II.",
+      "Grade-qualified SRM entries (e.g. battery grade) are recorded as notes on the material classification."
+    ]
+  },
+  "regulatory_version": {
+    "name": "Critical Raw Materials Act",
+    "regulation_reference": "Regulation (EU) 2024/1252",
+    "version": "OJ L, 2024/1252, 3.5.2024",
+    "effective_from": "2024-05-23",
+    "effective_until": null,
+    "source_url": "https://eur-lex.europa.eu/eli/reg/2024/1252/oj",
+    "status": "active"
+  },
+  "sources": [
+    {
+      "key": "eurlex_2024_1252",
+      "title": "Regulation (EU) 2024/1252 — Critical Raw Materials Act",
+      "publisher": "European Union (EUR-Lex)",
+      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1252",
+      "document_type": "regulation",
+      "publication_date": "2024-05-03",
+      "retrieval_date": "2026-12-18",
+      "verification_status": "verified"
+    },
+    {
+      "key": "rmis",
+      "title": "Raw Materials Information System (RMIS)",
+      "publisher": "European Commission Joint Research Centre",
+      "source_url": "https://rmis.jrc.ec.europa.eu/",
+      "document_type": "institutional_portal",
+      "publication_date": null,
+      "retrieval_date": "2026-12-18",
+      "verification_status": "verified"
+    },
+    {
+      "key": "recyclai_precious_ref",
+      "title": "RECYCLAI precious-materials reference category",
+      "publisher": "RECYCLAI project (academic)",
+      "source_url": "https://eur-lex.europa.eu/eli/reg/2024/1252/oj",
+      "document_type": "project_reference",
+      "publication_date": "2026-12-18",
+      "retrieval_date": "2026-12-18",
+      "verification_status": "verified"
+    }
+  ],
+  "materials": [
+    {"canonical_key": "antimony", "standardized_name": "Antimony", "chemical_symbol": "Sb", "atomic_number": 51, "aliases": [{"alias": "Sb", "alias_type": "symbol"}], "classifications": [{"type": "CRM", "annex": "II", "item": "(a)", "source_key": "eurlex_2024_1252"}]},
+    {"canonical_key": "arsenic", "standardized_name": "Arsenic", "chemical_symbol": "As", "atomic_number": 33, "aliases": [{"alias": "As", "alias_type": "symbol"}], "classifications": [{"type": "CRM", "annex": "II", "item": "(b)", "source_key": "eurlex_2024_1252"}]},
+    {"canonical_key": "bauxite_alumina_aluminium", "standardized_name": "Bauxite / alumina / aluminium", "chemical_symbol": "Al", "atomic_number": 13, "aliases": [{"alias": "Aluminium", "alias_type": "common"}, {"alias": "Aluminum", "alias_type": "common"}, {"alias": "Bauxite", "alias_type": "common"}, {"alias": "Alumina", "alias_type": "common"}, {"alias": "Al", "alias_type": "symbol"}], "classifications": [{"type": "CRM", "annex": "II", "item": "(c)", "source_key": "eurlex_2024_1252"}, {"type": "SRM", "annex": "I", "item": "(a)", "source_key": "eurlex_2024_1252", "notes": "Annex I lists bauxite/alumina/aluminium as strategic."}]},
+    {"canonical_key": "baryte", "standardized_name": "Baryte", "chemical_formula": "BaSO4", "aliases": [{"alias": "Barite", "alias_type": "common"}, {"alias": "Barium sulfate", "alias_type": "common"}], "classifications": [{"type": "CRM", "annex": "II", "item": "(d)", "source_key": "eurlex_2024_1252"}]},
+    {"canonical_key": "beryllium", "standardized_name": "Beryllium", "chemical_symbol": "Be", "atomic_number": 4, "aliases": [{"alias": "Be", "alias_type": "symbol"}], "classifications": [{"type": "CRM", "annex": "II", "item": "(e)", "source_key": "eurlex_2024_1252"}]},
+    {"canonical_key": "bismuth", "standardized_name": "Bismuth", "chemical_symbol": "Bi", "atomic_number": 83, "aliases": [{"alias": "Bi", "alias_type": "symbol"}], "classifications": [{"type": "CRM", "annex": "II", "item": "(f)", "source_key": "eurlex_2024_1252"}, {"type": "SRM", "annex": "I", "item": "(b)", "source_key": "eurlex_2024_1252"}]},
+    {"canonical_key": "boron", "standardized_name": "Boron", "chemical_symbol": "B", "atomic_number": 5, "aliases": [{"alias": "B", "alias_type": "symbol"}, {"alias": "Borate", "alias_type": "common"}], "classifications": [{"type": "CRM", "annex": "II", "item": "(g)", "source_key": "eurlex_2024_1252"}, {"type": "SRM", "annex": "I", "item": "(c)", "source_key": "eurlex_2024_1252", "notes": "Annex I specifies boron — metallurgy grade."}]},
+    {"canonical_key": "cobalt", "standardized_name": "Cobalt", "chemical_symbol": "Co", "atomic_number": 27, "aliases": [{"alias": "Co", "alias_type": "symbol"}], "classifications": [{"type": "CRM", "annex": "II", "item": "(h)", "source_key": "eurlex_2024_1252"}, {"type": "SRM", "annex": "I", "item": "(d)", "source_key": "eurlex_2024_1252"}]},
+    {"canonical_key": "coking_coal", "standardized_name": "Coking coal", "aliases": [{"alias": "Metallurgical coal", "alias_type": "common"}], "classifications": [{"type": "CRM", "annex": "II", "item": "(i)", "source_key": "eurlex_2024_1252"}]},
+    {"canonical_key": "copper", "standardized_name": "Copper", "chemical_symbol": "Cu", "atomic_number": 29, "aliases": [{"alias": "Cu", "alias_type": "symbol"}], "classifications": [{"type": "CRM", "annex": "II", "item": "(j)", "source_key": "eurlex_2024_1252"}, {"type": "SRM", "annex": "I", "item": "(e)", "source_key": "eurlex_2024_1252"}]},
+    {"canonical_key": "feldspar", "standardized_name": "Feldspar", "aliases": [{"alias": "Felspar", "alias_type": "common"}], "classifications": [{"type": "CRM", "annex": "II", "item": "(k)", "source_key": "eurlex_2024_1252"}]},
+    {"canonical_key": "fluorspar", "standardized_name": "Fluorspar", "chemical_formula": "CaF2", "aliases": [{"alias": "Fluorite", "alias_type": "common"}, {"alias": "Calcium fluoride", "alias_type": "common"}], "classifications": [{"type": "CRM", "annex": "II", "item": "(l)", "source_key": "eurlex_2024_1252"}]},
+    {"canonical_key": "gallium", "standardized_name": "Gallium", "chemical_symbol": "Ga", "atomic_number": 31, "aliases": [{"alias": "Ga", "alias_type": "symbol"}], "classifications": [{"type": "CRM", "annex": "II", "item": "(m)", "source_key": "eurlex_2024_1252"}, {"type": "SRM", "annex": "I", "item": "(f)", "source_key": "eurlex_2024_1252"}]},
+    {"canonical_key": "germanium", "standardized_name": "Germanium", "chemical_symbol": "Ge", "atomic_number": 32, "aliases": [{"alias": "Ge", "alias_type": "symbol"}], "classifications": [{"type": "CRM", "annex": "II", "item": "(n)", "source_key": "eurlex_2024_1252"}, {"type": "SRM", "annex": "I", "item": "(g)", "source_key": "eurlex_2024_1252"}]},
+    {"canonical_key": "hafnium", "standardized_name": "Hafnium", "chemical_symbol": "Hf", "atomic_number": 72, "aliases": [{"alias": "Hf", "alias_type": "symbol"}], "classifications": [{"type": "CRM", "annex": "II", "item": "(o)", "source_key": "eurlex_2024_1252"}]},
+    {"canonical_key": "helium", "standardized_name": "Helium", "chemical_symbol": "He", "atomic_number": 2, "aliases": [{"alias": "He", "alias_type": "symbol"}], "classifications": [{"type": "CRM", "annex": "II", "item": "(p)", "source_key": "eurlex_2024_1252"}]},
+    {"canonical_key": "heavy_rare_earth_elements", "standardized_name": "Heavy rare earth elements", "aliases": [{"alias": "HREE", "alias_type": "abbreviation"}], "classifications": [{"type": "CRM", "annex": "II", "item": "(q)", "source_key": "eurlex_2024_1252"}]},
+    {"canonical_key": "light_rare_earth_elements", "standardized_name": "Light rare earth elements", "aliases": [{"alias": "LREE", "alias_type": "abbreviation"}], "classifications": [{"type": "CRM", "annex": "II", "item": "(r)", "source_key": "eurlex_2024_1252"}]},
+    {"canonical_key": "lithium", "standardized_name": "Lithium", "chemical_symbol": "Li", "atomic_number": 3, "aliases": [{"alias": "Li", "alias_type": "symbol"}], "classifications": [{"type": "CRM", "annex": "II", "item": "(s)", "source_key": "eurlex_2024_1252"}, {"type": "SRM", "annex": "I", "item": "(h)", "source_key": "eurlex_2024_1252", "notes": "Annex I specifies lithium — battery grade."}]},
+    {"canonical_key": "magnesium", "standardized_name": "Magnesium", "chemical_symbol": "Mg", "atomic_number": 12, "aliases": [{"alias": "Mg", "alias_type": "symbol"}, {"alias": "Magnesium metal", "alias_type": "common"}], "classifications": [{"type": "CRM", "annex": "II", "item": "(t)", "source_key": "eurlex_2024_1252"}, {"type": "SRM", "annex": "I", "item": "(i)", "source_key": "eurlex_2024_1252", "notes": "Annex I specifies magnesium metal."}]},
+    {"canonical_key": "manganese", "standardized_name": "Manganese", "chemical_symbol": "Mn", "atomic_number": 25, "aliases": [{"alias": "Mn", "alias_type": "symbol"}], "classifications": [{"type": "CRM", "annex": "II", "item": "(u)", "source_key": "eurlex_2024_1252"}, {"type": "SRM", "annex": "I", "item": "(j)", "source_key": "eurlex_2024_1252", "notes": "Annex I specifies manganese — battery grade."}]},
+    {"canonical_key": "graphite", "standardized_name": "Graphite", "chemical_symbol": "C", "atomic_number": 6, "aliases": [{"alias": "Natural graphite", "alias_type": "common"}, {"alias": "C", "alias_type": "symbol"}], "classifications": [{"type": "CRM", "annex": "II", "item": "(v)", "source_key": "eurlex_2024_1252"}, {"type": "SRM", "annex": "I", "item": "(k)", "source_key": "eurlex_2024_1252", "notes": "Annex I specifies graphite — battery grade."}]},
+    {"canonical_key": "nickel_battery_grade", "standardized_name": "Nickel — battery grade", "chemical_symbol": "Ni", "atomic_number": 28, "aliases": [{"alias": "Nickel", "alias_type": "common"}, {"alias": "Ni", "alias_type": "symbol"}], "classifications": [{"type": "CRM", "annex": "II", "item": "(w)", "source_key": "eurlex_2024_1252"}, {"type": "SRM", "annex": "I", "item": "(l)", "source_key": "eurlex_2024_1252"}]},
+    {"canonical_key": "niobium", "standardized_name": "Niobium", "chemical_symbol": "Nb", "atomic_number": 41, "aliases": [{"alias": "Nb", "alias_type": "symbol"}, {"alias": "Columbium", "alias_type": "common"}], "classifications": [{"type": "CRM", "annex": "II", "item": "(x)", "source_key": "eurlex_2024_1252"}]},
+    {"canonical_key": "phosphate_rock", "standardized_name": "Phosphate rock", "aliases": [{"alias": "Phosphorite", "alias_type": "common"}], "classifications": [{"type": "CRM", "annex": "II", "item": "(y)", "source_key": "eurlex_2024_1252"}]},
+    {"canonical_key": "phosphorus", "standardized_name": "Phosphorus", "chemical_symbol": "P", "atomic_number": 15, "aliases": [{"alias": "P", "alias_type": "symbol"}], "classifications": [{"type": "CRM", "annex": "II", "item": "(z)", "source_key": "eurlex_2024_1252"}]},
+    {"canonical_key": "platinum_group_metals", "standardized_name": "Platinum group metals", "aliases": [{"alias": "PGM", "alias_type": "abbreviation"}, {"alias": "PGMs", "alias_type": "abbreviation"}, {"alias": "Platinum group", "alias_type": "common"}], "classifications": [{"type": "CRM", "annex": "II", "item": "(aa)", "source_key": "eurlex_2024_1252"}, {"type": "SRM", "annex": "I", "item": "(m)", "source_key": "eurlex_2024_1252"}, {"type": "PRECIOUS", "annex": null, "item": null, "source_key": "recyclai_precious_ref", "notes": "PGMs are precious metals; EU also lists the group as CRM and SRM."}]},
+    {"canonical_key": "scandium", "standardized_name": "Scandium", "chemical_symbol": "Sc", "atomic_number": 21, "aliases": [{"alias": "Sc", "alias_type": "symbol"}], "classifications": [{"type": "CRM", "annex": "II", "item": "(ab)", "source_key": "eurlex_2024_1252"}]},
+    {"canonical_key": "silicon_metal", "standardized_name": "Silicon metal", "chemical_symbol": "Si", "atomic_number": 14, "aliases": [{"alias": "Si", "alias_type": "symbol"}, {"alias": "Metallurgical silicon", "alias_type": "common"}], "classifications": [{"type": "CRM", "annex": "II", "item": "(ac)", "source_key": "eurlex_2024_1252"}, {"type": "SRM", "annex": "I", "item": "(o)", "source_key": "eurlex_2024_1252"}]},
+    {"canonical_key": "strontium", "standardized_name": "Strontium", "chemical_symbol": "Sr", "atomic_number": 38, "aliases": [{"alias": "Sr", "alias_type": "symbol"}], "classifications": [{"type": "CRM", "annex": "II", "item": "(ad)", "source_key": "eurlex_2024_1252"}]},
+    {"canonical_key": "tantalum", "standardized_name": "Tantalum", "chemical_symbol": "Ta", "atomic_number": 73, "aliases": [{"alias": "Ta", "alias_type": "symbol"}], "classifications": [{"type": "CRM", "annex": "II", "item": "(ae)", "source_key": "eurlex_2024_1252"}]},
+    {"canonical_key": "titanium_metal", "standardized_name": "Titanium metal", "chemical_symbol": "Ti", "atomic_number": 22, "aliases": [{"alias": "Ti", "alias_type": "symbol"}, {"alias": "Titanium", "alias_type": "common"}], "classifications": [{"type": "CRM", "annex": "II", "item": "(af)", "source_key": "eurlex_2024_1252"}, {"type": "SRM", "annex": "I", "item": "(p)", "source_key": "eurlex_2024_1252"}]},
+    {"canonical_key": "tungsten", "standardized_name": "Tungsten", "chemical_symbol": "W", "atomic_number": 74, "aliases": [{"alias": "W", "alias_type": "symbol"}, {"alias": "Wolfram", "alias_type": "common"}], "classifications": [{"type": "CRM", "annex": "II", "item": "(ag)", "source_key": "eurlex_2024_1252"}, {"type": "SRM", "annex": "I", "item": "(q)", "source_key": "eurlex_2024_1252"}]},
+    {"canonical_key": "vanadium", "standardized_name": "Vanadium", "chemical_symbol": "V", "atomic_number": 23, "aliases": [{"alias": "V", "alias_type": "symbol"}], "classifications": [{"type": "CRM", "annex": "II", "item": "(ah)", "source_key": "eurlex_2024_1252"}]},
+
+    {"canonical_key": "neodymium", "standardized_name": "Neodymium", "chemical_symbol": "Nd", "atomic_number": 60, "aliases": [{"alias": "Nd", "alias_type": "symbol"}], "classifications": [{"type": "SRM", "annex": "I", "item": "(n)", "source_key": "eurlex_2024_1252", "notes": "Named in Annex I rare earth elements for permanent magnets."}, {"type": "CRM", "annex": "II", "item": "(r)", "source_key": "eurlex_2024_1252", "notes": "Light rare earth element; CRM via Annex II LREE group."}]},
+    {"canonical_key": "praseodymium", "standardized_name": "Praseodymium", "chemical_symbol": "Pr", "atomic_number": 59, "aliases": [{"alias": "Pr", "alias_type": "symbol"}], "classifications": [{"type": "SRM", "annex": "I", "item": "(n)", "source_key": "eurlex_2024_1252", "notes": "Named in Annex I REE for permanent magnets."}, {"type": "CRM", "annex": "II", "item": "(r)", "source_key": "eurlex_2024_1252", "notes": "Light rare earth element; CRM via Annex II LREE group."}]},
+    {"canonical_key": "terbium", "standardized_name": "Terbium", "chemical_symbol": "Tb", "atomic_number": 65, "aliases": [{"alias": "Tb", "alias_type": "symbol"}], "classifications": [{"type": "SRM", "annex": "I", "item": "(n)", "source_key": "eurlex_2024_1252", "notes": "Named in Annex I REE for permanent magnets."}, {"type": "CRM", "annex": "II", "item": "(q)", "source_key": "eurlex_2024_1252", "notes": "Heavy rare earth element; CRM via Annex II HREE group."}]},
+    {"canonical_key": "dysprosium", "standardized_name": "Dysprosium", "chemical_symbol": "Dy", "atomic_number": 66, "aliases": [{"alias": "Dy", "alias_type": "symbol"}], "classifications": [{"type": "SRM", "annex": "I", "item": "(n)", "source_key": "eurlex_2024_1252", "notes": "Named in Annex I REE for permanent magnets."}, {"type": "CRM", "annex": "II", "item": "(q)", "source_key": "eurlex_2024_1252", "notes": "Heavy rare earth element; CRM via Annex II HREE group."}]},
+    {"canonical_key": "gadolinium", "standardized_name": "Gadolinium", "chemical_symbol": "Gd", "atomic_number": 64, "aliases": [{"alias": "Gd", "alias_type": "symbol"}], "classifications": [{"type": "SRM", "annex": "I", "item": "(n)", "source_key": "eurlex_2024_1252", "notes": "Named in Annex I REE for permanent magnets."}, {"type": "CRM", "annex": "II", "item": "(q)", "source_key": "eurlex_2024_1252", "notes": "Heavy rare earth element; CRM via Annex II HREE group."}]},
+    {"canonical_key": "samarium", "standardized_name": "Samarium", "chemical_symbol": "Sm", "atomic_number": 62, "aliases": [{"alias": "Sm", "alias_type": "symbol"}], "classifications": [{"type": "SRM", "annex": "I", "item": "(n)", "source_key": "eurlex_2024_1252", "notes": "Named in Annex I REE for permanent magnets."}, {"type": "CRM", "annex": "II", "item": "(r)", "source_key": "eurlex_2024_1252", "notes": "Light rare earth element; CRM via Annex II LREE group."}]},
+    {"canonical_key": "cerium", "standardized_name": "Cerium", "chemical_symbol": "Ce", "atomic_number": 58, "aliases": [{"alias": "Ce", "alias_type": "symbol"}], "classifications": [{"type": "SRM", "annex": "I", "item": "(n)", "source_key": "eurlex_2024_1252", "notes": "Named in Annex I REE for permanent magnets."}, {"type": "CRM", "annex": "II", "item": "(r)", "source_key": "eurlex_2024_1252", "notes": "Light rare earth element; CRM via Annex II LREE group."}]},
+
+    {"canonical_key": "gold", "standardized_name": "Gold", "chemical_symbol": "Au", "atomic_number": 79, "aliases": [{"alias": "Au", "alias_type": "symbol"}], "classifications": [{"type": "PRECIOUS", "annex": null, "item": null, "source_key": "recyclai_precious_ref", "notes": "Not listed as CRM/SRM in Annexes I/II of Regulation (EU) 2024/1252."}]},
+    {"canonical_key": "silver", "standardized_name": "Silver", "chemical_symbol": "Ag", "atomic_number": 47, "aliases": [{"alias": "Ag", "alias_type": "symbol"}], "classifications": [{"type": "PRECIOUS", "annex": null, "item": null, "source_key": "recyclai_precious_ref", "notes": "Not listed as CRM/SRM in Annexes I/II of Regulation (EU) 2024/1252."}]},
+    {"canonical_key": "platinum", "standardized_name": "Platinum", "chemical_symbol": "Pt", "atomic_number": 78, "aliases": [{"alias": "Pt", "alias_type": "symbol"}], "classifications": [{"type": "PRECIOUS", "annex": null, "item": null, "source_key": "recyclai_precious_ref", "notes": "Individual PGM; group also CRM/SRM."}, {"type": "CRM", "annex": "II", "item": "(aa)", "source_key": "eurlex_2024_1252", "notes": "Covered by platinum group metals entry."}, {"type": "SRM", "annex": "I", "item": "(m)", "source_key": "eurlex_2024_1252", "notes": "Covered by platinum group metals entry."}]},
+    {"canonical_key": "palladium", "standardized_name": "Palladium", "chemical_symbol": "Pd", "atomic_number": 46, "aliases": [{"alias": "Pd", "alias_type": "symbol"}], "classifications": [{"type": "PRECIOUS", "annex": null, "item": null, "source_key": "recyclai_precious_ref"}, {"type": "CRM", "annex": "II", "item": "(aa)", "source_key": "eurlex_2024_1252", "notes": "Covered by platinum group metals entry."}, {"type": "SRM", "annex": "I", "item": "(m)", "source_key": "eurlex_2024_1252", "notes": "Covered by platinum group metals entry."}]},
+    {"canonical_key": "rhodium", "standardized_name": "Rhodium", "chemical_symbol": "Rh", "atomic_number": 45, "aliases": [{"alias": "Rh", "alias_type": "symbol"}], "classifications": [{"type": "PRECIOUS", "annex": null, "item": null, "source_key": "recyclai_precious_ref"}, {"type": "CRM", "annex": "II", "item": "(aa)", "source_key": "eurlex_2024_1252", "notes": "Covered by platinum group metals entry."}, {"type": "SRM", "annex": "I", "item": "(m)", "source_key": "eurlex_2024_1252", "notes": "Covered by platinum group metals entry."}]},
+    {"canonical_key": "ruthenium", "standardized_name": "Ruthenium", "chemical_symbol": "Ru", "atomic_number": 44, "aliases": [{"alias": "Ru", "alias_type": "symbol"}], "classifications": [{"type": "PRECIOUS", "annex": null, "item": null, "source_key": "recyclai_precious_ref"}, {"type": "CRM", "annex": "II", "item": "(aa)", "source_key": "eurlex_2024_1252", "notes": "Covered by platinum group metals entry."}, {"type": "SRM", "annex": "I", "item": "(m)", "source_key": "eurlex_2024_1252", "notes": "Covered by platinum group metals entry."}]},
+    {"canonical_key": "iridium", "standardized_name": "Iridium", "chemical_symbol": "Ir", "atomic_number": 77, "aliases": [{"alias": "Ir", "alias_type": "symbol"}], "classifications": [{"type": "PRECIOUS", "annex": null, "item": null, "source_key": "recyclai_precious_ref"}, {"type": "CRM", "annex": "II", "item": "(aa)", "source_key": "eurlex_2024_1252", "notes": "Covered by platinum group metals entry."}, {"type": "SRM", "annex": "I", "item": "(m)", "source_key": "eurlex_2024_1252", "notes": "Covered by platinum group metals entry."}]},
+    {"canonical_key": "osmium", "standardized_name": "Osmium", "chemical_symbol": "Os", "atomic_number": 76, "aliases": [{"alias": "Os", "alias_type": "symbol"}], "classifications": [{"type": "PRECIOUS", "annex": null, "item": null, "source_key": "recyclai_precious_ref"}, {"type": "CRM", "annex": "II", "item": "(aa)", "source_key": "eurlex_2024_1252", "notes": "Covered by platinum group metals entry."}, {"type": "SRM", "annex": "I", "item": "(m)", "source_key": "eurlex_2024_1252", "notes": "Covered by platinum group metals entry."}]}
+  ]
+}
