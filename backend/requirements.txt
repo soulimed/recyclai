@@ -1,0 +1,24 @@
+# RECYCLAI backend — Phase 0 + Phase 1A ingestion
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+pydantic==2.10.4
+pydantic-settings==2.7.0
+sqlalchemy==2.0.36
+psycopg2-binary==2.9.10
+alembic==1.14.0
+python-multipart==0.0.20
+httpx==0.28.1
+pytest==8.3.4
+pytest-asyncio==0.25.0
+PyMuPDF==1.25.1
+openpyxl==3.1.5
+reportlab==4.2.5
+Pillow==11.0.0
+PyYAML==6.0.2
+# Phase 7B authentication
+bcrypt==4.2.1
+PyJWT==2.10.1
+# Phase 4A vision core (Pillow-based preprocess). Optional heavy deps:
+#   pip install -r requirements-vision.txt
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+# Do not auto-download YOLO/Paddle weights in the app.
